@@ -30,8 +30,8 @@ other display and touch drivers.
 
 # Basic Driver Development Information
 
-* [Display Driver Information](https://github.com/automaate/GFX_sandbox/wiki/display-driver)
-* [Touch Driver Information](https://github.com/automaate/GFX_sandbox/wiki/touch-driver)
+* [Display Driver Information](display-driver)
+* [Touch Driver Information](touch-driver)
 
 
 ***
@@ -48,4 +48,4 @@ If you are new to MPLAB Harmony, you should probably start with these tutorials:
 
 ### Next Steps
 
-* Learn about our graphics [quickstart guides](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-QuickStart)
+* Learn about our graphics [quickstart guides](Application-QuickStart)
