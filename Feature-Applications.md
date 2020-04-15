@@ -29,7 +29,7 @@ Before you begin you must install the following tools:
 * [MPLAB X IDE](https://microchipdeveloper.com/mplabx:installation)
 * [XC32 C compiler](https://microchipdeveloper.com/xc32:installation)
 * [MPLAB® Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview)
-* [Development board](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Supported-Development-Boards)
+* [Development board](Supported-Development-Boards)
 
 ## Step 1: Get a feature app
 
@@ -84,8 +84,8 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 ***
 ## Next Steps
-* Understand our [board support facilities](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Quickstart-Board-Support-Application)
-* Learn how to [build new applications](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Quickstart-Pre-built-Applications)
+* Understand our [board support facilities](Quickstart-Board-Support-Application)
+* Learn how to [build new applications](Quickstart-Pre-built-Applications)
 
 ***
 If you are new to MPLAB Harmony, you should probably start with these tutorials:
@@ -96,4 +96,4 @@ If you are new to MPLAB Harmony, you should probably start with these tutorials:
 
 ***
 
-**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).
+**Is this page helpful**? Send [feedback](issues).
