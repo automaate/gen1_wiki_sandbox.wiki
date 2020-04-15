@@ -41,7 +41,7 @@ If you are new to MPLAB Harmony, you should probably start with these tutorials:
 
 ***
 
-**Is this page helpful**? Send [feedback](https://github.com/automaate/GFX_sandbox/issues).
+**Is this page helpful**? Send [feedback](issues).
 
 ### Next Steps
 
