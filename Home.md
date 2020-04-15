@@ -1,4 +1,4 @@
- ![Microchip Technology](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/images/mhgs.png) **MPLAB® Harmony Graphics Suite**
+# ![Microchip Technology](images/mhgs.png) **MPLAB® Harmony Graphics Suite**
 
 [MPLAB® Harmony Graphics Suite](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/MPLAB-Harmony-Graphics-Suite) is a free fast-to-market graphics software development environment for [MPLAB Harmony v3 Framework](https://www.microchip.com/mplab/mplab-harmony) on Microchip 32-bit family of devices. See our [supported development boards](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Supported-Development-Boards).
 
@@ -23,4 +23,3 @@ If you are new to MPLAB Harmony, you should probably start with these tutorials:
 ***
 
 **Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).
-
