@@ -30,9 +30,8 @@ other display and touch drivers.
 
 # Basic Driver Development Information
 
-* [Display Driver Information](display-driver)
-* [Touch Driver Information](touch-driver)
-
+* [Display Driver Information](Display-Driver-Support)
+* [Touch Driver Information](Touch-Driver-Support)
 
 ***
 
