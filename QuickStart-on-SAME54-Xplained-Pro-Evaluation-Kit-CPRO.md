@@ -360,7 +360,7 @@ In this application, you used MPLAB® Harmony Configurator (MHC) to configure SA
 
 ## Summary
 
-This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a SAME54 with Curiosity Pro Boardusing MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
+This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a SAME54 with Curiosity Pro Board using MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
 
 
 ***
