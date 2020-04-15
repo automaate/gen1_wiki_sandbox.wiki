@@ -1,8 +1,8 @@
 # ![Microchip Technology](images/mhgs.png) Driver Essentials
 
-MPLAB Harmony Graphics Suite contains driver support for PIC32 and SAM peripheral on-chip hardware graphics controllers, direct-drive software graphics controllers and 3rd-party off-chip hardware graphics controllers. This article discusses the essentials of the graphics display driver framework and the pre-built graphics drivers used in applications on Microchip [supported development boards](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Supported-Development-Boards).
+MPLAB Harmony Graphics Suite contains driver support for PIC32 and SAM peripheral on-chip hardware graphics controllers, direct-drive software graphics controllers and 3rd-party off-chip hardware graphics controllers. This article discusses the essentials of the graphics display driver framework and the pre-built graphics drivers used in applications on Microchip [supported development boards](Supported-Development-Boards).
 
-For other 3rd-Party display controllers, use the MPLAB Harmony Graphics Suite graphics driver generator to create an appropriate Harmony driver. See [Generate my display driver.](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Supported-Development-Boards)
+For other 3rd-Party display controllers, use the MPLAB Harmony Graphics Suite graphics driver generator to create an appropriate Harmony driver. See [Generate my display driver.](Supported-Development-Boards)
 
 ## Essentials of the Graphics Display Driver
 
@@ -54,7 +54,7 @@ There are a few functions in the driver that are not included in the function ta
 
 ### Next Steps
 
-* Learn about our graphics [application development process](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Development-Process)
+* Learn about our graphics [application development process](Application-Development-Process)
 
 ***
 
