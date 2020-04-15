@@ -28,10 +28,10 @@ The drivers for maXTouch and peripheral touch are integrated, pre-coded and only
 A basic understanding of these components are helpful when creating drivers for
 other display and touch drivers.
 
-# Basic Driver Development Information
+# Basic Driver Development Support
 
-* [Display Driver Information](Display-Driver-Support)
-* [Touch Driver Information](Touch-Driver-Support)
+* [Display Driver Support](Display-Driver-Support)
+* [Touch Driver Support](Touch-Driver-Support)
 
 ***
 
