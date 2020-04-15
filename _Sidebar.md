@@ -1,5 +1,5 @@
 * Application Guides
-   *   [Essentials](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Essentials)
+   *   [Essentials](https://github.com/automaate/gen1_wiki_sandbox/wiki/Application-Essentials)
    *   [Process](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Development-Process)
    *   [Quickstart](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-QuickStart)
    *   [Migration](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Migration)
