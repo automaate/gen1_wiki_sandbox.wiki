@@ -66,4 +66,4 @@ If you are new to MPLAB Harmony, you should probably start with these tutorials:
 
 ***
 
-Is this page helpful? Send [feedback](issues).
+**Is this page helpful**? Send [feedback](issues).
