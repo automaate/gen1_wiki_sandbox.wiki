@@ -8,5 +8,7 @@
    *   [Essentials](Driver-Essentials)
    *   [Process](Driver-Development-Process)
    *   [QuickStart](Driver-Quickstarts)
+* User Guides
+   *   [Legato Graphics Composer](UserGuide-LegatoComposer)
 * Post Release Guides
    *   [Errata](Issues-and-Errata)
