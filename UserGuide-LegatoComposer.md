@@ -12,10 +12,10 @@ to facilitate rapid prototyping and optimization of the application's graphical 
 For information about the accessibility of this product, see [Accessibility Features](./UserGuide-LGC_Accessibility) of Legato graphics composer.
 
 ## Getting Started
-For information about the accessibility of this product, see [Get started using Legato graphics composer](./UserGuide-LGC_GettingStarted).
+For information about the getting started quickly, see [Get started using Legato graphics composer](./UserGuide-LGC_GettingStarted).
 
 ## Understanding the User Interface
-For information about the accessibility of this product, see [Get started using Legato graphics composer](./UserGuide-LGC_UnderstandingUI).
+For information about the user interface of this product, see [Understanding the UI](./UserGuide-LGC_UnderstandingUI).
 
 ***
 
