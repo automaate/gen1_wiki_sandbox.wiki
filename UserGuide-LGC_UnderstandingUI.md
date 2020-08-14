@@ -2,6 +2,8 @@
 
 ### Overview of the User Interface
 
+# ![Microchip Technology](images/lcug_legato_composer.png)
+
 <details><summary>Overview of the User Interface</summary>
 <p>
 

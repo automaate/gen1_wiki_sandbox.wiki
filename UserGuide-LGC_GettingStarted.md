@@ -4,10 +4,10 @@
 
 ### Main Tasks
 
-The following list highlights some of the tasks that you can perform using the ODS Graphics Designer:
+The following list highlights some of the tasks that you can perform using Legato Graphics Composer:
 
 * use a gallery of predefined containers and widgets to quickly create a UI design. You can then customize the design 
-graph by adding fonts, images, schemes, additional screens, and other items.
+by adding fonts, images, schemes, additional screens, and other items.
 
 * create and handle control events.
 
@@ -31,16 +31,14 @@ Note: Depending on your deployment of Harmony, you might need to install the MPL
 
     The composer appears in a separate window. When the composer starts, the following events occur:
 
-    * A Legato composer session is launched, and the composer connects to MHC session. The composer obtains access to the default
-    design file previsouly used. The design UI will be displayed.
+    * A Legato composer session is launched, and the composer connects to MHC session. The user can then work on his designer project.
     
-    * If there is no previous design proejct, the session creates default property values that composer uses as a foundation. The sample graphs appear in the Graph Gallery.
+    * If there is a previous design associated with the project, the session loads the design.
 
-    Tip
+    * If there is no previous design, the session launches the welcome dialog. From the welcome dialog the user can either [create a new project using the new project wizard](./UserGuide-LGC_NewProjectWizard) or load an existing project.
+
+      Tip
 To determine your Legato Graphics Composer release, select **Help**->**About**.
-
-
-
 
 
 ***
