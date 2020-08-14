@@ -6,10 +6,16 @@ This user's guide provides information on the MPLAB Harmony Legato Graphics Comp
 composer, which is included in your installation of MPLAB Harmony. MHGC is tightly coupled with the Legato User Interface Library
 to facilitate rapid prototyping and optimization of the application's graphical user interface (GUI).
 
-[TOC]
 ## What's New
+
 ## Accessibility Notice
+For information about the accessibility of this product, see [Accessibility Features](./UserGuide-LGC_Accessibility) of Legato graphics composer.
+
 ## Getting Started
+For information about the accessibility of this product, see [Get started using Legato graphics composer](./UserGuide-LGC_GettingStarted).
+
+## Understanding the User Interface
+For information about the accessibility of this product, see [Get started using Legato graphics composer](./UserGuide-LGC_UnderstandingUI).
 
 ***
 
