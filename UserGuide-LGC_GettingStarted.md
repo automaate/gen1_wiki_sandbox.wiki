@@ -20,14 +20,17 @@ by adding fonts, images, schemes, additional screens, and other items.
 You can start the Legato Graphics Composer from the MPLAB X IDE MHC menu. 
 
 1. Start MPLAB X 
-    * Open an existing
 
-2. Do the following
     * Open an existing project, select **File**->**Open Project** 
-    * Open an the configurator, select **Tools**->**MPLAB Harmony 3 Configurator** 
+    * Open the configurator, select **Tools**->**MPLAB Harmony 3 Configurator** 
+
+     ![Microchip Technology](images/lcug_launch_mhc.png)
+
     * Open composer, select **MHC**->**Legato Graphics Composer**
 
-Note: Depending on your deployment of Harmony, you might need to install the MPLAB Harmony 3 Configurator first. For information about installing or starting the designer, see the MPLAB Harmony 3 Configurator on the Microchip Support site for your release of SAS Studio. 
+    ![Microchip Technology](images/lcug_launch_composer.png)
+
+Note: Depending on your deployment of Harmony, you might need to install the MPLAB Harmony 3 Configurator first. For information about installing or starting the designer, see the MPLAB Harmony 3 Configurator on the Microchip Support site. 
 
     The composer appears in a separate window. When the composer starts, the following events occur:
 
