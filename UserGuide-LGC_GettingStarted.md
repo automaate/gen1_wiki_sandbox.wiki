@@ -32,16 +32,15 @@ You can start the Legato Graphics Composer from the MPLAB X IDE MHC menu.
 
 Note: Depending on your deployment of Harmony, you might need to install the MPLAB Harmony 3 Configurator first. For information about installing or starting the designer, see the MPLAB Harmony 3 Configurator on the Microchip Support site. 
 
-    The composer appears in a separate window. When the composer starts, the following events occur:
+The composer appears in a separate window. When the composer starts, the following events occur:
 
-    * A Legato composer session is launched, and the composer connects to MHC session. The user can then work on his designer project.
+A Legato composer session is launched, and the composer connects to MHC session. The user can then work on his designer project.
     
-    * If there is a previous design associated with the project, the session loads the design.
+If there is a previous design associated with the project, the session loads the design.
 
-    * If there is no previous design, the session launches the welcome dialog. From the welcome dialog the user can either [create a new project using the new project wizard](./UserGuide-LGC_NewProjectWizard) or load an existing project.
+If there is no previous design, the session launches the welcome dialog. From the welcome dialog the user can either [create a new project using the new project wizard](./UserGuide-LGC_NewProjectWizard) or load an existing project.
 
-      Tip
-To determine your Legato Graphics Composer release, select **Help**->**About**.
+Tip: To determine your Legato Graphics Composer release, select **Help**->**About**.
 
 
 ***
