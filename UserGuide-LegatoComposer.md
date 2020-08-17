@@ -1,10 +1,19 @@
 # ![Microchip Technology](images/mhgs.png) MPLAB® Harmony Graphics Composer (MHGC) User Guide
 
-The MPLAB® Harmony Graphics Composer (MHGC) is a graphical user interface design tool that is integrated as part of the MPLAB Harmony Configurator (MHC). This tool enables you to easily configure and visually design user interfaces for MPLAB Harmony Graphics Suite applications.
+## Introduction
 
-This user's guide provides information on the MPLAB Harmony Legato Graphics Composer (MHGC), also referred to as the graphics
-composer, which is included in your installation of MPLAB Harmony. MHGC is tightly coupled with the Legato User Interface Library
-to facilitate rapid prototyping and optimization of the application's graphical user interface (GUI).
+The MPLAB® Harmony Graphics Composer (MHGC) is a graphical user interface design tool that is integrated as part of the MPLAB Harmony Configurator (MHC). Tightly coupled with the Legato library, this tool enables you to easily configure and visually design user interfaces for MPLAB Harmony Graphics Suite applications.
+
+| Acronym or Term | Description |
+|--|--|
+| Action | A specific task to perform when an event occurs. |
+| Asset | An image, font, or binary data blob that is used by a user interface. |
+| Event | A notification that a specific occurrence has taken place. |
+| Resolution| The size of the target device screen in pixels.|
+| Screen | An interface used to create objects. |
+| UI| The size of the target device screen in pixels.|
+| Widget | A graphical object that resides on the user interface screen. |
+
 
 ## What's New
 
@@ -14,8 +23,8 @@ For information about the accessibility of this product, see [Accessibility Feat
 ## Getting Started
 For information about the getting started quickly, see [Get started using Legato graphics composer](./UserGuide-LGC_GettingStarted).
 
-## Understanding the User Interface
-For information about the user interface of this product, see [Understanding the UI](./UserGuide-LGC_UnderstandingUI).
+## Exploring Legato Composer
+For detailed informaiton about Legato Composer, see [Exploring the Legato Composer](./UserGuide-LGC_ExploringComposer).
 
 ***
 
