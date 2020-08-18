@@ -123,7 +123,7 @@ Now the project’s initial software has been configured.
 * **USER_RECENT**: The user will be prompted with a merge window for all generated files that contain recent user modifications.
 * **OVERWRITE**: All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
 
-13. **Project Properties dialog.**  Right mouse click on the project’s name and bring up the Project Properties dialog
+**Project Properties dialog.**  Right mouse click on the project’s name and bring up the Project Properties dialog
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
 
@@ -133,11 +133,11 @@ Now the project’s initial software has been configured.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
 
-14. Select **Run Main Project**. This button will build, program, and run the application.
+Select **Run Main Project**. This button will build, program, and run the application.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
 
-15. The following image should appear on the display:
+The following image should appear on the display:
 
 ![Microchip Technology](images/lcug_legatu_quickstart.png)
 
