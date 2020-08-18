@@ -1,134 +1,45 @@
-# ![Microchip Technology](images/mhgs.png) Understanding Composer
+# ![Microchip Technology](images/mhgs.png) Understanding legato_quickstart
 
-Understanding Composer is the perfect starting point for learning the tools, structure, and workflow of Legato
-applications. View this tutorial as a guided introduction to building your first app. It leverages an existing application as a referencing and includes the tools, major concepts, and best practices that will ease your path.
-
-As you make your way through the lessons and build the app, you’ll learn about concepts in Legato app development, gain an understanding of Legato composer designer tool, and familiarize yourself with generated code.
-
-## Prerequisites
-
-It is assumed that you are familiar with MPLABX IDE and MPLAB Harmony Framework which include MPLAB Harmony Composer. You do not need to be a Harmony Framework or MHC master to complete the lessons, but you will get more out of the lessons if you can comfortably read and understand Harmony framework.
-
-If you are not yet comfortable with Harmony, see [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start).
-
-## About the guide
-
-In this guide, you will: 
-* load an existing working project, 
-* launch MHC, 
-* launch composer, 
-* observe the UI layout of composer, 
-* generate code
-* compile and flash the firmware
-
-In this guide you are not required to modify the project. After you go through a lesson, you will have
-learned the basic layout and workflow of composer. You can continue to build upon this project by [Getting Started](UserGuide-LGC_GettingStarted) creating my own UI. 
-
-## Get the Tools and Software
-
-To develop iOS apps using the latest technologies described in these lessons, you need a Mac computer (macOS 10.11.5 or later) running the latest version of Xcode. Xcode includes all the features you need to design, develop, and debug an app. Xcode also contains the iOS SDK, which extends Xcode to include the tools, compilers, and frameworks you need specifically for iOS development. 
+This tutorial gets you familiar with Legato omposer, the tool you use to design user interfaces. You’ll become familiar with the structure of a project in Legato and learn how to navigate between and use basic project components. In the tutorial, you’ll load an existing working application legato_quickstart and view it. When finished, you will generate the code and run it on your hardware.
 
 
-# ![Microchip Technology](images/lcug_legato_composer.png)
+## Tutorial Objectives
 
-<details><summary>Overview of the User Interface</summary>
-<p>
+At the end of the tutorial, you’ll be able to:
 
-</p>
-</details>
+* Launch Legato composer
+* Identify the various areas of the user interface
+* Generate application code
+* Run application on hardware
 
-### Main menu bar
+## Open Project
 
-contains menus that you can use to perform these tasks:
+MPLAB Harmony Graphics Suite is released with reference applications for productized development boards. These are a key enabler for customers. One such application is legato_quickstart which demonstrate rendering of a simple UI onto a display. 
 
-* open, save, import, and generate designer files
-* set object clipping and display language preferences
-* set project properties, launch event manager, memory tools
-* add assets for images, fonts, strings, and palette
-* manage user interface windows
-* set display and usage preferences for composure
+You will start with the most basic reference application: legato_quickstart. The specific configuration we will use is for the 
 
-<details><summary>About the Main menu bar</summary>
-<p>
-
-</p>
-</details>
+We will use legato_quickstart for SAM E70 Xplained Ultra Evaluation Kit using LCC software display controller to drive the High-Performance 4.3" WQVGA Display Module with maXTouch® Technology.
 
 
-### About the Toolbar
+# Open an exising legato_quickstart project
 
-contains icons that you can click to perform commonly used tasks such as saving files and generating code.
+* Launch MPLAB X IDE from the Windows® Start Menu. Close any projects and files 
+that are currently open.
+* Select **File** > **Open Project** from the main IDE menu. Navigate to: 
+C:\Harmony3\gfx\apps\legato_quickstart\firmware. Select legato_qs_e70_xu_tm4301b.X. Select **Open Project**.
+* Go to Tools > Embedded.
+* You will see MPLAB Harmony 3 Configurator in the menu. If you don't see it in the menu, please [install MHC](https://microchipdeveloper.com/harmony3:mhc-overview#install).
 
-<details><summary>About the Screens</summary>
-<p>
+![Microchip Technology](images/lcug_launch_mhc.png)
 
-</p>
-</details>
 
-### About the Designer Window
+# Open Legato Composer
 
-contains one or more screens that you create and design in composer.
+![Microchip Technology](images/lcug_launch_composer.png)
 
-<details><summary>About the Designer Window</summary>
-<p>
+The Legato composer main window for the project will be displayed as shown in below image.
 
-</p>
-</details>
-
-### About the Screens
-
-creates one or more screens that you add to the designer window
-
-<details><summary>About the Screens</summary>
-<p>
-
-</p>
-</details>
-
-### About the Screen Tree
-
-maintains a tree list of screen items which includes layers and tool box objects.
-
-<details><summary>About the Screen Tree</summary>
-<p>
-
-</p>
-</details>
-
-### About the Schemes
-
-creates one or more schemes that can be assigned to objects
-
-<details><summary>About the Schemes</summary>
-<p>
-
-### About the Scheme Editor
-<details><summary>About the Scheme Editor</summary>
-<p>
-
-</p>
-</details>
-
-</p>
-</details>
-
-### About the Tool Box
-
-contains gallery of container and objects icons that you can drag onto the designer work area to add to the design. 
-
-<details><summary>About the Tool Box</summary>
-<p>
-
-### About the Object Editor
-<details><summary>About the Object Editor</summary>
-<p>
-
-</p>
-</details>
-
-</p>
-</details>
-
+![Microchip Technology](images/lcug_legato_quickstart_composer.png)
 
 
 ***

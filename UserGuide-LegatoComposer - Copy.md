@@ -1,22 +1,6 @@
-# ![Microchip Technology](images/mhgs.png) MPLAB® Harmony Graphics Composer (MHGC) User Guide
+# ![Microchip Technology](images/mhgs.png) Quickstart Legato Composer
 
 ## Introduction
-
-The MPLAB® Harmony Graphics Composer (MHGC) is a graphical user interface design tool that is integrated as part of MPLAB Harmony Configurator (MHC). Tightly coupled with the Legato library, this tool enables you to easily configure and visually design user interfaces for MPLAB Harmony Graphics Suite applications.
-
-<!---
-## What's New
-
-## Accessibility Notice
-
-For information about the accessibility of this product, see [Accessibility Features](./UserGuide-LGC_Accessibility) of Legato graphics composer.
--->
-
-## Topics
-
-<details><summary>Quickstart Legato Composer Tutorials </summary>
-<p>
-
 
 Quickstart Legato composer is the perfect starting point for learning to create Legato apps that run on Microchip PIC32 and SAM devices. View this set of incremental tutorials as a guided introduction to building your first app—including the tools, major concepts, and best practices that will ease your path.
 
@@ -41,31 +25,8 @@ To develop Legato apps using the latest technologies described in these lessons,
 
 ### Quickstart Composer tutorials
 * [Understanding quickstart](./UserGuide-LGC_UnderstandingQuickstart)
-* [Create your own quickstart](./UserGuide-LGC_CreatingQuickstart).
-* [Modifying your own quickstart](./UserGuide-LGC_ModifyingQuickstart).
-
-</p>
-</details>
-
-<details><summary>Exploring Legato Composer</summary>
-<p>
-
-For detailed information about Legato Composer, see [Exploring Legato composer](./UserGuide-LGC_ExploringComposer).
-
-</p>
-</details>
-
-<!---
-## Understanding Composer
-For information about understanding composer, see [Understanding Composer] using legato_quickstart(./UserGuide-LGC_UnderstandingQuickstart).
-
-## Getting Started Quickly
-For information about getting started quickly, see [Get started quickly] using Legato graphics composer(./UserGuide-LGC_GettingStarted).
-
-
-## Exploring Composer
-For detailed information about Legato Composer, see [Exploring Legato composer](./UserGuide-LGC_ExploringComposer).
--->
+* [Create your own quickstart](./UserGuide-LGC_CreatingQuickstart)
+* [Modifying your own quickstart](./UserGuide-LGC_ModifyingQuickstart)
 
 ***
 
