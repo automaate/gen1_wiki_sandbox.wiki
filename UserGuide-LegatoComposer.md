@@ -12,7 +12,8 @@ The MPLAB® Harmony Graphics Composer (MHGC) is a graphical user interface desig
 For information about the accessibility of this product, see [Accessibility Features](./UserGuide-LGC_Accessibility) of Legato graphics composer.
 -->
 
-## Quickstart Legato Composer
+## Topics
+
 <details><summary>Quickstart Legato Composer Tutorials </summary>
 <p>
 
@@ -46,8 +47,7 @@ To develop Legato apps using the latest technologies described in these lessons,
 </p>
 </details>
 
-## Exploring Composer
-<details><summary>Quickstart Legato Composer Tutorials</summary>
+<details><summary>Exploring Legato Composer</summary>
 <p>
 
 For detailed information about Legato Composer, see [Exploring Legato composer](./UserGuide-LGC_ExploringComposer).
@@ -61,10 +61,11 @@ For information about understanding composer, see [Understanding Composer] using
 
 ## Getting Started Quickly
 For information about getting started quickly, see [Get started quickly] using Legato graphics composer(./UserGuide-LGC_GettingStarted).
--->
+
 
 ## Exploring Composer
 For detailed information about Legato Composer, see [Exploring Legato composer](./UserGuide-LGC_ExploringComposer).
+-->
 
 ***
 
