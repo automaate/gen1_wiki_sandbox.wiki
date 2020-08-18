@@ -15,7 +15,7 @@ For information about the accessibility of this product, see [Accessibility Feat
 ## Topics
 
 * [Quickstart Legato Composer](./UserGuide-LGC_QuickstartLegatoComposer)
-* [Explore Legato Composer](./UserGuide-LGC_ExploreLegatoComposer).
+* [Explore Legato Composer](./UserGuide-LGC_ExploreLegatoComposer)
 
 
 ***
