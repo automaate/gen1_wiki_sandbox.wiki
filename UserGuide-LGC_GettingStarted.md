@@ -1,16 +1,20 @@
-# ![Microchip Technology](images/mhgs.png) Getting Started with Legato Graphics Composer
+# ![Microchip Technology](images/mhgs.png) Getting Started Quickly
 
-A tutorial for getting started with Legato graphics composer is based on the [legato_quickstart]() application. The legato_quickstart application provides a touch-enabled starting point for the legato graphics library. A solution is available for Microchip supported development kits.
+Legato composer getting started quickly tutorial is based on the [legato_quickstart]() application. The legato_quickstart application provides a touch-enabled starting point for the legato graphics library. This solution is available for all Microchip supported development kits.
 
 In this tutorial, we teach basic composer use by recreating the legato_quickstart application running 
-on SAM E70 Xplained Ultra Evaluation Kit using LCC software display controller to drive the High-Performance 4.3" WQVGA Display Module with maXTouch® Technology. The application displays an image, text and a button which accepts user touch events.
+on [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/Developmenttools/ProductDetails/DM320113) using LCC software display controller to drive the [High-Performance 4.3\" WQVGA Display Module with maXTouch® Technology](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005-4). The application displays an image, text and a button which accepts user touch events.
 
 ![Microchip Technology](images/lcug_legatu_quickstart.png)
 
 You can find the final legato_quickstart source files in the gfx repository installation in the apps/legato_quickstart/firmware directory.
 
-Graphics projects consist of two projects: MPLABX Harmony project and Legato graphics project. Setting up a new Harmony project in MPLABX is aided by a wizard that guides you step-by-step through the project creation process. The wizard prompts you to enter the settings needed for that particular type of project and creates the project for you. Setting of the Legato composer project is also aided by a wizard that guides the Legato graphics designer project creation. these steps are illustrated below:
+Graphics projects consist of two projects: 
 
+* MPLABX Harmony project
+* Legato composer project. 
+
+Setting up a new Harmony project in MPLABX is aided by a wizard that guides you step-by-step through the project creation process. The wizard prompts you to enter the settings needed for that particular type of project and creates the project for you. Setting of the Legato composer project is also aided by a wizard that guides the Legato graphics designer project creation. These steps are illustrated below.
 
 # Creating the MPLABX project
 
@@ -126,7 +130,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 
 
-## Creating the Legato project
+# Creating the Legato project
 
 
 
