@@ -1,0 +1,26 @@
+# ![Microchip Technology](images/mhgs.png) Legato Composer Tutorials
+
+## Introduction
+
+These tutorials provide how-to guides and best practices for using Legato Composer to perform specific technical tasks.
+
+### Quickstart Composer tutorials
+
+* [Create a new design](./UserGuide-LGC_CreateNewDesign)
+* [How to add a widget](./UserGuide-LGC_AddWidget)
+* [How to add a scheme](./UserGuide-LGC_AddScheme)
+* [How to add a screen](./UserGuide-LGC_AddScreen)
+* [How to enable and add widget events](./UserGuide-LGC_AddWidgetEvents)
+* [How to enable and add screen events](./UserGuide-LGC_AddScreenEvents)
+
+***
+
+If you are new to MPLAB Harmony, you should probably start with these tutorials:
+
+* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
+* [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
+* [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
+
+***
+
+**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).
