@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) Creating a New Design
 
-Create a new design in Legato composer is made simple by using the new project wizard that guides you step-by-step through the project creation process. The wizard prompts you to enter the settings needed and help to create the necessary files for you. You can start with the standard UI template or create a design from scratch.
+Creating a new design in Legato composer is made simple by using the new project wizard that guides you step-by-step through the project creation process. The wizard prompts you to enter the settings needed and help to create the necessary files for you. You can start with the standard UI template or create a design from scratch.
 
 When you have completed the steps, Legato composer automatically establishes the screen designer based upon the settings defined by the wizard.
 
@@ -44,10 +44,18 @@ For this tutorial we will use the basic quickstart template UI which is similar 
 
 ![Microchip Technology](images/lcug_wizard_project_template.png)
 
-
 Click **finish** to finalize your new project.
 
 
+Click **File > Save** to finalize your new design addition.
+
+![Microchip Technology](images/lcug_quickstart_save.png)
+
+***
+
+# Next Step
+
+In Create New Design tutorial, you learned how to use the New Project Wizard to create a template based UI design. At this point, you’re ready to start making additions. Go to the next tutorial in this series: [How to add a widget](./UserGuide-LGC_AddWidget).
 
 ***
 
