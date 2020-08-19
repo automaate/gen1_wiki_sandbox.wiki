@@ -10,20 +10,20 @@ The wizard creates a generate cache file (.zip) and a desgin file (.zip) file.
 
 ## Display Configuration
 
-The wizard supports a **display configuration** setting. To set the display resolution enter a qualifed width and height in the **Width** and **Height** fields. Alternatively, the **Presets** selection can be used to automatically set width and height by selecting one of the predefined resolutions. For example, the image below uses the **HVGA** Preset which automatically set the resolution to 480x320.
+The wizard supports a **display configuration** setting. To set the display resolution enter a qualifed width and height in the **Width** and **Height** fields. Alternatively, the **Presets** selection can be used to automatically set width and height by selecting one of the predefined resolutions. For this tutorial we will use the **HVGA** Preset which automatically set the resolution to 480x320.
 
 ![Microchip Technology](images/lcug_wizard_display_resolution.png)
 
 ## Color Mode
 
 The wizard supports a **Color Mode** setting. To set the color mode, select a color format from the available options.
-For example, the image below has selected RGB_565 which is 16bits per pixel. A size of a single frame buffer is displayed to provide an estimate of the amount of video memory required to support display rendering.
+For this tutorial we will select colormode RGB_565 which is 16bits per pixel. A size of a single frame buffer is displayed to provide an estimate of the amount of video memory required to support display rendering.
 
 ![Microchip Technology](images/lcug_wizard_display_colormode.png)
 
 ## Memory Profile
 
-The wizard supports a **Memory Profile** setting. To set the memory profile, select a profile from the available options. This setting can be board specific. the Variable Heap is a Legato-managed pool used exclusively Legato Graphics Library.  IT is separate from the heap specified in MPLABX and are not connected.
+The wizard supports a **Memory Profile** setting. To set the memory profile, select a profile from the available options. This setting can be board specific. the Variable Heap is a Legato-managed pool used exclusively Legato Graphics Library.  It is separate from the heap specified in MPLABX and are not connected.
  
 The table below lists the memory settings for each profile.
 
@@ -32,13 +32,15 @@ The table below lists the memory settings for each profile.
 | Scratch Buffer Size (kb) | 16 | 20 | 16 | 16 | 16 |128 | 256 |
 | Variable Heap (bytes) | 4096 | 512 | 4096 | 4096 | 4096 | 131072 | 262144 |
 
-The profile example below, is using a default memory profile.
+For this tutorial we will use the default memory profile.
 
 ![Microchip Technology](images/lcug_wizard_display_memory.png)
 
 ## Project Template
 
-The wizard supports a **Project Template** setting. When selected, this setting automatically populates the screen designer window with a standardized UI. The example below, is using the standardized template UI which is similar to the legato_quickstart UI.
+The wizard supports a **Project Template** setting. When selected, this setting automatically populates the screen designer window with a basic quickstart design UI. The image below is the basic quickstart design template.
+
+For this tutorial we will use the basic quickstart template UI which is similar to the design used in legato_quickstart application.
 
 ![Microchip Technology](images/lcug_wizard_project_template.png)
 
