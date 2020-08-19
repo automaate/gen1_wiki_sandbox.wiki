@@ -35,7 +35,7 @@ Click **File > Save** to finalize your new label addition.
 
 # Next Step
 
-In Add new Widget tutorial, you learned how to use the Toolbox pane to select and add a new Label widget to your existing screen design. You also learn that the Label's position and size properties can be set using the Object Editor. You also learned that the color of the Label is defaulted to grey. At this point, you’re ready to add a Scheme to affect the color of the Label and text. Go to the next tutorial in this series: [How to add a scheme](./UserGuide-LGC_AddScheme).
+In Add new Scheme tutorial, you learned how to use the Scheme pane to add a new Scheme to your existing screen design.  You also learned that the scheme can be assign to the LabelWidget create in the previous tutorial. At this point, you’re ready to add a String to view on top of the LabelWidget. Go to the next tutorial in this series: [How to add a string](./UserGuide-LGC_AddString).
 
 ***
 

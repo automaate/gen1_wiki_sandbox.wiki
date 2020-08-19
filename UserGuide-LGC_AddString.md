@@ -41,7 +41,8 @@ Click **File > Save** to finalize your new label addition.
 
 # Next Step
 
-In Add new Widget tutorial, you learned how to use the Toolbox pane to select and add a new Label widget to your existing screen design. You also learn that the Label's position and size properties can be set using the Object Editor. You also learned that the color of the Label is defaulted to grey. At this point, you’re ready to add a Scheme to affect the color of the Label and text. Go to the next tutorial in this series: [How to add a scheme](./UserGuide-LGC_AddScheme).
+In Add new String tutorial, you learned how to use the String Manager window to add a new string to your existing screen design. You also learn that the string name, value and font values can be set in the manager. You also learn that the Object Editor can be used to set the String to be used by the LabelWidget. At this point, you’re ready to add a new screen to transition to when the eisting QuickStart button recieves an input event. Go to the next tutorial in this series: [How to add a screen](./UserGuide-LGC_AddScreen).
+
 
 ***
 
