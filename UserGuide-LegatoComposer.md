@@ -14,8 +14,8 @@ For information about the accessibility of this product, see [Accessibility Feat
 
 ## Topics
 
-* [Get Familar with Composer](.UserGuide-LGC_GetFamilarWithComposer)
-* [Legato Composer Tutorials](./UserGuide-LGC_LegatoComposerTutorials)
+* [Get Familar with Composer](./UserGuide-LGC_GetFamilarWithComposer)
+* [Get Started with Tutorials](./UserGuide-LGC_LegatoComposerTutorials)
 <!---
 * [Explore Legato Composer](./UserGuide-LGC_ExploreLegatoComposer)
 -->
