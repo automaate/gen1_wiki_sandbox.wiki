@@ -9,9 +9,6 @@ Take a few moments to familiarize yourself with the main sections of the Legato 
 <details><summary>Overview of the User Interface</summary>
 <p>
 
-</p>
-</details>
-
 ### Main menu bar
 
 contains menus that you can use to perform these tasks:
