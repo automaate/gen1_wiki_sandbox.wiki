@@ -9,6 +9,7 @@ These tutorials provide how-to guides and best practices for using Legato Compos
 * [Create a new design](./UserGuide-LGC_CreateNewDesign)
 * [How to add a widget](./UserGuide-LGC_AddWidget)
 * [How to add a scheme](./UserGuide-LGC_AddScheme)
+* [How to add a string](./UserGuide-LGC_AddString)
 * [How to add a screen](./UserGuide-LGC_AddScreen)
 * [How to enable and add widget events](./UserGuide-LGC_AddWidgetEvents)
 * [How to enable and add screen events](./UserGuide-LGC_AddScreenEvents)
