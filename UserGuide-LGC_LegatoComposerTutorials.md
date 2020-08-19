@@ -4,7 +4,7 @@
 
 These tutorials provide how-to guides and best practices for using Legato Composer to perform specific technical tasks.
 
-### Quickstart Composer tutorials
+### Legato Composer Tutorials
 
 * [Create a new design](./UserGuide-LGC_CreateNewDesign)
 * [How to add a widget](./UserGuide-LGC_AddWidget)

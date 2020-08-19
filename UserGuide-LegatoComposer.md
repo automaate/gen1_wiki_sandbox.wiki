@@ -1,8 +1,8 @@
-# ![Microchip Technology](images/mhgs.png) MPLAB® Harmony Graphics Composer (MHGC) User Guide
+# ![Microchip Technology](images/mhgs.png) Legato Graphics Composer User Guide
 
 ## Introduction
 
-The MPLAB® Harmony Graphics Composer (MHGC) is a graphical user interface design tool that is integrated as part of MPLAB Harmony Configurator (MHC). Tightly coupled with the Legato library, this tool enables you to easily configure and visually design user interfaces for MPLAB Harmony Graphics Suite applications.
+Legato Graphics Composer is a graphical user interface design tool in MPLAB Harmony Graphics Suite that is integrated as part of MPLAB Harmony Configurator (MHC). Tightly coupled with the Legato library, this tool enables you to easily configure and visually design user interfaces for MPLAB Harmony Graphics Suite applications.
 
 <!---
 ## What's New

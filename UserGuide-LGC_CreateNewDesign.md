@@ -1,25 +1,42 @@
 # ![Microchip Technology](images/mhgs.png) Creating a New Design
 
-Create a new project in Legato composer is made simple by using the new project wizard that guides you step-by-step through the project creation process. The wizard prompts you to enter the settings needed and help to create the necessary files for you. You can create your own project design or use the standard template.
+Create a new design in Legato composer is made simple by using the new project wizard that guides you step-by-step through the project creation process. The wizard prompts you to enter the settings needed and help to create the necessary files for you. You can start with the standard UI template or create a design from scratch.
 
 When you have completed the steps, Legato composer automatically establishes the screen designer based upon the settings defined by the wizard.
 
-To create a new project, select **File > New** and select **Yes** when prompted to **Create New Design?**. Follow the instructions of the wizard.
+To create a new project, select **File > New**. Select **Yes** when prompted to **Create New Design?**. Follow the instructions of the wizard.
 
 The wizard creates a generate cache file (.zip) and a desgin file (.zip) file.
 
-The wizard supports a **display configuration** setting. To set the display resolution enter a qualifed width and height in the **Width** and **Height** fields. Alternatively, the **Presets** selection can be used to automatically set width and height by selecting one of the predefined resolutions. For example, the image below set Presets to HVGA which automatically set the resolution to 480x320.
+## Display Configuration
+
+The wizard supports a **display configuration** setting. To set the display resolution enter a qualifed width and height in the **Width** and **Height** fields. Alternatively, the **Presets** selection can be used to automatically set width and height by selecting one of the predefined resolutions. For example, the image below uses the **HVGA** Preset which automatically set the resolution to 480x320.
 
 ![Microchip Technology](images/lcug_wizard_display_resolution.png)
+
+## Color Mode
 
 The wizard supports a **Color Mode** setting. To set the color mode, select a color format from the available options.
 For example, the image below has selected RGB_565 which is 16bits per pixel. A size of a single frame buffer is displayed to provide an estimate of the amount of video memory required to support display rendering.
 
 ![Microchip Technology](images/lcug_wizard_display_colormode.png)
 
-The wizard supports a **Memory Profile** setting. To set the memory profile, select a profile from the available options. This setting is board specific. The example below, is using a default memory profile.
+## Memory Profile
+
+The wizard supports a **Memory Profile** setting. To set the memory profile, select a profile from the available options. This setting can be board specific. the Variable Heap is a Legato-managed pool used exclusively Legato Graphics Library.  IT is separate from the heap specified in MPLABX and are not connected.
+ 
+The table below lists the memory settings for each profile.
+
+| Memory | Default | M0 | M4 | M7 | MZEF/MZDA (WQVGA) | MZDA WVGA | MPU |
+| ------ | ------- | -- | -- | -- | ----------------- | --------- | --- | 
+| Scratch Buffer Size (kb) | 16 | 20 | 16 | 16 | 16 |128 | 256 |
+| Variable Heap (bytes) | 4096 | 512 | 4096 | 4096 | 4096 | 131072 | 262144 |
+
+The profile example below, is using a default memory profile.
 
 ![Microchip Technology](images/lcug_wizard_display_memory.png)
+
+## Project Template
 
 The wizard supports a **Project Template** setting. When selected, this setting automatically populates the screen designer window with a standardized UI. The example below, is using the standardized template UI which is similar to the legato_quickstart UI.
 
