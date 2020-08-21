@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) Add a New String
 
-It’s time to add a new string. You’ll start by working on the user interface created from Add a New Scheme tutorial.
+It’s time to add a new string. You’ll start by working on the user interface created from Add a New Font tutorial.
 
 The readability of Legato UIs can be modified with Strings. A String is a container which holds a character encoding and fonts and glyphs. Strings are use to make UIs more understandable and usable. They are use for Labels, Buttons and other readability objects.
 
@@ -18,15 +18,18 @@ The String manager is used to create new strings.
 
 ![Microchip Technology](images/lcug_quickstart_stringadd.png)
 
-2.  Rename the **String** to **LabelWidgetString**. Select **String**. This will activate the **String** edit field left of the list. Use the Name field to rename String to **LabelWidgetString**. An optional description can be applied. Insert **QuickStart** in the Value field. Lastly, set Font to **NotoSans_Regular**. 
+2.  Rename the **String** to **LabelWidgetString**. Select **String**. This will activate the **String** edit field left of the list. Use the Name field to rename String to **LabelWidgetString**. An optional description can be applied. Insert **QuickStart** in the Value field. Lastly, set Font to **LabelWidgetFont**. 
 
 ![Microchip Technology](images/lcug_quickstart_stringrename.png)
 
 3. Close the String Manager.
 
-3.  Use the Object Editor to set the string value for LabelWidget. The text string will be viewed immediately, the text color takes on the value of the LabelWidgetScheme.
+3.  Use the Object Editor to set the string value for LabelWidget. Under Label, click the field next 
+to **String** this will display the **Select String** panel. Select **LabelWidgetString** The text string will be viewed immediately, the text color takes on the value of the **LabelWidgetScheme**.
 
 ![Microchip Technology](images/lcug_quickstart_stringlabel.png)
+
+![Microchip Technology](images/lcug_quickstart_labelstringset.png)
 
 The result of the LabelWidgetString addition is illustrated below:
 
