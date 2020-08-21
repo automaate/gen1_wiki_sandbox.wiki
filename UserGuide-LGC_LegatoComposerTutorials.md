@@ -4,7 +4,7 @@
 
 These tutorials provide how-to guides and best practices for using Legato Composer to perform specific technical tasks.
 
-### Legato Composer Tutorials
+### Quickstart Composer Tutorials
 
 * [Create a new design](./UserGuide-LGC_CreateNewDesign)
 * [How to add a widget](./UserGuide-LGC_AddWidget)
@@ -19,6 +19,9 @@ These tutorials provide how-to guides and best practices for using Legato Compos
 on show and on hide event best practices
 ** benchmark event reference
 -->
+
+### Advanced Composer Tutorials
+
 
 ***
 

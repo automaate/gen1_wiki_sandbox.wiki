@@ -14,16 +14,20 @@ Enable the release event
 
 ![Microchip Technology](images/lcug_quickstart_eventqsbutton.png)
 
-In the Object editor under Events section, enable **Released**. Alternatively, you can click **Project->Event Manager** to display the Event Manager. Upon MHC generate, the following event callback code will be generated:
+In the Object editor under Events section, enable **Released**. Alternatively, you can click **Project->Event Manager** to display the Event Manager. 
 
 ![Microchip Technology](images/lcug_quickstart_eventmanagerqsbuttton.png)
 
+Upon MHC generate, the following event callback code will be generated:
+
 **le_gen_screen_Screen0.h**
+
     // event handlers
     // !!THESE MUST BE IMPLEMENTED IN THE APPLICATION CODE!!
     void event_Screen0_qsButton_OnReleased(leButtonWidget* btn);
 
 **le_gen_screen_Screen0.c**
+
     Screen0_qsButton->fn->setReleasedEventCallback(Screen0_qsButton, event_Screen0_qsButton_OnReleased); |
 
 **app_Screen0.c** - We recommend users create a separate applicaton file for each screen. Event handlers defined in le_gen_screen_Screen0.h should be implemented in your app_Screen0.c file. Implemented the following code in your app_Screen0.c file.
