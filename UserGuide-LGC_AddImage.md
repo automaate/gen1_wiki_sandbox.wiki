@@ -38,7 +38,7 @@ Click **File > Save** to finalize your new Screen addition.
 # Next Step
 
 In Add new Image tutorial, you learned how to use the Image Manager to import a new image to your existing design. You learned to set the image onto a button. You also learn to set button properties to make a clean and clear button presentation. At this point, you’re ready to add a new widget event to transition between screens.
-Go to the next tutorial in this series: [How to add a Event](./UserGuide-LGC_AddEvent).
+Go to the next tutorial in this series: [How to add a Event](./UserGuide-LGC_AddWidgetEvents).
 
 
 ***

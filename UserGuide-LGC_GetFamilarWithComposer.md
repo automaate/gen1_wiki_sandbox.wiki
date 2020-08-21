@@ -4,15 +4,15 @@ Legato composer includes everything you need to create a UI design. It provides 
 
 Referencing the image below, take a few moments to familiarize yourself with the main sections of the Legato composer workspace: 
 
-* **1. Main menu bar**. At the top of the workspace are user menus that you can use to perform project tasks and configure your work environment.
-* **2. Toolbar bar**. Below the main menu is the toolbar. It contains convienence icons that you can click to perform commonly used tasks such as saving files and generating code.
-* **3. Screen Tree Pane**. At the top left is the screen tree pane. It maintains a tree list of screen items which includes layers and tool box objects.
-* **4. Screen and Scheme Pane**. At the bottom left are screen and scheme panes, where you create one or more screens and schemes. Each screen will contain layers and each layer will contain widgets. Schemes define color layout. They can be assigned to objects.
-* **5. Screen designer**. The middle of the workspace is the screen designer. It contains one or more screens that you create and design in composer.
-* **6. Console**. The middle of the workspace is the screen designer. It contains one or more screens that you create and design in composer.
-* **7. Tool Box Pane**. At the top right side of the screen designer is the tool box. It contains a gallery of
+1. **Main menu bar**. At the top of the workspace are user menus that you can use to perform project tasks and configure your work environment.
+2. **Toolbar bar**. Below the main menu is the toolbar. It contains convienence icons that you can click to perform commonly used tasks such as saving files and generating code.
+3. **Screen Tree Pane**. At the top left is the screen tree pane. It maintains a tree list of screen items which includes layers and tool box objects.
+4. **Screen and Scheme Pane**. At the bottom left are screen and scheme panes, where you create one or more screens and schemes. Each screen will contain layers and each layer will contain widgets. Schemes define color layout. They can be assigned to objects.
+5. **Screen designer**. The middle of the workspace is the screen designer. It contains one or more screens that you create and design in composer.
+6. **Console**. The middle of the workspace is the screen designer. It contains one or more screens that you create and design in composer.
+7. **Tool Box Pane**. At the top right side of the screen designer is the tool box. It contains a gallery of
 containers, input and display widgets. These are used to define user-interface.
-* **8. Screen and Scheme Editor Pane**. At the bottom leftare the editor panes. They are editors for objects and schemes and contain a list of properties for schemes and objects.
+8. **Screen and Scheme Editor Pane**. At the bottom leftare the editor panes. They are editors for objects and schemes and contain a list of properties for schemes and objects.
 
 
 # ![Microchip Technology](images/lcug_legato_composer.png)
