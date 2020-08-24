@@ -25,7 +25,7 @@ When you have completed the steps, Legato composer automatically establishes the
 
 ## Display Configuration
 
-The wizard supports a **display configuration** input to set the display resolution. You can you one of the available **Presets** or enter **Width** and **Height** values individually. For this tutorial, we will use HVGA preset to set 480x320.
+The wizard supports a **display configuration** input to set the display resolution. You can you one of the available **Presets** or enter **Width** and **Height** values individually. For this tutorial, we will use **HVGA** preset to set 480x320.
 
 2. Select  **Presets** dropdown and select **HVGA**. Click **Apply**. Click **Next**
 
@@ -34,7 +34,7 @@ The wizard supports a **display configuration** input to set the display resolut
 
 ## Color Mode
 
-The wizard supports a **Color Mode** setting. For this tutorial we will use colormode RGB_565 which is 16bits per pixel. The size of a single frame buffer is displayed to provide an estimate of the amount of video memory required to support display rendering.
+The wizard supports a **Color Mode** setting. For this tutorial we will use colormode **RGB_565** which is 16bits per pixel. The size of a single frame buffer is displayed to provide an estimate of the amount of video memory required to support display rendering.
 
 3. Select option **RGB_565**. Click **Next**
 
@@ -42,7 +42,7 @@ The wizard supports a **Color Mode** setting. For this tutorial we will use colo
 
 ## Memory Profile
 
-The wizard supports a **Memory Profile** setting.  This setting can be board specific. The Variable Heap is a Legato-managed pool used exclusively Legato Graphics Library.  It is separate from the heap specified in MPLABX and are not connected. 
+The wizard supports a **Memory Profile** setting.  This setting can be board specific. The Variable Heap is a Legato-managed pool used exclusively used in the Legato Graphics Library.  It is separate from the heap specified in MPLABX and are not connected. 
 
 The table below lists the memory settings for each profile.
 
@@ -53,7 +53,7 @@ The table below lists the memory settings for each profile.
 
 For this tutorial we will use the default memory profile.
 
-4. Select a **default** profile. Click **Next**
+4. Select a **Default** profile. Click **Next**
  
 ![Microchip Technology](images/lcug_wizard_display_memory.png)
 
@@ -61,7 +61,7 @@ For this tutorial we will use the default memory profile.
 
 The wizard supports a **Project Template** setting. When selected, this setting automatically populates the screen designer window with a basic quickstart design UI. The image below is the basic quickstart design template.
 
-For this tutorial we will use the basic quickstart template UI which is similar to the design used in legato_quickstart application. This design has one interface (screen0). Later in this tutorial, we will create another interface (screen0).
+For this tutorial we will use the basic quickstart template UI which is similar to the design used in legato_quickstart application. This design has one interface (screen0). Later in this tutorial, we will create another interface (screen1).
 
 5. Select **Start with a basic quckstart project template**. Click **Next**
 
@@ -89,7 +89,7 @@ Applicaton project files are not generated. We recommend to store customer (appl
 See table for recommendations
 
 | Files | Location | Example | User |
-| ------| --- |
+| ------| --- | ---- | ---- |
 | Generated Files | firmware/src/config/default/gfx/legato/generated | le_gen_screen_Screen0.h le_gen_screen_Screen0.c | No |
 | User files | firmware/src | app.h app.c app_Screen0.h app_Screen0.c app_Screen1.h app_Screen2.h | Yes |
 
@@ -98,7 +98,7 @@ See table for recommendations
 
 # Next Step
 
-In this guide, you learned how to use the **New Project Wizard** to create a template based UI design. We also learn that this design has one Screen and several Widgets. This is a simple design. We will have to add more to the design support additional screens, widgets, user interactions and transitions. At this point, you’re ready to start adding service elements. The key service elements are: fonts, images, strings, and schemees. Go to the next guide in this tutorial: [How to Add a Service Elements](./UserGuide-LGC_AddElements).
+In this guide, you learned how to use the **New Project Wizard** to create a template based UI design. We also learn that this design has one Screen and several Widgets. This is a simple design. We will have to add more to the design support additional screens, widgets, user interactions and transitions. At this point, you’re ready to start adding assets. The key assets are: fonts, images, strings, and schemees. Go to the next guide in this tutorial: [How to Add Assets](./UserGuide-LGC_AddAssets).
 
 ***
 
