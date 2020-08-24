@@ -12,10 +12,10 @@ These tutorials provide how-to guides and best practices for using Legato Compos
 
 * [Create a New Project](./UserGuide-LGC_CreateNewProject)
 * [Create a New Screen](./UserGuide-LGC_CreateNewScreen)
-* [Create a New Scheme](./UserGuide-LGC_CreateNewScheme)
-* [Create a New Font](./UserGuide-LGC_CreateNewFont)
-* [Create a New String](./UserGuide-LGC_CreateNewString)
-* [Create a New Event](./UserGuide-LGC_CreateNewEvent)
+* [Create a New Scheme](./UserGuide-LGC_CreateScheme)
+* [Create a New Font](./UserGuide-LGC_CreateFont)
+* [Create a New String](./UserGuide-LGC_CreateString)
+* [Create a New Event](./UserGuide-LGC_CreateEvent)
 <!--
 * [How to add a widget](./UserGuide-LGC_AddWidget)
 * [How to add a scheme](./UserGuide-LGC_AddScheme)

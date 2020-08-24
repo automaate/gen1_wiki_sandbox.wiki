@@ -1,261 +1,25 @@
-# ![Microchip Technology](images/mhgs.png) Getting Started Quickly
+# ![Microchip Technology](images/mhgs.png) Legato Graphics Composer User Guide
 
-Legato composer getting started quickly tutorial is based on the [legato_quickstart]() application. The legato_quickstart application provides a touch-enabled starting point for the legato graphics library. This solution is available for all Microchip supported development kits.
+## Introduction
 
-In this tutorial, we teach basic composer use by recreating the legato_quickstart application running 
-on [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/Developmenttools/ProductDetails/DM320113) using LCC software display controller to drive the [High-Performance 4.3\" WQVGA Display Module with maXTouch® Technology](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320005-4). The application displays an image, text and a button which accepts user touch events.
+Legato Graphics Composer is a graphical user interface design tool in MPLAB Harmony Graphics Suite that is integrated as part of MPLAB Harmony Configurator (MHC). Tightly coupled with the Legato library, this tool enables you to easily configure and visually design user interfaces for MPLAB Harmony Graphics Suite applications.
 
-![Microchip Technology](images/lcug_legatu_quickstart.png)
+<!---
+## What's New
 
-You can find the final legato_quickstart source files in the gfx repository installation in the apps/legato_quickstart/firmware directory.
+## Accessibility Notice
 
-Graphics projects consist of two projects: 
+For information about the accessibility of this product, see [Accessibility Features](./UserGuide-LGC_Accessibility) of Legato graphics composer.
+-->
 
-* MPLABX Harmony project
-* Legato composer project. 
+## Topics
 
-Setting up a new Harmony project in MPLABX is aided by a wizard that guides you step-by-step through the project creation process. The wizard prompts you to enter the settings needed for that particular type of project and creates the project for you. Setting of the Legato composer project is also aided by a wizard that guides the Legato graphics designer project creation. These steps are illustrated below.
-
-# Creating the MPLABX project
-
-## Install MHC
-To install MHC, follow the [Harmony V3 MHC installation guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki). Upon completion, proceed to **Configure Hardware** steps below.
-
-## Configure Hardware
-
-SAM E70 Xplained Ultra board configuration is simply a board to PC connection using a standard USB A to micro-B cable. The connection provides power and debug communication. The connection is illustrated in the image below: 
-
-![](images/quickstart_e70_connect.png)
- 
-### Configure the 4.3” WQVGA Display 
-* Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used on the SAM E70 Xplained Ultra kit.
-
-![Microchip Technology](images/quickstart_e70_display_back.png)
-
-* Release the ribbon cable from the interposer board. 
-* Release the black clamp on the E70’s J2 connector and turn the display over. 
-* Insert the ribbon cable into J2 and close the clamp.
-
-![Microchip Technology](images/quickstart_e70_ribbon_cable.png)
-
-![Important](images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board.
-
-## Run MPLABX
-
-* **Launch the MPLAB X IDE**. 
-    * From the File pull-down menu, select **New Project**. This will display the New Project dialog window. 
-    * Proceed to **Creating New Project Tutorial Steps**
-
-# Creating New Project Tutorial Steps
-
-1. **Choose Project.**
-
-* In Categories: window, Click **Microchip Embedded**
-* In Projects window, Click **32-bit MPLAB Harmony Project**
-* Click **Next**. 
-
-![Microchip Technology](images/quickstart_chooseproject.png)
-
-![Important](images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
-
-2. **Framework Selection.** 
-* Set **Framework Path:** to your Harmony v3 root installation directory. This path is not set by default. You must enter the path used at installation. 
-* Select **Convert to Relative Path for Configuration**
-* Click **Next**.
-
-![Important](images/Important%20Star.png) The Launch Framework Downloader button is used to download or configure a local framework. Because you have already installed H3, this button click is not required.
-
-![Microchip Technology](images/quickstart_manageframework.png)
-
-3. **Project Settings.**  
-* The **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
-* Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70. 
-* Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB X. 
-* Click **Next**.
-
-![Microchip Technology](images/quickstart_namelocation.png)
-
-4. **Configuration Settings.** 
-* Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings.
-* Select for **Device Family:** drop down, `ATSAM`. 
-* Select for **Device Filter:** `same70`. This optional step helps narrow the possible device target selections to only this family.
-* Select for **Target Device:** drop down, `ATSAME70Q21B`. 
-* Click **Finish**.
-
-![Note](images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
-
-![Microchip Technology](images/quickstart_configsettings.png)
-
-* When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
-
-![Microchip Technology](images/cnga_launching_configurator.PNG)
-
-5. **Configuration Database Setup.** 
-* Select the following packages to load into the project:  `gfx`, `core`, and `bsp`.
-* Deselect all other packages.
-* Click **Launch**.
-
-![Microchip Technology](images/deep-dive_confdbsetup.png)
-
-* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
-
-![Microchip Technology](images/cnga_launching_configurator.PNG)
-
-* **Initial Project Graph**. The following will be displayed after project is loaded into MPLAB X.
-
-![Microchip Technology](images/quickstart_e70_default_pg.png)
-
-6. **Available Components BSP.**  
-* Expand **Board Support Packages (BSPs)**. 
-* Double-click **SAM E70 Xplained Ultra BSP** component.
-
-![Microchip Technology](images/cnga_available_components1.PNG)
-
-![Microchip Technology](images/cnga_project_graph2.PNG)
-
-7. **Available Components Template.** 
-* Expand **Graphics/Templates**. 
-* Double-click the **Aria Graphics w/ PDA TM4301B Display** template component. 
-
-![Microchip Technology](images/cnga_available_components2.PNG)
-
-* Several dialogs will be displayed during the process. When prompted to:
-   * "...activate these components?", select Yes. 
-   * "...automatically make these connections?", select Yes. 
-   * "...deactivate these components?", select Yes.
-
-* **Project Graph**. The following will be displayed after all components are loaded into MPLAB X.
-
-![Microchip Technology](images/cnga_project_graph3.PNG)
-
-
-
-# Creating the Legato project
-
-
-
-8. Launch the **Graphics Composer** from the MHC/Tools Menu:
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Launch%20MHGC.png)
-
-* When MHGC’s Welcome Dialog is displayed. Click the **Create a new project using the new project wizard** button.
-
-![Microchip Technology](images/quickstart_gc_newproject.png)
-
-![Important](images/Important%20Star.png) If the Welcome Dialog does not appear, it is because it had been disabled previously.  The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
-
-* In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Create%20New%20Design.png)
-
-9. In the New Project Wizard, for the **Color Mode** step, 
-* Select `RGB_565` 
-* Click **NEXT**.
-
-![Microchip Technology](images/cnga_color_mode.PNG)
-
-10. For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
-
-![Microchip Technology](images/cnga_memory_size.PNG)
-
-11. For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
-
-![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
-
-The MHGC window will display the following image:
-
-![Microchip Technology](images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
-
-12. Generate the application’s code for the first time. Select the **Generate Code** button of MHC’s window:
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Generate%20Code.png)
-
-Save the project’s configuration. Enter for **File name:** `sam_e70`.
-
-![Microchip Technology](images/cnga_save_database.PNG)
-
-Select `USER_ALL` as the Merge Strategy : 
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Generate%20Project%20USER_ALL.png)
-
-Click Generate: 
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Click%20Generate.png)
-
-Now the project’s initial software has been configured.
-
-**NOTE**: Here is a brief explanation of the different merge strategies that are available:
-* **ALL**: The user will be prompted with a merge window for all generated files. This includes files that have no user modifications but are changed because of changes in MHC configuration or component updates. (This choice is always the safest.)
-* **USER_ALL**: The user will always be prompted with a merge window for all generated files that contain user modifications.
-* **USER_RECENT**: The user will be prompted with a merge window for all generated files that contain recent user modifications.
-* **OVERWRITE**: All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
-
-13. **Project Properties dialog.**  Right mouse click on the project’s name and bring up the Project Properties dialog
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
-
-* Under **Hardware Tool**, select `EDBG`. 
-* Under **Compiler Toolchain**, select XC32 compiler `V2.20`. 
-* Click OK.
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
-
-14. Select **Run Main Project**. This button will build, program, and run the application.
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
-
-15. The following image should appear on the display:
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Final%20Display.png)
-
-
-
-
-
-
-
-## Creating the Legato Quickstart Project
-
-The following list highlights some of the tasks that you can perform using Legato Graphics Composer:
-
-* use a gallery of predefined containers and widgets to quickly create a UI design. You can then customize the design 
-by adding fonts, images, schemes, additional screens, and other items.
-
-* create and handle control events.
-
-* incoporate advanced design element. You can create multi-layers, alpha-blends, and other interesting features.
-
-* save and reuse the design for other projects
-
-### Launch Legato Graphics Composer
-
-You can start the Legato Graphics Composer from the MPLAB X IDE MHC menu. 
-
-1. Start MPLAB X 
-
-    * Open an existing project, select **File**->**Open Project** 
-    * Open the configurator, select **Tools**->**MPLAB Harmony 3 Configurator** 
-
-     ![Microchip Technology](images/lcug_launch_mhc.png)
-
-    * Open composer, select **MHC**->**Legato Graphics Composer**
-
-    ![Microchip Technology](images/lcug_launch_composer.png)
-
-Note: Depending on your deployment of Harmony, you might need to install the MPLAB Harmony 3 Configurator first. For information about installing or starting the designer, see the MPLAB Harmony 3 Configurator on the Microchip Support site. 
-
-The composer appears in a separate window. When the composer starts, the following events occur:
-
-A Legato composer session is launched, and the composer connects to MHC session. The user can then work on his designer project.
-    
-If there is a previous design associated with the project, the session loads the design.
-
-If there is no previous design, the session launches the welcome dialog. From the welcome dialog the user can either [create a new project using the new project wizard](./UserGuide-LGC_NewProjectWizard) or load an existing project.
-
-Tip: To determine your Legato Graphics Composer release, select **Help**->**About**.
-
+* [Getting Started](./UserGuide-LGC_GettingStarted)
+* [Get Familar with Composer](./UserGuide-LGC_GetFamilarWithComposer)
+* [Get Started with Tutorials](./UserGuide-LGC_LegatoComposerTutorials)
+<!---
+* [Explore Legato Composer](./UserGuide-LGC_ExploreLegatoComposer)
+-->
 
 ***
 
@@ -267,4 +31,4 @@ If you are new to MPLAB Harmony, you should probably start with these tutorials:
 
 ***
 
-**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues)
+**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).
