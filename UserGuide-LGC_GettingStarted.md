@@ -1,25 +1,33 @@
-# ![Microchip Technology](images/mhgs.png) Legato Graphics Composer User Guide
+# ![Microchip Technology](images/mhgs.png) Legato Installation
 
-## Introduction
+With Legato Composer, you can develop on Microchip PIC32 and SAM devices – MCU & MPU – with one UI technology and one library, minimizing your time-to-market and maximizing you cost savings.
 
-Legato Graphics Composer is a graphical user interface design tool in MPLAB Harmony Graphics Suite that is integrated as part of MPLAB Harmony Configurator (MHC). Tightly coupled with the Legato library, this tool enables you to easily configure and visually design user interfaces for MPLAB Harmony Graphics Suite applications.
+## Supported Platform
 
-<!---
-## What's New
+### Windows
 
-## Accessibility Notice
+Legato Composer is supported for Windows Platforms. For Windos you will grab precompiled dependencies for Legato Composer.
 
-For information about the accessibility of this product, see [Accessibility Features](./UserGuide-LGC_Accessibility) of Legato graphics composer.
--->
+*Core Dependencies*
 
-## Topics
+* [FreeType](https://www.freetype.org/)
+* [FreeImage](https://freeimage.sourceforge.io/)
+* [Zlib](http://www.zlib.net/)
+* [ZZiplib](http://zziplib.sourceforge.net/)
 
-* [Getting Started](./UserGuide-LGC_GettingStarted)
-* [Get Familar with Composer](./UserGuide-LGC_GetFamilarWithComposer)
-* [Get Started with Tutorials](./UserGuide-LGC_LegatoComposerTutorials)
-<!---
-* [Explore Legato Composer](./UserGuide-LGC_ExploreLegatoComposer)
--->
+### Linux
+
+Legato Composer is not supported for Linux Platforms. 
+
+* Download and install qt version 5.14.1: https://www.qt.io/download
+* [FreeType](https://www.freetype.org/)
+* [FreeImage](https://freeimage.sourceforge.io/)
+* [Zlib](http://www.zlib.net/)
+* [ZZiplib](http://zziplib.sourceforge.net/)
+
+### MacOSX
+
+Legato Composer is not supported for MacOSX Platforms. In future releases, MacOS X will be available.
 
 ***
 
