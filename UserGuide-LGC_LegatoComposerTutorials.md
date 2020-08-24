@@ -4,9 +4,10 @@
 
 These tutorials provide how-to guides and best practices for using Legato Composer to perform specific technical tasks.
 
-### Quickstart Composer Tutorials
+### Quickstart Tutorials
 
 * [Create a new design](./UserGuide-LGC_CreateNewDesign)
+<!-->
 * [How to add a widget](./UserGuide-LGC_AddWidget)
 * [How to add a scheme](./UserGuide-LGC_AddScheme)
 * [How to add a font](./UserGuide-LGC_AddFont)
@@ -15,6 +16,7 @@ These tutorials provide how-to guides and best practices for using Legato Compos
 * [How to add a image](./UserGuide-LGC_AddImage)
 * [How to enable and add widget events](./UserGuide-LGC_AddWidgetEvents)
 * [How to enable and add screen events](./UserGuide-LGC_AddScreenEvents)
+-->
 <!-- 
 on show and on hide event best practices
 ** benchmark event reference
@@ -22,6 +24,7 @@ on show and on hide event best practices
 
 ### Advanced Composer Tutorials
 
+* [Adjusting Scratch Buffer size](./UserGuide-LGC_AdjustScratchBufferSize)
 
 ***
 

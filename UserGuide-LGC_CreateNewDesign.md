@@ -1,30 +1,49 @@
 # ![Microchip Technology](images/mhgs.png) Creating a New Design
 
-Creating a new design in Legato composer is made simple by using the new project wizard that guides you step-by-step through the project creation process. The wizard prompts you to enter the settings needed and help to create the necessary files for you. You can start with the standard UI template or create a design from scratch.
+## New Project Wizard
+
+Creating a new design in Legato composer is made simple by using the **New Project Wizard** that guides you step-by-step through the project creation process. The wizard prompts you to enter the settings needed and help to establish the necessary project parameters. The wizard can also create a basic UI that you can use as a reference, otherwise you can create a design from scratch.
+
+The New Project Wizard panel is launched by selecting **File->New** from  Legato composer main menu bar. 
+
+# ![Microchip Technology](images/lcug_new_project.png) 
+
+Alternatively, you can use the **Create New Design** ![image](images/lcug_new_design_icon.png) icon. 
+
+Lastly, the wizard can also be launched from the **Welcome** dialog. The welcome dialog is displayed immediately after Legato composer is launched when there is no design file to associate with the current configuration. Select **Create a new project design using the new project wizard**.
+
+# ![Microchip Technology](images/lcug_welcome.png) 
+
+
+## In this tutorial
+
+In this tutorial, we will use the new project wizard to create a basic UI design. We will add to the basic UI design in the next tutorial.
 
 When you have completed the steps, Legato composer automatically establishes the screen designer based upon the settings defined by the wizard.
 
-To create a new project, select **File > New**. Select **Yes** when prompted to **Create New Design?**. Follow the instructions of the wizard.
-
-The wizard creates a generate cache file (.zip) and a desgin file (.zip) file.
+1. Select **File->New**. Select **Yes** when prompted to **Create New Design?**. Follow the instructions of the wizard.
 
 ## Display Configuration
 
-The wizard supports a **display configuration** setting. To set the display resolution enter a qualifed width and height in the **Width** and **Height** fields. Alternatively, the **Presets** selection can be used to automatically set width and height by selecting one of the predefined resolutions. For this tutorial we will use the **HVGA** Preset which automatically set the resolution to 480x320.
+The wizard supports a **display configuration** input to set the display resolution. You can you one of the available **Presets** or enter **Width** and **Height** values individually. For this tutorial, we will use HVGA preset to set 480x320.
+
+2. Select  **Presets** dropdown and select **HVGA**. Click **Apply**. Click **Next**
+
 
 ![Microchip Technology](images/lcug_wizard_display_resolution.png)
 
 ## Color Mode
 
-The wizard supports a **Color Mode** setting. To set the color mode, select a color format from the available options.
-For this tutorial we will select colormode RGB_565 which is 16bits per pixel. A size of a single frame buffer is displayed to provide an estimate of the amount of video memory required to support display rendering.
+The wizard supports a **Color Mode** setting. For this tutorial we will use colormode RGB_565 which is 16bits per pixel. The size of a single frame buffer is displayed to provide an estimate of the amount of video memory required to support display rendering.
+
+3. Select option **RGB_565**. Click **Next**
 
 ![Microchip Technology](images/lcug_wizard_display_colormode.png)
 
 ## Memory Profile
 
-The wizard supports a **Memory Profile** setting. To set the memory profile, select a profile from the available options. This setting can be board specific. the Variable Heap is a Legato-managed pool used exclusively Legato Graphics Library.  It is separate from the heap specified in MPLABX and are not connected.
- 
+The wizard supports a **Memory Profile** setting.  This setting can be board specific. The Variable Heap is a Legato-managed pool used exclusively Legato Graphics Library.  It is separate from the heap specified in MPLABX and are not connected. 
+
 The table below lists the memory settings for each profile.
 
 | Memory | Default | M0 | M4 | M7 | MZEF/MZDA (WQVGA) | MZDA WVGA | MPU |
@@ -34,28 +53,52 @@ The table below lists the memory settings for each profile.
 
 For this tutorial we will use the default memory profile.
 
+4. Select a **default** profile. Click **Next**
+ 
 ![Microchip Technology](images/lcug_wizard_display_memory.png)
 
 ## Project Template
 
 The wizard supports a **Project Template** setting. When selected, this setting automatically populates the screen designer window with a basic quickstart design UI. The image below is the basic quickstart design template.
 
-For this tutorial we will use the basic quickstart template UI which is similar to the design used in legato_quickstart application.
+For this tutorial we will use the basic quickstart template UI which is similar to the design used in legato_quickstart application. This design has one interface (screen0). Later in this tutorial, we will create another interface (screen0).
+
+5. Select **Start with a basic quckstart project template**. Click **Next**
 
 ![Microchip Technology](images/lcug_wizard_project_template.png)
 
-Click **finish** to finalize your new project.
+6. Click **Finish** to finalize your new project. 
+
+You will notice that this project has:
+
+* One Screen
+* One Layer
+* Several Widgets
+
+7. Click **File > Save** to finalize your new design addition. The project defaults to **NewGraphocsProject.zip**
+
+![Microchip Technology](images/lcug_quickstart_saveproject.png)
 
 
-Click **File > Save** to finalize your new design addition.
+## Legato Graphics File guidelines
 
-![Microchip Technology](images/lcug_quickstart_save.png)
+Legato graphics project files are generated via MHC generate button. These are stored in the project space. There is no need for modication. 
+
+Applicaton project files are not generated. We recommend to store customer (application) specific files outside the generated project space.
+
+See table for recommendations
+
+| Files | Location | Example | User |
+| ------| --- |
+| Generated Files | firmware/src/config/default/gfx/legato/generated | le_gen_screen_Screen0.h le_gen_screen_Screen0.c | No |
+| User files | firmware/src | app.h app.c app_Screen0.h app_Screen0.c app_Screen1.h app_Screen2.h | Yes |
+
 
 ***
 
 # Next Step
 
-In Create New Design tutorial, you learned how to use the New Project Wizard to create a template based UI design. At this point, you’re ready to start making additions. Go to the next tutorial in this series: [How to add a widget](./UserGuide-LGC_AddWidget).
+In this guide, you learned how to use the **New Project Wizard** to create a template based UI design. We also learn that this design has one Screen and several Widgets. This is a simple design. We will have to add more to the design support additional screens, widgets, user interactions and transitions. At this point, you’re ready to start adding service elements. The key service elements are: fonts, images, strings, and schemees. Go to the next guide in this tutorial: [How to Add a Service Elements](./UserGuide-LGC_AddElements).
 
 ***
 
