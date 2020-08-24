@@ -1,8 +1,8 @@
 # ![Microchip Technology](images/mhgs.png) Add a Behavior
 
-It’s time to behavior. You’ll start by working on the user interface created from Add Interface tutorial.
+It’s time to business logic behavior. You’ll start by working on the user interface created from Add Screen guide.
 
-Events adds behavior to your application. In this tutorial, we will add a widget and screen event. The Widget event will capture a released event on the **qsButton** to transition the display to the screen1 interface. Screen0 will capture a screen event. And then finally, the cancel button will capture a released event to transition the UI back to screen0.
+Events and business logic add behavior to your application. In this tutorial, we will add a event to respond to a release event on the qsButton widget. We will add logic to transition to screen1. On Screen1, we will add an event on the Exit button. We will add logic to transition back to screen0.
 
 ## Add a Release Event for qsButton
 
@@ -64,46 +64,47 @@ Upon MHC generate, the following event callback code will be generated:
     // event handlers
     void Screen1_OnShow()
     {
+        // Add business logic to respond to the OnShow event
+<!--
     Screen0_SplashHarmonyLogo->fn->setVisible(Screen0_SplashHarmonyLogo, LE_TRUE);
     Screen0_SplashHarmonyLogo->fn->setAlphaEnabled(Screen0_SplashHarmonyLogo, LE_FALSE);
+-->
     }
 
 Click **File > Save** to finalize your new event addition.
 
 
-## Add a Release Event for Cancel Button
+## Add a Release Event for ButtonWidget0 Button
 
 Enable the release event
 
-1. In the Screen designer or Screen Tree pane, select **qsButton** to activate its properties in the Object Editor.
-
-![Microchip Technology](images/lcug_quickstart_eventqsbutton.png)
+1. In the Screen designer or Screen Tree pane, select **ExitButton** to activate its properties in the Object Editor.
 
 In the Object editor under Events section, enable **Released**. Alternatively, you can click **Project->Event Manager** to display the Event Manager. 
 
-![Microchip Technology](images/lcug_quickstart_eventmanagerqsbuttton.png)
+![Microchip Technology](images/lcug_quickstart_eventexitreleased.png)
 
 Upon MHC generate, the following event callback code will be generated:
 
-**le_gen_screen_Screen0.h**
+**le_gen_screen_Screen1.h**
 
     // event handlers
     // !!THESE MUST BE IMPLEMENTED IN THE APPLICATION CODE!!
-    void event_Screen0_qsButton_OnReleased(leButtonWidget* btn);
+    void event_Screen1_ExitButton_OnReleased(leButtonWidget* btn);
 
-**le_gen_screen_Screen0.c**
+**le_gen_screen_Screen1.c**
 
-    Screen0_qsButton->fn->setReleasedEventCallback(Screen0_qsButton, event_Screen0_qsButton_OnReleased); |
+    Screen1_ExitButton->fn->setReleasedEventCallback(Screen1_ExitButton, event_Screen1_ExitButton_OnReleased);
 
-**app_Screen0.c** - We recommend users create a separate applicaton file for each screen. Event handlers defined in le_gen_screen_Screen0.h should be implemented in your app_Screen0.c file. Implemented the following code in your app_Screen0.c file.
+**app_Screen1.c** - We recommend users create a separate applicaton file for each screen. Event handlers defined in le_gen_screen_Screen0.h should be implemented in your app_Screen0.c file. Implemented the following code in your app_Screen1.c file.
 
     // event handlers
-    void event_Screen0_qsButton_OnReleased(leButtonWidget* btn)
+    void event_Screen1_ExitButton_OnReleased(leButtonWidget* btn)
     {
-        legato_showScreen(screenID_Screen1);                    // transition to screen1
+        legato_showScreen(screenID_Screen0);                    // transition to screen0
     }
 
-Click **File > Save** to finalize your new event addition.
+Click **File->Save** to finalize your new event addition.
 
 ![Microchip Technology](images/lcug_quickstart_save.png)
 

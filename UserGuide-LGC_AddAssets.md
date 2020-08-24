@@ -2,7 +2,7 @@
 
 It’s time to add a new assets. You’ll start by working on the user interface created from Add New Design.
 
- We need to a new Screen, informational text, color layout, and a exit button icon. Before we start with those new items we have to create foundational items caled assets to be used by future additions. These are:
+ We need to a new Screen, informational text, color layout, and a exit button icon. Before we start with those new items we have to create foundational items called assets to be used by future additions. These are:
 
 * Font
 * String
@@ -13,7 +13,7 @@ It’s time to add a new assets. You’ll start by working on the user interface
 
 The Font manager is used to create and manage fonts. Follow these steps to create a font:
 
-1. Select **Asset->Fonts** to launch the Font Manager window. You will notice that font **NotoSans_Regular** already exists. This was created by the New Project wizard. Legato is installed with an extensize set of fonts. These are located at: gfx/middleware/legato/composer/assets/font. We will add a new Font for our Text.
+1. Select **Asset->Fonts** to launch the Font Manager window. You will notice that font **NotoSans_Regular** already exists. This was created by the New Project wizard. Legato is installed with an extensize set of fonts. These are located at: *gfx/middleware/legato/composer/assets/font*. We will add a new Font for our Text.
 
 ![Microchip Technology](images/lcug_quickstart_fontmanager.png)
 
@@ -72,10 +72,6 @@ Click **Schemes** to view the Scheme pane. It appears at the bottom right of the
 
 ![Microchip Technology](images/lcug_quickstart_schemecolor.png)
 
-This scheme can be used by one or more Widgets. The result of the LabelScheme addition is illustrated below:
-
-![Microchip Technology](images/lcug_quickstart_schemeaddfinal.png)
-
 ## Add a Image
 
 The Image manager is used to add images to the project. Follow these steps to import an image:
@@ -90,8 +86,6 @@ Import a new image to the list of images. Select the image icon on the toolbar. 
 
 ![Microchip Technology](images/lcug_quickstart_imageimport.png)
 
-
-
 Click **File > Save** to finalize your new font addition.
 
 ![Microchip Technology](images/lcug_quickstart_save.png)
@@ -100,7 +94,7 @@ Click **File > Save** to finalize your new font addition.
 
 # Next Step
 
-In this tutorial, you learned how to use the Assets menu to create a font, string and image. You also learned to use the schemes tab to create a color layout (scheme). At this point, you’re ready to a New Screen.
+In this tutorial, you learned how to create Assets. You used the Assets menut to create font, string and image. You also learned to use the schemes tab to create a scheme (color layout) scheme. At this point, you’re ready to add a New Screen.
 Go to the next tutorial in this series: [How to add Screen](./UserGuide-LGC_AddScreen).
 
 
