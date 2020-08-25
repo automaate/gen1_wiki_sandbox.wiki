@@ -57,7 +57,6 @@ on show and on hide event best practices
 * [Allocating for the Fixed Pool and Variable Heap](./Allocating-For-Fixed-Pool-and-Variable-Heap)
 * [Managing Memory for JPEG Decoding](./Managing-Memory-For-JPEG-Decoding)
 * [Managing Memory for PNG Decoding](./Managing-Memory-For-PNG-Decoding)
-
 </p>
 </details>
 
