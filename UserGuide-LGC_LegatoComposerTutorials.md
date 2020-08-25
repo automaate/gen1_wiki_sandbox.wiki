@@ -6,24 +6,12 @@ These tutorials provide how-to guides and best practices for using Legato Compos
 
 ### Quickstart Tutorials
 
-* [How to Create a New design](./UserGuide-LGC_CreateNewDesign)
-   * How to Add A New Screen
-    * How to Add Background
-   * How to Add An Image
-    * How to Add Image Asset
-    * How to Add Image Widget
-   * How to Add Text
-    * How to Add Font
-    * How to Add String
-    * How to Add Label Widget
-   * How to Manage Colors
-    * How to Add Scheme
-    * How to Apply Scheme
-   * How to Add Interaction
-    * How to Add Button Widget
-    * How to Add Event
+* [How to Create a New design](./How-to-Create-a-New-Design)
 
+### Advanced Composer Tutorials
 
+* [How to Manage Memory](./How-to-Manage-Memory)
+* [How to Show Dynamic Labels](./How-to-Show-Dynamic-Labels)
 
 <!--
 ### Quickstart Guides
@@ -48,17 +36,6 @@ These tutorials provide how-to guides and best practices for using Legato Compos
 on show and on hide event best practices
 ** benchmark event reference
 -->
-
-### Advanced Composer Tutorials
-
-<details><summary>How To Manage Memory</summary>
-<p>
-* [Adjusting Scratch Buffer Size](./Adjusting-Scratch-Buffer-Size)
-* [Allocating for the Fixed Pool and Variable Heap](./Allocating-For-Fixed-Pool-and-Variable-Heap)
-* [Managing Memory for JPEG Decoding](./Managing-Memory-For-JPEG-Decoding)
-* [Managing Memory for PNG Decoding](./Managing-Memory-For-PNG-Decoding)
-</p>
-</details>
 
 ***
 

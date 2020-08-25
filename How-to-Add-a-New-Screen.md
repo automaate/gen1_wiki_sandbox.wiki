@@ -1,5 +1,12 @@
 # ![Microchip Technology](images/mhgs.png) Add a New Screen
 
+
+* [How to Add Background](./How-to-Add-Background)
+
+* [How to Add Background](./How-to-Add-a-Background)
+
+
+
 It’s time to add a new screen. You’ll start by working on the user interface created from Add New Assets.
 
 A UI is like a picture book. Where a complex book has many pages to communicate its message a more complex UI has many Screens to provide appropriate communication to the user. Pages in composer are called Screens. In this guide we will create a screen to display, Text, Image, and a button. The button will be used allow the user to transition from screen1 back to the Home Screen (screen0).
@@ -74,8 +81,8 @@ Click **File > Save** to finalize your new font addition.
 
 # Next Step
 
-In this tutorial, you learned how to use the Screens Pane to add a new interface to your existing design. You learn to add a image and a button. You also learn associate the image onto the button and change the the background color to match the image background. At this point, you’re ready to add behavior.
-Go to the next tutorial in this series: [How to add behavior](./UserGuide-LGC_AddBehavior).
+In this tutorial, you learned how to use the Screens Pane to add a new screen to your existing design.
+Go to the next tutorial in this series: [How to Add Background](./How-to-Add-Background).
 
 
 ***
