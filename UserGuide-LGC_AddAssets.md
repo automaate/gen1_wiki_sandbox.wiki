@@ -1,8 +1,8 @@
-# ![Microchip Technology](images/mhgs.png) Add a New Assets
+# ![Microchip Technology](images/mhgs.png) Add New Assets
 
 It’s time to add a new assets. You’ll start by working on the user interface created from Add New Design.
 
- We need to a new Screen, informational text, color layout, and a exit button icon. Before we start with those new items we have to create foundational items called assets to be used by future additions. These are:
+ We need to add a create a new Screen, add informational text, assign color, and provide a exit button icon. Before we start with those new items we have to create foundational items called assets to be used by future additions. These are:
 
 * Font
 * String

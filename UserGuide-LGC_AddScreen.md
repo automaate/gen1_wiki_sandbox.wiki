@@ -52,7 +52,7 @@ Text elements in a user interface design help to create a clear clean and attrac
 
 The first step in adding Text is to create a Font
 
-## Add a Label Widget for Text 
+## Add Text 
 
 The Toolbox pane appears at the top right of the screen designer area on the right side of Legato composer. If you don’t see the Toolbox pane, click **Window -> Reset Windows** in the menu bar.
 
