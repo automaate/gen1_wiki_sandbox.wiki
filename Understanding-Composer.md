@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Get Familar with Legato Composer
+# ![Microchip Technology](images/mhgs.png) Understanding Legato Composer
 
 Legato composer includes everything you need to create a UI design. It provides a gallary of widgets and containers. It supports multiple screens and layers. It provides property editors color schemes and objects. It is capable of creating designs that run on all Microchip hardware and a wide range of display resolutions. 
 

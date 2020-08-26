@@ -1,10 +1,10 @@
 # ![Microchip Technology](images/mhgs.png) Getting Started With Composer
 
-With Legato Composer, you can develop on Microchip PIC32 and SAM devices – MCU & MPU – with one UI technology and one library, minimizing your time-to-market and maximizing you cost savings.
+With Legato Composer, you can develop on Microchip PIC32 and SAM devices – MCU & MPU. Using cohesive UI design technology and a graphics library, composer minimizing your time-to-market and maximizing you cost savings.
 
 ## License
 
-[MPLAB Harmony License](https://github.com/automaate/gfx/blob/master/mplab_harmony_license.md)
+Legato Composer uses the  [MPLAB Harmony License](https://github.com/automaate/gfx/blob/master/mplab_harmony_license.md).
 
 ## System Requirements 
 

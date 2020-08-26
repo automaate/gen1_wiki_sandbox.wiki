@@ -4,17 +4,21 @@
 
 Add a Button widget to the screen. The button widget will provide a control to transition back to screen0.
 
-In the Toolbox under Input, drag the **Button** widget onto Screen1. Use the Object Editor to set its exact size and location. Set **Name** to **ExitButton**. Set **Position** to (435,4) and **Size** to (40,40). Set the button **Scheme** to **WhiteScheme**. Set its **Released Image** and **Pressed Image** to **Close**. Lastly, to give the button a flat clean look, set its **Border** field to **None**.
+1. In the Toolbox under Input, drag the **Button** widget onto Screen1. 
 
-![Microchip Technology](images/lcug_quickstart_screenbuttonprops.png)
+The size of the image is obtained using **Source Width** and **Source Height** in **Image Properties** found at **Assets -> Image** for **close**.
+
+![Microchip Technology](images/lcug_imageclose_props.png)
+
+2. Use the Object Editor to set its exact size and location. Under **Position** field, set **X** to **420** and **Y** to **10**. Under **Size** field, set **Width** to **50** and set **Height** to **50**.  Set the button **Scheme** to **WhiteScheme**. Set **Image** field to **close**.
+
+![Microchip Technology](images/lcug_buttonclose_props.png)
 
 ***
 
 # Next Step
 
-* Add a Layer to a Screen
-* Add an event
-* Add a panel to give it a background color
+In this guide, you learned how add a Button widget and set its properties. You also learned that a Button widget can display a icon using a Image asset by setting its Image field. Go to the next guide in this tutorial: [How to add Text](./How-to-Add-Text).
 
 ***
 

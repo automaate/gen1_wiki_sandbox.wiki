@@ -1,10 +1,10 @@
-# ![Microchip Technology](images/mhgs.png) How to Use the New Project Wizard
+# ![Microchip Technology](images/mhgs.png) How to create a New Project
 
 ## New Project Wizard
 
-Creating a new design in Legato composer is made simple by using the **New Project Wizard** that guides you step-by-step through the project creation process. The wizard prompts you to enter the settings needed and help to establish the necessary project parameters. The wizard can also create a basic UI that you can use as a reference, otherwise you can create a design from scratch.
+Creating a new design in Legato composer is made simple by using the **New Project Wizard** which guides you step-by-step through the project creation process. The wizard prompts you to enter the settings needed and help to establish the necessary project parameters. The wizard can also create a basic UI that you can use as starting point, otherwise you can create a design from scratch.
 
-The New Project Wizard panel is launched by selecting **File->New** from  Legato composer main menu bar. 
+The New Project Wizard panel is launched by selecting **File -> New** from  Legato composer main menu bar. 
 
 # ![Microchip Technology](images/lcug_new_project.png) 
 
@@ -21,7 +21,7 @@ In this tutorial, we will use the new project wizard to create a basic UI design
 
 When you have completed the steps, Legato composer automatically establishes the screen designer based upon the settings defined by the wizard.
 
-1. Select **File->New**. Select **Yes** when prompted to **Create New Design?**. Follow the instructions of the wizard.
+1. Select **File -> New**. Select **Yes** when prompted to **Create New Design?**. Follow the instructions of the wizard.
 
 ## Display Configuration
 
@@ -71,9 +71,13 @@ For this tutorial we will use the basic quickstart template UI which is similar 
 
 You will notice that this project has:
 
-* One Screen
-* One Layer
-* Several Widgets
+* Screen - base interface
+    * Layer - display interface
+        * Widgets - input and display objects
+* Schemes - color layouts
+* Assets - images, strings, fonts
+
+![Microchip Technology](images/lcug_new_project_design.png)
 
 7. Click **File > Save** to finalize your new design addition. The project defaults to **NewGraphocsProject.zip**
 

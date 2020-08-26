@@ -6,15 +6,15 @@ The Toolbox pane appears at the top right of the screen designer area on the rig
 
 1.  Drag a Label widget from the Toolbox to your screen.
 
-![Microchip Technology](images/lcug_quickstart_toolbox.png)
+![Microchip Technology](images/lcug_labelwidget_select.png)
 
 2.  Drag the Label widget so that it is positioned in the bottom half of the screen and centered.
 
 ![Microchip Technology](images/lcug_quickstart_labeldrop.png)
 
-3.  Use the Object Editor to set its exact size and location.
+3. Use the Object Editor to set its exact size and location. Under **Position** field, set **X** to **110** and **Y** to **252**. Under **Size** field, set **Width** to **263** and set **Height** to **50**.  Set the button **Scheme** to **LabelScheme**. Set **String** field to **LabelWidgetString**.
 
-![Microchip Technology](images/lcug_quickstart_labelposition.png)
+![Microchip Technology](images/lcug_labeltext_props.png)
 
 Note: the color of the Label is a default setting. In the next tutorial,  will create a new scheme LabelScheme and set our new Label's scheme property to LabelScheme.
 

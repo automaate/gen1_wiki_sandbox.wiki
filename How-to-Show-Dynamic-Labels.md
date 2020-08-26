@@ -6,7 +6,7 @@ This tutorial requires basic knowledge of the MPLAB Harmony Configurator and the
 
 1.	Create or open an existing MPLAB Harmony Graphics application that will run on your hardware.
 
-For this tutorial, we will use the **legato_quickstart_e70_xult_wqvga** demo in *Harmony/gfx/apps/legato_quickstart/* and open it in **MPLABX**.
+For this tutorial, we will use the **legato_quickstart_e70_xult_wqvga** demo located at: *<harmonyroot>/gfx/apps/legato_quickstart/* and open it in **MPLABX**.
 
 ![Microchip Technology](images/sdl_open_project.png)
 
@@ -25,7 +25,7 @@ For this tutorial, we will use the **legato_quickstart_e70_xult_wqvga** demo in 
 
 5.	In the **Font Assets** window, select the **NotoSans_BoldItalic** font and set the following properties:
 
-a.	Set **Size** to *60* and check *Antialias*
+a.	Set **Size** to *60* and check **Antialias**
 
 ![Microchip Technology](images/sdl_bolditalic.png)
 
@@ -45,7 +45,7 @@ b.	Under the **Glyphs** tab, add a **Glyph Range** and set the **Starting Charac
 
 ![Microchip Technology](images/sdl_set_counterstring.png)
 
-9.	In Composer, add a Label Widget from the Tool Box to the Screen Designer.
+9.	In Composer, add a **Label** Widget from the Tool Box to the Screen Designer.
 
 ![Microchip Technology](images/sdl_label_widget.png)
 
@@ -67,16 +67,16 @@ a.	Check the **Pressed** checkbox
 
 ![Microchip Technology](images/sdl_button_props.png)
 
-b.	Click the … button to the right of the checkbox to open the Event Editor window
+b.	Click the **…** button to the right of the checkbox to open the Event Editor window
 
 ![Microchip Technology](images/sdl_leftof.png)
 
-c.	Set Generate Mode to Declare Only. This will declare the button’s event handler function in the generated code, but we will define the function in the application code.
+c.	Set Generate Mode to **Declare Only**. This will declare the button’s event handler function in the generated code, but we will define the function in the application code.
 
 ![Microchip Technology](images/adl_set_generate_mode.png)
 
 
-d.	Click OK to close the Event Editor dialog box.
+d.	Click **OK** to close the Event Editor dialog box.
 
 15.	Go back to MHC and click the **Generate Code** button to regenerate the project with the Composer changes.
 
@@ -162,13 +162,6 @@ In other use cases where the string object can go in and out of scope, allocatio
 
 
 ![Microchip Technology](images/sdl_increment.png)
-
-***
-
-# Next Step
-
-In this tutorial, you learned how to use the Screens Pane to add a new interface to your existing design. You learn to add a image and a button. You also learn associate the image onto the button and change the the background color to match the image background. At this point, you’re ready to add behavior.
-Go to the next tutorial in this series: [How to Add a Image](./How-to-Add-a-Image).
 
 ***
 

@@ -8,12 +8,6 @@
 
 ***
 
-# Next Step
-
-In this guide, you learned how to use the **New Project Wizard** to create a template based UI design. We also learn that this design has one Screen and several Widgets. This is a simple design. We will have to add more to the design support additional screens, widgets, user interactions and transitions. At this point, you’re ready to start adding assets. The key assets are: fonts, images, strings, and schemees. Go to the next guide in this tutorial: [How to Add Assets](./UserGuide-LGC_AddAssets).
-
-***
-
 If you are new to MPLAB Harmony, you should probably start with these tutorials:
 
 * [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 

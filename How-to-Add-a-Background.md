@@ -1,27 +1,32 @@
-# ![Microchip Technology](images/mhgs.png) How-to Add Background
+# ![Microchip Technology](images/mhgs.png) How to add a Background
+
+
+By default, a new screen is added to the project with a transparent background. A transparent background has no color. It is best practices to add a Panel widget to add color. The Panel widget should fill the extent of the screen.
 
 # Add Panel
 
-screen1 is transparent. Add a Panel Widget to the screen to give it a background color.
+Add a Panel Widget to the screen to give it a background color.
 
 1. In the Toolbox under Containers, drag the **Panel** widget onto Screen1.
 
 ![Microchip Technology](images/lcug_quickstart_screenpaneldrag.png)
 
- Use the Object Editor to set its exact size and location. Set position to (0,0) and size to (480,320). 
-
+2.  Use the Object Editor to set its exact size and location. Under **Position** field, set **X** to **0** and **Y** to **0**. Under **Size* field, set **Width** to **480** and set **Height** to **320**.
+ 
 ![Microchip Technology](images/lcug_quickstart_screenpaneladd.png)
 
-Set its scheme to **WhiteScheme**. 
+3. Use the Object Editor to set its **Scheme** field to **WhiteScheme**. This will change the PanelWidget0 base color to the base color of WhiteScheme.
 
 ![Microchip Technology](images/lcug_quickstart_screenpanelcolor.png)
+
+
+There are no other property settings need at this time.
 
 ***
 
 # Next Step
 
-In this tutorial, you learned how to use the Screens Pane to add a new interface to your existing design. You learn to add a image and a button. You also learn associate the image onto the button and change the the background color to match the image background. At this point, you’re ready to add behavior.
-Go to the next tutorial in this series: [How to Add a Image](./How-to-Add-a-Image).
+In this guide, you learned how to use the Screens Pane to add a new interface to your existing design. You learn to add Label Widget to set a background color. At this point, you’re ready to add additional UI widgets. Go to the next tutorial in this series: [How to Add a Image](./How-to-Add-a-Image).
 
 ***
 

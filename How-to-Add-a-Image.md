@@ -1,25 +1,22 @@
-# ![Microchip Technology](images/mhgs.png) How to Add a Image
+# ![Microchip Technology](images/mhgs.png) How to add an Image
 
-It’s time to add a new image. You’ll start by working on the user interface created from Add a New Screen tutorial.
+It’s time to add a new image. You’ll start by working on the user interface created from [How to Add Background](./How-to-Add-a-Background).
 
-User interfaces are more engaging with Images. Images are more than just pictures; they have the power to make your design compelling and understandable. In this tutorial we will add a Image asset and a Image Widget to display the image.
+User interfaces are more engaging with Images. Images are more than just pictures; they have the power to make your design compelling and understandable. In this tutorial we will first add an Image asset and then a Image Widget to display the image assets.
 
-Adding an image is a two part process. First you have to upload the Image asset and then create a Widget for display. We guide you through this process in the following guides:
+Adding an image is a two part process. First you have to upload the Image asset and then create a Widget for display. In this guide we will use a Image Widget.
+
+We guide you through this process in the following guides:
 
 * [How to Add Image Asset](./How-to-Add-Image-Asset)
 * [How to Add Image Widget](./How-to-Add-Image-Widget)
-
-
-Click **File > Save** to finalize your new Screen addition.
-
-![Microchip Technology](images/lcug_quickstart_save.png)
+* [How to add a Button Widget](./How-to-Add-Button-Widget).
 
 ***
 
 # Next Step
 
-In Add new Image tutorial, you learned how to use the Image Manager to import a new image to your existing design. You learned to set the image onto a button. You also learn to set button properties to make a clean and clear button presentation. At this point, you’re ready to add a new widget event to transition between screens.
-Go to the next tutorial in this series: [How to add a Event](./UserGuide-LGC_AddWidgetEvents).
+In Add new Image guide, you learn that displaying an image or picture is a two part process - adding an image asset and then dislay it with a widget. Go to the next tutorial in this series: [How to Add Image Asset](./How-to-Add-Image-Asset).
 
 
 ***

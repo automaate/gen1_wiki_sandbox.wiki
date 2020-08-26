@@ -6,13 +6,13 @@ By default a New Project has a default scheme called WhiteScheme. The user is en
 
 The color of the label and text is maintained by a scheme palette which defines colors for specific areas of a widget.  In tutorial, we will create a color scheme for the LabelWidget which will define color for the LabelWidget background and text.
 
-Click **Schemes** to view the Scheme pane. It appears at the bottom right of the screen designer area on the left side of Legato composer. If you don’t see the Scheme pane, click **Window -> Reset Windows** in the menu bar.
+1. Click **Schemes** to view the Scheme pane. It appears at the bottom right of the screen designer area on the left side of Legato composer. If you don’t see the Scheme pane, click **Window -> Reset Windows** in the menu bar.
 
-1.  Add a new scheme to the list of schemes. Select the **+** icon on the Schemes pane.  This will add a new scheme named **Scheme**.
+2.  Add a new scheme to the list of schemes. Select the **+** icon on the Schemes pane.  This will add a new scheme named **Scheme**.
 
 ![Microchip Technology](images/lcug_quickstart_schemeadd.png)
 
-2.  Rename the **Scheme** to **LabelWidgetScheme**. Select **Scheme**. This will activate the scheme editor. Use the Scheme Editor's name field to change the name.
+32.  Use the Scheme Editor to rename the **Scheme** to **LabelWidgetScheme**. Select **Scheme**. This will activate the scheme editor. Use the Scheme Editor's name field to change the name.
 
 ![Microchip Technology](images/lcug_quickstart_schemerename.png)
 

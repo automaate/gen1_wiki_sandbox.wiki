@@ -1,10 +1,18 @@
-# ![Microchip Technology](images/mhgs.png) How to Add a Image Widget
+# ![Microchip Technology](images/mhgs.png) How to add an Image Widget
 
 ## Add a Image Widget
 
-Add a Image  widget to the screen. The Image widget is the primary means to display an image asset. A button widget will be used in the next guide to display an image as an Icon.
+Add a Image widget to the screen. The Image widget is the primary means to display an image asset. A button widget will be used in the next guide to display an image as an Icon.
 
-In the Toolbox under Input, drag the **Image** widget onto Screen1. Use the Object Editor to set its exact size and location. Set **Name** to **ExitButton**. Set **Position** to (435,4) and **Size** to (40,40). Set the button **Scheme** to **WhiteScheme**. 
+1. In the Toolbox pane under Input, drag the **Image** widget onto **Screen1**.
+
+![Microchip Technology](images/lcug_imagewidget_select.png)
+
+The size of the image is obtained using **Source Width** and **Source Height** in **Image Properties** found at **Assets -> Image** for **mhcp_large**.
+
+![Microchip Technology](images/lcug_imagemchp_props.png)
+
+2. Use the Object Editor to set its exact size and location. Under **Position** field, set **X** to **150** and **Y** to **100**. Under **Size** field, set **Width** to **160** and set **Height** to **90**.  Set the button **Scheme** to **WhiteScheme**. Set **Image** field to **mchp_large**.
 
 ![Microchip Technology](images/lcug_quickstart_screenbuttonprops.png)
 
@@ -12,7 +20,7 @@ In the Toolbox under Input, drag the **Image** widget onto Screen1. Use the Obje
 
 # Next Step
 
-n this guide, you learned how to use the **New Project Wizard** to create a template based UI design. We also learn that this design has one Screen and several Widgets. This is a simple design. We will have to add more to the design support additional screens, widgets, user interactions and transitions. At this point, you’re ready to start adding assets. The key assets are: fonts, images, strings, and schemees. Go to the next guide in this tutorial: [How to Add Assets](./UserGuide-LGC_AddAssets).
+In this guide, you learned how add a Image widget and set its properties. You also learned that a Image widget can display a Image asset by setting its Image field. Go to the next guide in this tutorial: [How to add a Button Widget](./How-to-Add-Button-Widget).
 
 ***
 
