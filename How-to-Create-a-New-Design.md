@@ -6,6 +6,7 @@
 * [How to Add a Image](./How-to-Add-a-Image)
     * [How to Add Image Asset](./How-to-Add-Image-Asset)
     * [How to Add Image Widget](./How-to-Add-Image-Widget)
+    * [How to Add Button Widget](./How-to-Add-Button-Widget)
 * [How to Add Text](./How-to-Add-Text)
     * [How to Add Font](./How-to-Add-Font)
     * [How to Add String](./How-to-Add-String)

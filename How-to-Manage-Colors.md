@@ -4,28 +4,9 @@
 * [How to Apply Scheme](./How-to-Apply-Scheme)
 
 
-
-The Screens pane is used to create a new screen. Each screen added will be assign one default Layer (Layer0).
-
-1. Select **Screens** tab to view the screens view
-
-![Microchip Technology](images/lcug_quickstart_screenview.png)
-
-2.  Add a new screen to the list of screens. Select the **+** icon on the String manager. Alternatively, you can select **File->New** from the menu. This will add a new screen named **Screen1** to the project. The new screen is viewed in the screen designer window.
-
-![Microchip Technology](images/lcug_quickstart_screenadd.png)
-
-Click **File > Save** to save your new Screen create.
-
-![Microchip Technology](images/lcug_quickstart_save.png)
-
 ***
-
-# Next Step
-
-* Add a Layer to a Screen
-* Add an event
-* Add a panel to give it a background color
+In this guide, you learned that color the creation of a scheme and the assignment to a widget. At this point, you’re ready to add a New Scheme.
+Go to the next tutorial in this series: [How to Add Scheme](./How-to-Add-Scheme).
 
 ***
 

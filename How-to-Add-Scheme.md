@@ -1,14 +1,24 @@
-# ![Microchip Technology](images/mhgs.png) Create a New Screen
+# ![Microchip Technology](images/mhgs.png) How to Add a New Scheme
 
-The Screens pane is used to create a new screen. Each screen added will be assign one default Layer (Layer0).
+By default a New Project has a default scheme called WhiteScheme. The user is encouraged to define a scheme which adheres to their design goals. A design my have many schemes for each individual widget. or it may share scheme across widgets.
 
-1. Select **Screens** tab to view the screens view
+## Add a Scheme
 
-![Microchip Technology](images/lcug_quickstart_screenview.png)
+The color of the label and text is maintained by a scheme palette which defines colors for specific areas of a widget.  In tutorial, we will create a color scheme for the LabelWidget which will define color for the LabelWidget background and text.
 
-2.  Add a new screen to the list of screens. Select the **+** icon on the String manager. Alternatively, you can select **File->New** from the menu. This will add a new screen named **Screen1** to the project. The new screen is viewed in the screen designer window.
+Click **Schemes** to view the Scheme pane. It appears at the bottom right of the screen designer area on the left side of Legato composer. If you don’t see the Scheme pane, click **Window -> Reset Windows** in the menu bar.
 
-![Microchip Technology](images/lcug_quickstart_screenadd.png)
+1.  Add a new scheme to the list of schemes. Select the **+** icon on the Schemes pane.  This will add a new scheme named **Scheme**.
+
+![Microchip Technology](images/lcug_quickstart_schemeadd.png)
+
+2.  Rename the **Scheme** to **LabelWidgetScheme**. Select **Scheme**. This will activate the scheme editor. Use the Scheme Editor's name field to change the name.
+
+![Microchip Technology](images/lcug_quickstart_schemerename.png)
+
+3.  Use the Scheme Editor to set the base and text color value for LabelWidgetScheme. The base color will be viewed immediately, the text color will be viewed after added a string to the label.
+
+![Microchip Technology](images/lcug_quickstart_schemecolor.png)
 
 Click **File > Save** to save your new Screen create.
 
@@ -18,9 +28,8 @@ Click **File > Save** to save your new Screen create.
 
 # Next Step
 
-* Add a Layer to a Screen
-* Add an event
-* Add a panel to give it a background color
+In this guide, you learned that a one scheme is available for any new project. We also learned that scheme can be created and used in more than one widget. At this point, you’re ready to apply the scheme to a widget.
+Go to the next tutorial in this series: [How to Apply Scheme](./How-to-Apply-Scheme).
 
 ***
 

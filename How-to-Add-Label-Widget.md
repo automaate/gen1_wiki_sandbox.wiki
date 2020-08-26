@@ -1,14 +1,22 @@
-# ![Microchip Technology](images/mhgs.png) Create a New Screen
+# ![Microchip Technology](images/mhgs.png) How to Add a Label Widget
 
-The Screens pane is used to create a new screen. Each screen added will be assign one default Layer (Layer0).
+## Add a Display Widget 
 
-1. Select **Screens** tab to view the screens view
+The Toolbox pane appears at the top right of the screen designer area on the right side of Legato composer. If you don’t see the Toolbox pane, click **Window -> Reset Windows** in the menu bar.
 
-![Microchip Technology](images/lcug_quickstart_screenview.png)
+1.  Drag a Label widget from the Toolbox to your screen.
 
-2.  Add a new screen to the list of screens. Select the **+** icon on the String manager. Alternatively, you can select **File->New** from the menu. This will add a new screen named **Screen1** to the project. The new screen is viewed in the screen designer window.
+![Microchip Technology](images/lcug_quickstart_toolbox.png)
 
-![Microchip Technology](images/lcug_quickstart_screenadd.png)
+2.  Drag the Label widget so that it is positioned in the bottom half of the screen and centered.
+
+![Microchip Technology](images/lcug_quickstart_labeldrop.png)
+
+3.  Use the Object Editor to set its exact size and location.
+
+![Microchip Technology](images/lcug_quickstart_labelposition.png)
+
+Note: the color of the Label is a default setting. In the next tutorial,  will create a new scheme LabelScheme and set our new Label's scheme property to LabelScheme.
 
 Click **File > Save** to save your new Screen create.
 
@@ -18,9 +26,8 @@ Click **File > Save** to save your new Screen create.
 
 # Next Step
 
-* Add a Layer to a Screen
-* Add an event
-* Add a panel to give it a background color
+In this guide, you learned how to create a String asset. The String can be assigned to Widget. At this point, you’re ready to add a New String.
+Go to the next tutorial in this series: [How to Manage Colors](./How-to-Manage-Colors).
 
 ***
 

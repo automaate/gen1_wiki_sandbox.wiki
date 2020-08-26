@@ -1,14 +1,17 @@
-# ![Microchip Technology](images/mhgs.png) Create a New Screen
+# ![Microchip Technology](images/mhgs.png) How to Add a String
 
-The Screens pane is used to create a new screen. Each screen added will be assign one default Layer (Layer0).
+Now that we have a font we can create a String. The String manager is used to create new strings. Multiple strings can be created; they can all share the same font if desired.
 
-1. Select **Screens** tab to view the screens view
+1. Select **Asset->Strings** to launch the String Manager window.
 
-![Microchip Technology](images/lcug_quickstart_screenview.png)
+![Microchip Technology](images/lcug_quickstart_stringmanager.png)
 
-2.  Add a new screen to the list of screens. Select the **+** icon on the String manager. Alternatively, you can select **File->New** from the menu. This will add a new screen named **Screen1** to the project. The new screen is viewed in the screen designer window.
+2.  Add a new string to the list of string. Select the **+** icon on the String manager. Alternatively, you can select **File->New** from the menu. This will add a new scheme named **String**.
 
-![Microchip Technology](images/lcug_quickstart_screenadd.png)
+![Microchip Technology](images/lcug_quickstart_stringadd.png)
+
+3.  Rename the **String** to **LabelWidgetString**. Select **String**. This will activate the **String** edit field left of the list. Use the Name field to rename String to **LabelWidgetString**. An optional description can be applied. Insert **NewDesign** in the Value field. 
+
 
 Click **File > Save** to save your new Screen create.
 
@@ -18,9 +21,8 @@ Click **File > Save** to save your new Screen create.
 
 # Next Step
 
-* Add a Layer to a Screen
-* Add an event
-* Add a panel to give it a background color
+In this guide, you learned how to create a String asset. The String can be assigned to Widget. At this point, you’re ready to add a New String.
+Go to the next tutorial in this series: [How to Add Label Widget](./How-to-Add-Label-Widget)
 
 ***
 

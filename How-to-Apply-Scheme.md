@@ -1,14 +1,15 @@
-# ![Microchip Technology](images/mhgs.png) Create a New Screen
+# ![Microchip Technology](images/mhgs.png) How to Apply a Scheme
 
-The Screens pane is used to create a new screen. Each screen added will be assign one default Layer (Layer0).
+## Add Text 
 
-1. Select **Screens** tab to view the screens view
+The Toolbox pane appears at the top right of the screen designer area on the right side of Legato composer. If you don’t see the Toolbox pane, click **Window -> Reset Windows** in the menu bar.
 
-![Microchip Technology](images/lcug_quickstart_screenview.png)
+1.  Drag a Label widget from the Toolbox to your screen. Use the Object Editor to set its exact size and location. Set **Position** to (120,130) and **Size** to (263,50). Set the button scheme to **LabelScheme**. Set its **String**  to **LabelWidgetString**. 
 
-2.  Add a new screen to the list of screens. Select the **+** icon on the String manager. Alternatively, you can select **File->New** from the menu. This will add a new screen named **Screen1** to the project. The new screen is viewed in the screen designer window.
 
-![Microchip Technology](images/lcug_quickstart_screenadd.png)
+The result of the LabelWidgetString addition is illustrated below:
+
+![Microchip Technology](images/lcug_quickstart_screenfinal.png)
 
 Click **File > Save** to save your new Screen create.
 
@@ -18,9 +19,8 @@ Click **File > Save** to save your new Screen create.
 
 # Next Step
 
-* Add a Layer to a Screen
-* Add an event
-* Add a panel to give it a background color
+In this guide, you learned apply a scheme created in a previous guide to a LabelWidget. We also learned that a LabelWidget has knowledge of a Scheme, but the Scheme has no knowledge of a LabelWidget. This allows the scheme to be used by multile widgets. At this point, you’re ready to apply the scheme to a widget.
+Go to the next tutorial in this series: [How to Add Interaction](./How-to-Add-Interaction)
 
 ***
 

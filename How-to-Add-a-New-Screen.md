@@ -1,15 +1,8 @@
 # ![Microchip Technology](images/mhgs.png) Add a New Screen
 
+It’s time to add a new screen. You’ll start by working on the user interface created from [How to Use the New Project Wizard](./How-to-Use-New-Project-Wizard).
 
-* [How to Add Background](./How-to-Add-Background)
-
-* [How to Add Background](./How-to-Add-a-Background)
-
-
-
-It’s time to add a new screen. You’ll start by working on the user interface created from Add New Assets.
-
-A UI is like a picture book. Where a complex book has many pages to communicate its message a more complex UI has many Screens to provide appropriate communication to the user. Pages in composer are called Screens. In this guide we will create a screen to display, Text, Image, and a button. The button will be used allow the user to transition from screen1 back to the Home Screen (screen0).
+A UI is like a picture book. Where a complex book has many pages to communicate its message a more complex UI may have more than one Screen to provide appropriate communication to the user. Pages in composer are called Screens. In this guide we will create a screen to display, Text, Image, and a button. The button will be used allow the user to transition from screen1 back to the Home Screen (screen0).
 
 ## Add a Screen
 
@@ -27,53 +20,7 @@ The Screens pane is used to create a new screen.
 
 ![Microchip Technology](images/lcug_quickstart_screen1.png)
 
-# Add Panel
-
-screen1 is transparent. Add a Panel Widget to the screen to give it a background color.
-
-1. In the Toolbox under Containers, drag the **Panel** widget onto Screen1.
-
-![Microchip Technology](images/lcug_quickstart_screenpaneldrag.png)
-
- Use the Object Editor to set its exact size and location. Set position to (0,0) and size to (480,320). 
-
-![Microchip Technology](images/lcug_quickstart_screenpaneladd.png)
-
-Set its scheme to **WhiteScheme**. 
-
-![Microchip Technology](images/lcug_quickstart_screenpanelcolor.png)
-
-## Add a Button
-
-Add a Button widget to the screen. The button widget will provide a control to transition back to screen0.
-
-In the Toolbox under Input, drag the **Button** widget onto Screen1. Use the Object Editor to set its exact size and location. Set **Name** to **ExitButton**. Set **Position** to (435,4) and **Size** to (40,40). Set the button **Scheme** to **WhiteScheme**. Set its **Released Image** and **Pressed Image** to **Close**. Lastly, to give the button a flat clean look, set its **Border** field to **None**.
-
-![Microchip Technology](images/lcug_quickstart_screenbuttonprops.png)
-
-Notice that the button is showing a grey background and is beveled. We need to ensure that the interface is clean and clear. Set the button scheme to **WhiteScheme**. Set Border property to **None**.
-
-
-
-Text elements in a user interface design help to create a clear clean and attractive message to the user. In Legato, text are a combination of a Scheme, Font, and a Widget for viewing. Therefore, widget is an attribute of a screen, a string is an attribute of a Widget, and a font is an attribute of a string. Combined all together, they make up what is generally called text. Not all widgets can display a string. In this tutorial, we will use a Label Widge to display text.
-
-The first step in adding Text is to create a Font
-
-## Add Text 
-
-The Toolbox pane appears at the top right of the screen designer area on the right side of Legato composer. If you don’t see the Toolbox pane, click **Window -> Reset Windows** in the menu bar.
-
-1.  Drag a Label widget from the Toolbox to your screen. Use the Object Editor to set its exact size and location. Set **Position** to (120,130) and **Size** to (263,50). Set the button scheme to **LabelScheme**. Set its **String**  to **LabelWidgetString**. 
-
-
-The result of the LabelWidgetString addition is illustrated below:
-
-![Microchip Technology](images/lcug_quickstart_screenfinal.png)
-
-
-Close File Manager window
-
-Click **File > Save** to finalize your new font addition.
+Click **File > Save** to save your screen addition.
 
 ![Microchip Technology](images/lcug_quickstart_save.png)
 

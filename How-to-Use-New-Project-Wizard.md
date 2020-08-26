@@ -27,7 +27,7 @@ When you have completed the steps, Legato composer automatically establishes the
 
 The wizard supports a **display configuration** input to set the display resolution. You can you one of the available **Presets** or enter **Width** and **Height** values individually. For this tutorial, we will use **HVGA** preset to set 480x320.
 
-2. Select  **Presets** dropdown and select **HVGA**. Click **Apply**. Click **Next**
+2. Click **Presets** dropdown and select **HVGA**. Click **Apply** to automatically set Width and Height fields.  Click **Next**
 
 
 ![Microchip Technology](images/lcug_wizard_display_resolution.png)
@@ -53,7 +53,7 @@ The table below lists the memory settings for each profile.
 
 For this tutorial we will use the default memory profile.
 
-4. Select a **Default** profile. Click **Next**
+4. Select option **Default**. Click **Next**
  
 ![Microchip Technology](images/lcug_wizard_display_memory.png)
 
@@ -98,7 +98,7 @@ See table for recommendations
 
 # Next Step
 
-In this guide, you learned how to use the **New Project Wizard** to create a template based UI design. We also learn that this design has one Screen and several Widgets. This is a simple design. We will have to add more to the design support additional screens, widgets, user interactions and transitions. At this point, you’re ready to start adding assets. The key assets are: fonts, images, strings, and schemees. Go to the next guide in this tutorial: [How to Add Assets](./UserGuide-LGC_AddAssets).
+In this guide, you learned how to use the **New Project Wizard** to create a template based UI design. We also learn that this design has one Screen and several Widgets. This is a simple design. We will have to add more to the design support additional screens, widgets, user interactions and transitions. At this point, you’re ready to start adding a new Screen. Go to the next guide in this tutorial: [How to Add a New Screen](./How-to-Add-a-New-Screen).
 
 ***
 

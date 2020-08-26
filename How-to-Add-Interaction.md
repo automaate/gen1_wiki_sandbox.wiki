@@ -1,9 +1,7 @@
 # ![Microchip Technology](images/mhgs.png) How to Add Interactions
 
-* [How to Add Button Widget](./How-to-Add-Button-Widget)
-* [How to Add Event](./How-to-Add-Event)
-
-
+* [How to Add a Screen Transition](./How-to-Add-Screen-Transition)
+* [How to Add a Screen Notification](./How-to-Add-Screen-Notification)
 
 It’s time to business logic behavior. You’ll start by working on the user interface created from Add Screen guide.
 
