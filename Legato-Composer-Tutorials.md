@@ -4,9 +4,14 @@
 
 These tutorials provide how-to guides and best practices for using Legato Composer to perform specific technical tasks.
 
-### Quickstart Tutorials
+### How-to Tutorials
 
 * [How to Create a New design](./How-to-Create-a-New-Design)
+    * [How to add a New Screen](./How-to-Add-a-New-Screen)
+    * [How to add an Image](./How-to-Add-a-Image)
+    * [How to add Text](./How-to-Add-Text)
+    * [How to Manage Colors](./How-to-Manage-Colors)
+    * [How to add Interaction](./How-to-Add-Interaction)
 
 ### Advanced Composer Tutorials
 

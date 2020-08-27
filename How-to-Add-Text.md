@@ -4,7 +4,7 @@ It’s time to add text. You’ll start by working on the user interface created
 
 Good readible text is paramount. Text can catch users' attention, convey information and create a clear concise user experience.
 
-Adding text is a three part process. You will need a Font, a string and a Widget to display the String. In this guide we will use a Label Widget.
+Adding text is a three part process. You will need a Font, a String and a Widget for display. In this guide we will use a Label Widget.
 
 We guide you through this process in the following guides:
 
@@ -16,7 +16,7 @@ We guide you through this process in the following guides:
 
 # Next Step
 
-In this guide, you learn that text is three part part creation process - adding a Font and String asset and then dislay it with a widget. Go to the next tutorial in this series: [How to Add Font](./How-to-Add-Font).
+In this guide, you learn that text is three part part creation process - adding a Font and String asset and then displaying it with a widget. Go to the next tutorial in this series: [How to Add Font](./How-to-Add-Font).
 
 ***
 

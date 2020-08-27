@@ -6,7 +6,7 @@ This tutorial requires basic knowledge of the MPLAB Harmony Configurator and the
 
 1.	Create or open an existing MPLAB Harmony Graphics application that will run on your hardware.
 
-For this tutorial, we will use the **legato_quickstart_e70_xult_wqvga** demo located at: *<harmonyroot>/gfx/apps/legato_quickstart/* and open it in **MPLABX**.
+For this tutorial, we will use the **legato_quickstart_e70_xult_wqvga** demo located at: *<harmonyroot>/gfx/apps/legato_quickstart/firmware* and open it in **MPLABX**.
 
 ![Microchip Technology](images/sdl_open_project.png)
 
@@ -101,10 +101,13 @@ b.	Declare the highlighted variables below
 
     //Counter value variable
     static unsigned int counter = 0;
+    
     //C character buffer
     static char cCharBuffer[8];
+
     //Legato Char buffer
     static leChar legatoCharBuffer[8] = {0};
+
     //Legato string object
     static leFixedString counterString;
 
@@ -127,6 +130,7 @@ d.	In the **APP_Tasks()** function, add the following code to allocate the tempo
     //to construct the string that will be used by the label object for showing on the 
     //screen
     leFixedString_Constructor(&counterString, legatoCharBuffer, 16);
+
     //Assign a font to the string object. The font must contain all the glyphs/characters
     //that will be used in the dynamic string. In the case of a numeric counter, it needs
     //to have all the numbers (0-9)

@@ -1,5 +1,7 @@
 # ![Microchip Technology](images/mhgs.png) How to add an Image Widget
 
+It’s time to add a new Image widget. You’ll start by working on the user interface created from [How to Add Image Asset](./How-to-Add-Image-Asset).
+
 ## Add a Image Widget
 
 Add a Image widget to the screen. The Image widget is the primary means to display an image asset. A button widget will be used in the next guide to display an image as an Icon.

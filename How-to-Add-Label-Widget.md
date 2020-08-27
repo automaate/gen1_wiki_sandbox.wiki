@@ -18,7 +18,7 @@ The Toolbox pane appears at the top right of the screen designer area on the rig
 
 Note: the color of the Label is a default setting. In the next tutorial,  will create a new scheme LabelScheme and set our new Label's scheme property to LabelScheme.
 
-Click **File > Save** to save your new Screen create.
+Click **File -> Save** to save your new Screen create.
 
 ![Microchip Technology](images/lcug_quickstart_save.png)
 
@@ -26,7 +26,7 @@ Click **File > Save** to save your new Screen create.
 
 # Next Step
 
-In this guide, you learned how to create a String asset. The String can be assigned to Widget. At this point, you’re ready to add a New String.
+In this guide, you learned how to create a String asset. The String can be assigned to Widget. At this point, you’re ready to add colors.
 Go to the next tutorial in this series: [How to Manage Colors](./How-to-Manage-Colors).
 
 ***

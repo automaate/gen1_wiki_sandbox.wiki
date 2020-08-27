@@ -14,7 +14,7 @@ Enable the On Show event
 
 In the Object editor under Events section, enable **On Show**.
 
-![Microchip Technology](images/lcug_quickstart_eventmanagerqsbuttton.png)
+![Microchip Technology](images/lcug_screen_event.png)
 
 Upon MHC generate, the following event callback code will be generated:
 
@@ -48,6 +48,9 @@ Click **File->Save** to finalize your new event addition.
 # Next Step
 
 In this tutorial, you learned to enable an onShow event for screen1. This event allow you to be notified when screen1 is displayed. At this point, you’re ready build an run your application. This tutorial series is complete.
+
+** Need add a guide or flow for Generate
+Point user to Generate MHC. Also need to separate generation from Composer and MHC.
 
 
 ***

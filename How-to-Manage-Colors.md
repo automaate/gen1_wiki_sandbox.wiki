@@ -3,9 +3,8 @@
 * [How to Add Scheme](./How-to-Add-Scheme)
 * [How to Apply Scheme](./How-to-Apply-Scheme)
 
-
 ***
-In this guide, you learned that color the creation of a scheme and the assignment to a widget. At this point, you’re ready to add a New Scheme.
+In this guide, you learned that color the creation of a scheme and the assignment to a widget. At this point, you’re ready to apply a Scheme.
 Go to the next tutorial in this series: [How to Add Scheme](./How-to-Add-Scheme).
 
 ***

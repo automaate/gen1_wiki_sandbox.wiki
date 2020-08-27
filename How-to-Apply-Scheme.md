@@ -1,6 +1,8 @@
 # ![Microchip Technology](images/mhgs.png) How to Apply a Scheme
 
-## Add Text 
+It’s time to apply a Scheme. You’ll start by working on the user interface created from [How to add a Scheme](./How-to-Add-Scheme).
+
+## Apply Scheme
 
 The Toolbox pane appears at the top right of the screen designer area on the right side of Legato composer. If you don’t see the Toolbox pane, click **Window -> Reset Windows** in the menu bar.
 
@@ -19,7 +21,7 @@ Click **File > Save** to save your new Screen create.
 
 # Next Step
 
-In this guide, you learned apply a scheme created in a previous guide to a LabelWidget. We also learned that a LabelWidget has knowledge of a Scheme, but the Scheme has no knowledge of a LabelWidget. This allows the scheme to be used by multile widgets. At this point, you’re ready to apply the scheme to a widget.
+In this guide, you learned apply a scheme created in a previous guide to a LabelWidget. We also learned that a LabelWidget has knowledge of a Scheme, but the Scheme has no knowledge of a LabelWidget. This allows the scheme to be used by multile widgets. At this point, you’re ready add interactions.
 Go to the next tutorial in this series: [How to Add Interaction](./How-to-Add-Interaction)
 
 ***

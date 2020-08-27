@@ -42,7 +42,7 @@ The wizard supports a **Color Mode** setting. For this tutorial we will use colo
 
 ## Memory Profile
 
-The wizard supports a **Memory Profile** setting.  This setting can be board specific. The Variable Heap is a Legato-managed pool used exclusively used in the Legato Graphics Library.  It is separate from the heap specified in MPLABX and are not connected. 
+The wizard supports a **Memory Profile** setting.  This setting can be board specific. The Variable Heap is a Legato-managed pool used exclusively used in the Legato Graphics Library.  It is separate from the heap specified in MPLABX and are not connected. For more informaion see: [How to Manage Memory](./How-to-Manage-Memory).
 
 The table below lists the memory settings for each profile.
 
@@ -92,7 +92,7 @@ Applicaton project files are not generated. We recommend to store customer (appl
 
 See table for recommendations
 
-| Files | Location | Example | User |
+| Files | Location | Example | User Editable? |
 | ------| --- | ---- | ---- |
 | Generated Files | firmware/src/config/default/gfx/legato/generated | le_gen_screen_Screen0.h le_gen_screen_Screen0.c | No |
 | User files | firmware/src | app.h app.c app_Screen0.h app_Screen0.c app_Screen1.h app_Screen2.h | Yes |

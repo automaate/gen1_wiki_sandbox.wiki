@@ -16,7 +16,7 @@ We guide you through this process in the following guides:
 
 # Next Step
 
-In Add new Image guide, you learn that displaying an image or picture is a two part process - adding an image asset and then dislay it with a widget. Go to the next tutorial in this series: [How to Add Image Asset](./How-to-Add-Image-Asset).
+In this guide, you learn that displaying an image or picture is a two part process - adding an image asset and then display it with a widget. Go to the next guide in this series: [How to Add Image Asset](./How-to-Add-Image-Asset).
 
 
 ***

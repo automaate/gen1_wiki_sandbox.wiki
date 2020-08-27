@@ -1,8 +1,8 @@
 # ![Microchip Technology](images/mhgs.png) How to Add Interactions
 
-It’s time to add event behavior. You’ll start by working on the user interface created from [How to apply Scheme](./How-to-Apply-Scheme).
+It’s time to add Widget event behavior. You’ll start by working on the user interface created from [How to apply Scheme](./How-to-Apply-Scheme).
 
-Events and business logic add behavior to your application. In this tutorial, we will add a event to respond to a release event on the qsButton widget. We will add logic to transition to screen1. On Screen1, we will add an event on the Exit button. We will add logic to transition back to screen0.
+Events, along with business logic, add behavior to your application. In this tutorial, we will add a event to respond to a release event on the qsButton widget. We will add logic to transition to screen1. On Screen1, we will also add an event on the Exit button. We will add logic to transition back to screen0.
 
 ## Add a Release Event for qsButton
 
@@ -76,8 +76,7 @@ Click **File->Save** to finalize your new event addition.
 
 # Next Step
 
-In this tutorial, you learned how to use the Event Manager window to enable composer to generate qsButton and cancel button released event code. You learn to enable an onShow event for screen1. These events allow you to control your applications behavior. At this point, you’re ready build an run your application. This tutorial series is complete.
-
+In this guide, you learned how to use the Event Manager window to enable composer to generate qsButton and exit button released event code. These events allow you to control your applications behavior. At this point, you’re ready to add a widget event. Go to the next tutorial in this series: [How to add a Screen Event](./How-to-Add-a-Screen-Event).
 
 ***
 

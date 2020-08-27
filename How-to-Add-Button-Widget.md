@@ -1,5 +1,7 @@
 # ![Microchip Technology](images/mhgs.png) How to Add a Button Widget
 
+It’s time to add a new Image widget. You’ll start by working on the user interface created from [How to Add Image Widget](./How-to-Add-Image-Widget).
+
 ## Add a Button
 
 Add a Button widget to the screen. The button widget will provide a control to transition back to screen0.

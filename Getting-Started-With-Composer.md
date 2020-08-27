@@ -1,6 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) Getting Started With Composer
 
-With Legato Composer, you can develop on Microchip PIC32 and SAM devices – MCU & MPU. Using cohesive UI design technology and a graphics library, composer minimizing your time-to-market and maximizing you cost savings.
+With Legato composer, you can develop on Microchip PIC32 and SAM devices – MCU & MPU. Using cohesive UI design technology and legato graphics library, composer minimizing your time-to-market and maximizing your cost savings.
 
 ## License
 
@@ -20,7 +20,7 @@ Windows GFX v3.7.0 and later distributions have all required runtime libraries i
 
 #### Linux
 
-Legato Composer is supported for Linux Platforms. Linux GFX v3.7.0 and later distributions may need to install additional libraries before Legato Composer will run. At a minimum, Composer requires these Linux items: 
+Legato composer is supported for Linux Platforms. Linux GFX v3.7.0 and later distributions may need to install additional libraries before Legato composer will run. At a minimum, Composer requires these Linux items: 
 
 | Name | Dependency |
 | ---- | --- |
@@ -31,7 +31,7 @@ Legato Composer is supported for Linux Platforms. Linux GFX v3.7.0 and later dis
 
 #### MacOSX
 
-Legato Composer is not supported for MacOSX Platforms. In future releases, MacOS X will be available.
+Legato composer is not supported for MacOSX Platforms. In future releases, MacOS X will be available.
 
 ***
 

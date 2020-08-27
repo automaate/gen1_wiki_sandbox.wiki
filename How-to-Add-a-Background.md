@@ -1,5 +1,6 @@
 # ![Microchip Technology](images/mhgs.png) How to add a Background
 
+It’s time to add a background. You’ll start by working on the user interface created from [How to Add a New Screen](./How-to-Add-a-New-Screen).
 
 By default, a new screen is added to the project with a transparent background. A transparent background has no color. It is best practices to add a Panel widget to add color. The Panel widget should fill the extent of the screen.
 
@@ -11,7 +12,7 @@ Add a Panel Widget to the screen to give it a background color.
 
 ![Microchip Technology](images/lcug_quickstart_screenpaneldrag.png)
 
-2.  Use the Object Editor to set its exact size and location. Under **Position** field, set **X** to **0** and **Y** to **0**. Under **Size* field, set **Width** to **480** and set **Height** to **320**.
+2.  Use the Object Editor to set its exact size and location. Under **Position** field, set **X** to **0** and **Y** to **0**. Under **Size** field, set **Width** to **480** and set **Height** to **320**.
  
 ![Microchip Technology](images/lcug_quickstart_screenpaneladd.png)
 
