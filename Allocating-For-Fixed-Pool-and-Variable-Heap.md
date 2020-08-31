@@ -11,7 +11,7 @@ The total size of the Fixed Pool is shown in the Memory section of the Project S
 
 Variable Heap is single, often larger, memory pool.  The primary use is for operations requiring large dynamic memory operations such as JPEG and PNG decoding. If the design does not utilize JPEGs and/or PNGs, the Variable Heap is likely not used and can be set to zero.
 
-Best Fit mode is a feature to help with the reduction of memory fragmentation within the Variable Heap.  When Best Fit mode enabled, the Legato memory allocator will iterate over every free block record to try and find the block that will best fit the requested allocation size.  When disabled, the allocator defaults to “First Fit” and will return the first memory block that fits.
+The Best Fit mode is a feature to help with the reduction of memory fragmentation within the Variable Heap.  When Best Fit mode enabled, the Legato memory allocator will iterate over every free block record to try and find the block that will best fit the requested allocation size.  When disabled, the allocator defaults to “First Fit” and will return the first memory block that fits.
 
 To reduce memory fragmentation, the Legato Graphics Library will prioritize drawing memory from the Fixed Pool, with the Variable Heap serving as a fallback.
 
@@ -24,9 +24,9 @@ These settings are generated into legato_config.h and are used in legato_memory.
 ![Microchip Technology](images/lcug_scratch_buffer_memory_file.png)
 
 
-By default, for performance, the memory in both the Fixed Pool and Variable Heap are not zero-ed.  Widget using dirty recycled memory can sometimes lead to unexpected behavior after screen transitions.  Setting Zerorize Allocation can be an option to address this.  
+By default, for performance, the memory in both the Fixed Pool and Variable Heap are not zero-ed.  Widget using dirty recycled memory can sometimes lead to unexpected behavior after screen transitions.  Setting Zerosize allocation can be an option to address this.  
 
-The Debug Allocator setting is available as an option for to debug graphics memory allocation.  When enabled, memory allocation information is added to the generated code, which can then be routed to external console.
+The Debug allocator setting is available as an option for to debug graphics memory allocation.  When enabled, memory allocation information is added to the generated code, which can then be routed to external console.
 
 ***
 

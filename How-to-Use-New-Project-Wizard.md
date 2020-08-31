@@ -27,7 +27,7 @@ When you have completed the steps, Legato composer automatically establishes the
 
 The wizard supports a **display configuration** input to set the display resolution. You can you one of the available **Presets** or enter **Width** and **Height** values individually. For this tutorial, we will use **HVGA** preset to set 480x320.
 
-2. Click **Presets** dropdown and select **HVGA**. Click **Apply** to automatically set Width and Height fields.  Click **Next**
+2. Click **Presets** drop-down and select **HVGA**. Click **Apply** to automatically set Width and Height fields.  Click **Next**
 
 
 ![Microchip Technology](images/lcug_wizard_display_resolution.png)
@@ -42,7 +42,7 @@ The wizard supports a **Color Mode** setting. For this tutorial we will use colo
 
 ## Memory Profile
 
-The wizard supports a **Memory Profile** setting.  This setting can be board specific. The Variable Heap is a Legato-managed pool used exclusively used in the Legato Graphics Library.  It is separate from the heap specified in MPLABX and are not connected. For more informaion see: [How to Manage Memory](./How-to-Manage-Memory).
+The wizard supports a **Memory Profile** setting.  This setting can be board specific. The Variable Heap is a Legato-managed pool used exclusively used in the Legato Graphics Library.  It is separate from the heap specified in MPLABX and are not connected. For more information see: [How to Manage Memory](./How-to-Manage-Memory).
 
 The table below lists the memory settings for each profile.
 
@@ -63,7 +63,7 @@ The wizard supports a **Project Template** setting. When selected, this setting 
 
 For this tutorial we will use the basic quickstart template UI which is similar to the design used in legato_quickstart application. This design has one interface (screen0). Later in this tutorial, we will create another interface (screen1).
 
-5. Select **Start with a basic quckstart project template**. Click **Next**
+5. Select **Start with a basic quickstart project template**. Click **Next**
 
 ![Microchip Technology](images/lcug_wizard_project_template.png)
 
@@ -86,11 +86,11 @@ You will notice that this project has:
 
 ## Legato Graphics File guidelines
 
-Legato graphics project files are generated via MHC generate button. These are stored in the project space. There is no need for modication. 
+Legato graphics project files are generated via MHC generate button. These are stored in the project space. There is no need for modification. 
 
 Applicaton project files are not generated. We recommend to store customer (application) specific files outside the generated project space.
 
-See table for recommendations
+See table for recommendations:
 
 | Files | Location | Example | User Editable? |
 | ------| --- | ---- | ---- |

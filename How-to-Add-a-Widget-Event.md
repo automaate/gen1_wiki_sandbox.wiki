@@ -12,7 +12,7 @@ Enable the release event
 
 ![Microchip Technology](images/lcug_quickstart_eventqsbutton.png)
 
-In the Object editor under Events section, enable **Released**. Alternatively, you can click **Project->Event Manager** to display the Event Manager. 
+In the Object editor under Events section, enable **Released**. Alternatively, you can click **Project -> Event Manager** to display the Event Manager. 
 
 ![Microchip Technology](images/lcug_quickstart_eventmanagerqsbuttton.png)
 
@@ -28,7 +28,7 @@ Upon MHC generate, the following event callback code will be generated:
 
     Screen0_qsButton->fn->setReleasedEventCallback(Screen0_qsButton, event_Screen0_qsButton_OnReleased); |
 
-**app_Screen0.c** - We recommend users create a separate applicaton file for each screen. Event handlers defined in le_gen_screen_Screen0.h should be implemented in your app_Screen0.c file. Implemented the following code in your app_Screen0.c file.
+**app_Screen0.c** - We recommend users create a separate application file for each screen. Event handlers defined in le_gen_screen_Screen0.h should be implemented in your app_Screen0.c file. Implemented the following code in your app_Screen0.c file.
 
     // event handlers
     void event_Screen0_qsButton_OnReleased(leButtonWidget* btn)
@@ -44,7 +44,7 @@ Enable the release event
 
 1. In the Screen designer or Screen Tree pane, select **ExitButton** to activate its properties in the Object Editor.
 
-In the Object editor under Events section, enable **Released**. Alternatively, you can click **Project->Event Manager** to display the Event Manager. 
+In the Object editor under Events section, enable **Released**. Alternatively, you can click **Project -> Event Manager** to display the Event Manager. 
 
 ![Microchip Technology](images/lcug_quickstart_eventexitreleased.png)
 
@@ -60,7 +60,7 @@ Upon MHC generate, the following event callback code will be generated:
 
     Screen1_ExitButton->fn->setReleasedEventCallback(Screen1_ExitButton, event_Screen1_ExitButton_OnReleased);
 
-**app_Screen1.c** - We recommend users create a separate applicaton file for each screen. Event handlers defined in le_gen_screen_Screen0.h should be implemented in your app_Screen0.c file. Implemented the following code in your app_Screen1.c file.
+**app_Screen1.c** - We recommend users create a separate application file for each screen. Event handlers defined in le_gen_screen_Screen0.h should be implemented in your app_Screen0.c file. Implemented the following code in your app_Screen1.c file.
 
     // event handlers
     void event_Screen1_ExitButton_OnReleased(leButtonWidget* btn)
@@ -68,7 +68,7 @@ Upon MHC generate, the following event callback code will be generated:
         legato_showScreen(screenID_Screen0);                    // transition to screen0
     }
 
-Click **File->Save** to finalize your new event addition.
+Click **File -> Save** to finalize your new event addition.
 
 ![Microchip Technology](images/lcug_quickstart_save.png)
 

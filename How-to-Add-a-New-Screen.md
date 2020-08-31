@@ -2,7 +2,7 @@
 
 It’s time to add a new screen. You’ll start by working on the user interface created from [How to create a New Project](./How-to-Use-New-Project-Wizard).
 
-A UI is like a picture book. Where a complex book has many pages to communicate its message a more complex UI may have more than one Screen to provide appropriate communication to the user. Pages in composer are called Screens. 
+A UI is like a picture book. Complex book has many pages to communicate its message, similarily, a more complex UI may has more than one Screen to provide appropriate communication to the user. Pages in composer are called Screens. 
 
 In this guide we will create a screen to display a Text, an Image, and a Button. The button will be used allow the user to transition from screen1 back to the screen0.
 

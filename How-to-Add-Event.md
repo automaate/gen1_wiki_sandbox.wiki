@@ -71,7 +71,7 @@ Upon MHC generate, the following event callback code will be generated:
 -->
     }
 
-Click **File > Save** to finalize your new event addition.
+Click **File -> Save** to finalize your new event addition.
 
 
 ## Add a Release Event for ButtonWidget0 Button
@@ -80,7 +80,7 @@ Enable the release event
 
 1. In the Screen designer or Screen Tree pane, select **ExitButton** to activate its properties in the Object Editor.
 
-In the Object editor under Events section, enable **Released**. Alternatively, you can click **Project->Event Manager** to display the Event Manager. 
+In the Object editor under Events section, enable **Released**. Alternatively, you can click **Project -> Event Manager** to display the Event Manager. 
 
 ![Microchip Technology](images/lcug_quickstart_eventexitreleased.png)
 
@@ -104,7 +104,7 @@ Upon MHC generate, the following event callback code will be generated:
         legato_showScreen(screenID_Screen0);                    // transition to screen0
     }
 
-Click **File->Save** to finalize your new event addition.
+Click **File -> Save** to finalize your new event addition.
 
 ![Microchip Technology](images/lcug_quickstart_save.png)
 
@@ -112,7 +112,7 @@ Click **File->Save** to finalize your new event addition.
 
 # Next Step
 
-In this tutorial, you learned how to use the Event Manager window to enable composer to generate qsButton and cancel button released event code. You learn to enable an onShow event for screen1. These events allow you to control your applications behavior. At this point, you’re ready build an run your application. This tutorial series is complete.
+In this tutorial, you learned how to use the Event Manager window to enable composer to generate qsButton and cancel button released event code. You learn to enable an onShow event for screen1. These events allow you to control your applications behavior. At this point, you’re ready build and run your application. This tutorial series is complete.
 
 
 ***

@@ -19,7 +19,7 @@ For this tutorial, we will use the **legato_quickstart_e70_xult_wqvga** demo loc
 
 ![Microchip Technology](images/sdl_launch_composer.png)
 
-4.	In Composer, open the **Assets -> Font window** and add a new font. In the case of this tutorial, import the **NotoSans_BoldItalic.ttf** font
+4.	In Composer, open the **Assets -> Font window** and add a new font. In the case of this tutorial, import the **NotoSans_BoldItalic.ttf** font.
 
 ![Microchip Technology](images/sdl_import_font.png)
 
@@ -49,11 +49,11 @@ b.	Under the **Glyphs** tab, add a **Glyph Range** and set the **Starting Charac
 
 ![Microchip Technology](images/sdl_label_widget.png)
 
-10.	In the Widget Properties, set the Label Widget Properties as shown below
+10.	In the Widget Properties, set the Label Widget Properties as shown below:
 
 ![Microchip Technology](images/sdl_counterlabel_props.png)
 
-11.	The design should now look like the one below
+11.	The design should now look like the one below:
 
 ![Microchip Technology](images/sdl_design.png)
 
@@ -62,12 +62,12 @@ b.	Under the **Glyphs** tab, add a **Glyph Range** and set the **Starting Charac
 
 ![Microchip Technology](images/sdl_modify_gen_run.png)
 
-14.	In the Button Properties window, do the following
-a.	Check the **Pressed** checkbox
+14.	In the Button Properties window, do the following:
+a.	Check the **Pressed** checkbox.
 
 ![Microchip Technology](images/sdl_button_props.png)
 
-b.	Click the **…** button to the right of the checkbox to open the Event Editor window
+b.	Click the **…** button to the right of the checkbox to open the Event Editor window.
 
 ![Microchip Technology](images/sdl_leftof.png)
 
@@ -87,17 +87,17 @@ d.	Click **OK** to close the Event Editor dialog box.
 
 ![Microchip Technology](images/sdl_app_c.png)
 
-18.	Add the following lines of code to app.c
+18.	Add the following lines of code to app.c:
 
 ![Microchip Technology](images/sdl_stdio.png)
 
 
-a.	Include the relevant header file(s)
+a.	Include the relevant header file(s):
 
     #include <stdio.h>
     #include "gfx/legato/generated/le_gen_init.h"
 
-b.	Declare the highlighted variables below
+b.	Declare the highlighted variables below:
 
     //Counter value variable
     static unsigned int counter = 0;
@@ -113,7 +113,7 @@ b.	Declare the highlighted variables below
 
 ![Microchip Technology](images/sdl_app_data.png)
 
-c.	Define the button press event callback function
+c.	Define the button press event callback function.
 
 void SloganButton_OnPressed(leButtonWidget* btn)
 {

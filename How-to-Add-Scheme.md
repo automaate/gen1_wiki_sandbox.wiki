@@ -2,7 +2,7 @@
 
 It’s time to add a Scheme. You’ll start by working on the user interface created from [How to add Label Widget](./How-to-Add-Label-Widget).
 
-By default a New Project has a default scheme called WhiteScheme. The user is encouraged to define a scheme which adheres to their design goals. A design my have many schemes for each individual widget. or it may share scheme across widgets.
+By default, a New Project has a default scheme called WhiteScheme. The user is encouraged to define a scheme which adheres to their design goals. A design my have many schemes for each individual widget or it may share scheme across widgets.
 
 ## Add a Scheme
 

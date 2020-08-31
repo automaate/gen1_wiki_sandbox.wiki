@@ -21,7 +21,7 @@ Click **File > Save** to save your new Screen create.
 
 # Next Step
 
-In this guide, you learned apply a scheme created in a previous guide to a LabelWidget. We also learned that a LabelWidget has knowledge of a Scheme, but the Scheme has no knowledge of a LabelWidget. This allows the scheme to be used by multile widgets. At this point, you’re ready add interactions.
+In this guide, you learned how to apply a scheme created in a previous guide to a LabelWidget. We also learned that a LabelWidget has knowledge of a Scheme, but the Scheme has no knowledge of a LabelWidget. This allows the scheme to be used by multiple widgets. At this point, you’re ready add interactions.
 Go to the next tutorial in this series: [How to Add Interaction](./How-to-Add-Interaction)
 
 ***

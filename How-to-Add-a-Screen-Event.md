@@ -27,7 +27,7 @@ Upon MHC generate, the following event callback code will be generated:
 
     Screen1_OnShow(); // raise event |
 
-**app_Screen1.c** - We recommend users create a separate applicaton file for each screen. Event handlers defined in le_gen_screen_Screen1.h should be implemented in your app_Screen1.c file. Implement the following code in your app_Screen1.c file.
+**app_Screen1.c** - We recommend users create a separate application file for each screen. Event handlers defined in le_gen_screen_Screen1.h should be implemented in your app_Screen1.c file. Implement the following code in your app_Screen1.c file.
 
     // event handlers
     void Screen1_OnShow()
@@ -39,7 +39,7 @@ Upon MHC generate, the following event callback code will be generated:
 -->
     }
 
-Click **File->Save** to finalize your new event addition.
+Click **File -> Save** to finalize your new event addition.
 
 ![Microchip Technology](images/lcug_quickstart_save.png)
 
@@ -47,7 +47,7 @@ Click **File->Save** to finalize your new event addition.
 
 # Next Step
 
-In this tutorial, you learned to enable an onShow event for screen1. This event allow you to be notified when screen1 is displayed. At this point, you’re ready build an run your application. This tutorial series is complete.
+In this tutorial, you learned to enable an onShow event for screen1. This event allows you to be notified when screen1 is displayed. At this point, you’re ready build and run your application. This tutorial series is complete.
 
 ** Need add a guide or flow for Generate
 Point user to Generate MHC. Also need to separate generation from Composer and MHC.

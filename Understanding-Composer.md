@@ -1,23 +1,46 @@
 # ![Microchip Technology](images/mhgs.png) Understanding Legato Composer
 
+
+## Overview of the User Interface
+
 Legato composer includes everything you need to create a UI design. It provides a gallary of widgets and containers. It supports multiple screens and layers. It provides property editors color schemes and objects. It is capable of creating designs that run on all Microchip hardware and a wide range of display resolutions. 
 
 Referencing the image below, take a few moments to familiarize yourself with the main sections of the Legato composer workspace: 
 
 1. **Main menu bar**. At the top of the workspace are user menus that you can use to perform project tasks and configure your work environment.
-2. **Toolbar bar**. Below the main menu is the toolbar. It contains convienence icons that you can click to perform commonly used tasks such as saving files and generating code.
+2. **Toolbar bar**. Below the main menu is the toolbar. It contains convenience  icons that you can click to perform commonly used tasks such as saving files and generating code.
 3. **Screen Tree Pane**. At the top left is the screen tree pane. It maintains a tree list of screen items which includes layers and tool box objects.
 4. **Screen and Scheme Pane**. At the bottom left are screen and scheme panes, where you create one or more screens and schemes. Each screen will contain layers and each layer will contain widgets. Schemes define color layout. They can be assigned to objects.
 5. **Screen designer**. The middle of the workspace is the screen designer. It contains one or more screens that you create and design in composer.
 6. **Console**. The middle of the workspace is the screen designer. It contains one or more screens that you create and design in composer.
 7. **Tool Box Pane**. At the top right side of the screen designer is the tool box. It contains a gallery of
 containers, input and display widgets. These are used to define user-interface.
-8. **Screen and Scheme Editor Pane**. At the bottom leftare the editor panes. They are editors for objects and schemes and contain a list of properties for schemes and objects.
-
+8. **Screen and Scheme Editor Pane**. At the bottom left are the editor panes. They are editors for objects and schemes and contain a list of properties for schemes and objects.
 
 # ![Microchip Technology](images/lcug_legato_composer.png)
 
-## Overview of the User Interface
+## Overview of the Workflow
+
+The workflow to develop an Legato composer application is conceptually similar to developing a MHC-only application.  The following list provides an overview of the process to build an Legato composer app.
+
+1. Set up your workspace - This is the phase, which includes Harmony3 and MHC, you probably already finished. Launch composer and create a project.
+
+2. Design your UI - For a walkthrough with Legato composer that teaches some development fundamentals, check out tutorial [How to create a New Project](./How-to-Use-New-Project-Wizard). 
+
+3. Save your Legato composer project and generate your composer files.
+
+4. Generate, Build and Run - Save your MHC project and generate your application files and run your application.
+
+## Overview of the application files
+
+Best practices for user generated files are contained below. See table for complete understanding:
+
+| Source | Description | Location |
+| ---- | ----------- | -------- |
+| tool generated | Legato library and UI design files | src/config/default/gfx/legato/generated |
+|  user generated | User business logic files  UI screen files| src/screen0/app_screen0.c src/screen1/app_screen1.c |
+| tool generated | Legato Project files .legato_generate_cache.zip *\<project\>*.zip |  src/config |
+
 
 ### About the Main menu bar
 

@@ -2,7 +2,7 @@
 
 It’s time to add a background. You’ll start by working on the user interface created from [How to Add a New Screen](./How-to-Add-a-New-Screen).
 
-By default, a new screen is added to the project with a transparent background. A transparent background has no color. It is best practices to add a Panel widget to add color. The Panel widget should fill the extent of the screen.
+By default, a new screen is added to the project with a transparent background. A transparent background has no color. It is best practice to use a Panel widget to add color. The Panel widget is sized fill the extent of the screen.
 
 # Add Panel
 

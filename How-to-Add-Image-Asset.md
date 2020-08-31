@@ -23,7 +23,7 @@ Follow these steps to import an image:
 ![Microchip Technology](images/lcug_import_mchp.png)
 
 3. Import the close image to the list of images. Select the image icon on the toolbar. Alternatively, you can click
-**File->Import RGB Image**. Both selections will launch the **Import RGB Image** file browser. Navigate to:
+**File -> Import RGB Image**. Both selections will launch the **Import RGB Image** file browser. Navigate to:
 *<root>gfx/docs/images*. Select **close.png**
 
 ![Microchip Technology](images/lcug_quickstart_imageimport.png)
@@ -36,7 +36,7 @@ Click **File -> Save** to finalize your new Screen addition.
 
 # Next Step
 
-In this guide, you learned how to use the Image Manager to import two images to your existing design. Now the image is availabe to associate to a widget for display. At this point, you’re ready to add a button widget to which to assign the image..
+In this guide, you learned how to use the Image Manager to import two images to your existing design. Now the image is available to associate to a widget for display. At this point, you’re ready to add a button widget to which to assign the image..
 Go to the next tutorial in this series: [How to add Image Widget](./How-to-Add-Image-Widget)
 
 

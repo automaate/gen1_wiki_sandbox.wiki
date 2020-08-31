@@ -38,11 +38,11 @@ b.	Under the Glyphs tab, add a Glyph Range and set the Starting Character to 32 
 
 ![Microchip Technology](images/sdl_strings_window.png)
 
-7.	Set the String Asset Name to CounterString, click Create to create the String Asset
+7.	Set the String Asset Name to CounterString, click Create to create the String Asset.
 
 ![Microchip Technology](images/sdl_counterstring.png)
 
-8.	In the String Assets Window, set the CounterString value to 0 and the Font to NotoSans_BoldItalic
+8.	In the String Assets Window, set the CounterString value to 0 and the Font to NotoSans_BoldItalic.
 
 ![Microchip Technology](images/sdl_set_counterstring.png)
 
@@ -50,11 +50,11 @@ b.	Under the Glyphs tab, add a Glyph Range and set the Starting Character to 32 
 
 ![Microchip Technology](images/sdl_label_widget.png)
 
-10.	In the Widget Properties, set the Label Widget Properties as shown below
+10.	In the Widget Properties, set the Label Widget Properties as shown below:
 
 ![Microchip Technology](images/sdl_counterlabel_props.png)
 
-11.	The design should now look like the one below
+11.	The design should now look like the one below:
 
 ![Microchip Technology](images/sdl_design.png)
 
@@ -64,13 +64,13 @@ b.	Under the Glyphs tab, add a Glyph Range and set the Starting Character to 32 
 ![Microchip Technology](images/sdl_modify_gen_run
 .png)
 
-14.	In the Button Properties window, do the following
-a.	Check the Pressed checkbox
+14.	In the Button Properties window, do the following:
+a.	Check the Pressed checkbox.
 
 ![Microchip Technology](images/sdl_button_props
 .png)
 
-b.	Click the … button to the right of the checkbox to open the Event Editor window
+b.	Click the … button to the right of the checkbox to open the Event Editor window.
 
 ![Microchip Technology](images/sdl_leftof
 .png)

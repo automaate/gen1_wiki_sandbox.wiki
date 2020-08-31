@@ -4,7 +4,7 @@ It’s time to add a String. You’ll start by working on the user interface cre
 
 Now that we have a font we can create a String. The String manager is used to create new strings. Multiple strings can be created; they can all share the same font if desired.
 
-1. Select **Asset->Strings** to launch the String Manager window.
+1. Select **Asset -> Strings** to launch the String Manager window.
 
 ![Microchip Technology](images/lcug_quickstart_stringmanager.png)
 

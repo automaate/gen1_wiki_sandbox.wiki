@@ -8,9 +8,9 @@ Events and business logic add behavior to your application.
 
 In this guide, we will add a event to respond to a release event on the qsButton widget. In our app code we will add logic to transition to screen1. 
 
-We will also add an event to respond to a release event on the Exit button. In our app code we will add logic to transtion from screen1 back to screen0.
+We will also add an event to respond to a release event on the Exit button. In our app code we will add logic to transition from screen1 back to screen0.
 
-Lastly, we will add an event to respond to a notication that screen1 has showed itself.
+Lastly, we will add an event to respond to a notification that screen1 has showed itself.
 
 * [How to add a Widget Event](./How-to-Add-a-Widget-Event)
 * [How to add a Screen Event](./How-to-Add-a-Screen-Event)

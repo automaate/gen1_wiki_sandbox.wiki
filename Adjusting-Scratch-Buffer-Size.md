@@ -36,7 +36,7 @@ On the other hand, if there are free memory available in the system, for the bes
 
 Note that a scratch buffer can be as large a single frame buffer.  The design would essentially be a double buffer configuration.
 
-The scratch buffer size can be adjusted under Project **Settings->Renderer**.
+The scratch buffer size can be adjusted under Project **Settings -> Renderer**.
 
 ![Microchip Technology](images/lcug_scratch_buffer_renderer.png)
 
