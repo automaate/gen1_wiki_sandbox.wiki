@@ -20,7 +20,7 @@ The following table below lists [ quickstart applications](https://microchip-mpl
 | [legato_quickstart](https://microchip-mplab-harmony.github.io/gfx/02680.html)            |   | x | x | x |   | x | |x | x |
 | [legato_quickstart_ext_res](https://microchip-mplab-harmony.github.io/gfx/00050.html)      |   |   | x |   |   |   |   |  |   |
 
-## Feature Examples
+## Feature
 Feature applications demonstrate key features, advance capabilities, or offer a signature 'look n feel'.
 
 The following table below lists [feature applications](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html) built using MPLAB Harmony Graphics Suite and the development boards on which they run. To find a detailed description of these applications, see [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html).

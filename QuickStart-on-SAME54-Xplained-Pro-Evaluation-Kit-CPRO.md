@@ -55,11 +55,20 @@ You will build a simple application that displays an image and touch button. It 
 <details><summary>Hardware Setup</summary>
 <p>
 
-SAM E54 Xplained Ultra Evaluation Kit is connected to the display using the display ribbon cable. Programming is a board to PC link using a standard USB A to micro-B cable. The connection, illustrated below, provides power and debug communication.
+Configure the hardware as follows: 
 
-![](images/same54_hardware.png)
+* Attach the 24-bit pass through card to the GFX Connector on the SAM E54 Curiosity Ultra board. 
+* Connect the ribbon cable from the maXTouch Curiosity Pro Display to the ribbon connector on the 24-bit pass through card. Make sure that the S1 switch on the 24-bit pass through card is set to 2. 
+* On the backside of the maXTouch Curiosity Pro display, set the IM[2:0] switches to **011** for 8-bit MCU mode. 
+* Connect a USB cable from the host computer to the DEBUG USB port on the SAM E54 Curiosity Ultra board. This USB connection is used for power, code download and debugging. 
+* Connect 5.5V power supply to the SAM E54 Curiosity Ultra board is optional  
 
-![Important](images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “USB Debug” port on the SAM E54 Xplained Ultra Evaluation Kit.
+The final hardware setup should be: 
+
+<img src="images/legato_qs_e54_cult_cpro_parallel_conf1.png"  />
+
+Power up the board by connecting the power adapter to power connector or a powered USB cable to the DEBUG USB port on the board. 
+.
 </p>
 </details>
 
@@ -127,10 +136,6 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.6.0
 * Click **Launch**.
 
 ![Microchip Technology](images/same54_config_db_setup.png)
-
-* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
-
-![Microchip Technology](images/cnga_launching_configurator.PNG)
 
 7. The MHC plugin’s main window for the project will be displayed. This is the initial project graph.
 
@@ -342,7 +347,10 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 ![Microchip Technology](images/make_and_program.png)
 
 The application should build and program successfully. A compilation error could occur if a pin name is undefined. For example:
-![Microchip Technology](images/deep-dive_undefined_pin.png)
+![Microchip Technology](images/deep-dive_undefined_pin.png). 
+
+Use the Pin Manager to define any missing definitions. 
+
 
 The demonstration will display the following UI:
 
@@ -360,7 +368,7 @@ In this application, you used MPLAB® Harmony Configurator (MHC) to configure SA
 
 ## Summary
 
-This guide provided you training of configuring and using all the fundamental components needed to build a graphics application on a SAME54 with Curiosity Pro Board using MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this application to realize your end application.
+In this guide you learn the fundamental components needed to build a graphics application on a SAME54 with Curiosity Pro Board using MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this project to realize your end application.
 
 
 ***
