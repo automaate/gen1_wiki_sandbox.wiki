@@ -5,7 +5,7 @@ This guide describes the basic steps to create a graphics-enabled application us
 
 The demonstration will render the following image on the display:
 
-![Microchip Technology](images/deep-dive_running.png)
+![Microchip Technology](images/same54_qs_ui.png)
 
 <details><summary>Who should use this guide</summary>
 <p>
@@ -181,7 +181,7 @@ Double click or drag and drop **Core** to add the **Harmony Core Service** to th
 
 * On the **Time System Service** component, right click the **TMR** icon, select **CORE_TIMER(core_timer)**.
 
-![Microchip Technology](images/same70_time_tc0.png)
+![Microchip Technology](images/same54_time_tc4.png)
 
 * Under the bottom left tab, **Available Components**, expand **Peripherals/TC**. Double click or drag and drop **TC4** to add the **TC4** peripheral to the project graph.
 
@@ -251,7 +251,7 @@ Click on **CCL** component to view the Configuration Options. Ensure **CCL** opt
 
 ![Microchip Technology](images/same54_ccl_options.png)
 
-Click on **LE ILI9488** component to view the Configuration Options. Ensure **LE ILI9488** options are set as follows:
+Click on **LE ILI9488** component to view the Configuration Options. Set the options to change driver and controller orientation from protrait to landscape. Ensure **LE ILI9488** options are set as follows:
 
 ![Microchip Technology](images/same54_ili9488_options.png)
 
@@ -346,7 +346,7 @@ The application should build and program successfully. A compilation error could
 
 The demonstration will display the following UI:
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Final%20Display.png)
+![Microchip Technology](images/same54_qs_ui.png)
 
 ## Observations
 
