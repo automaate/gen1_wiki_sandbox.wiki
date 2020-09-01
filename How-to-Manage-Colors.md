@@ -1,5 +1,7 @@
 # ![Microchip Technology](images/mhgs.png) How to Manage Colors
 
+It’s time to add colors. You’ll start by working on the user interface created from [How to add a Label Widget](./How-to-Add-Label-Widget).
+
 * [How to Add Scheme](./How-to-Add-Scheme)
 * [How to Apply Scheme](./How-to-Apply-Scheme)
 

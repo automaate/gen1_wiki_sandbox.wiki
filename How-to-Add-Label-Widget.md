@@ -1,6 +1,8 @@
 # ![Microchip Technology](images/mhgs.png) How to Add a Label Widget
 
-## Add a Display Widget 
+It’s time to add a Label widget. You’ll start by working on the user interface created from [How to add a String](./How-to-Add-String).
+
+## Add a Label Widget 
 
 The Toolbox pane appears at the top right of the screen designer area on the right side of Legato composer. If you don’t see the Toolbox pane, click **Window -> Reset Windows** in the menu bar.
 

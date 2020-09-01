@@ -1,6 +1,6 @@
-# ![Microchip Technology](images/mhgs.png) How to Add Interactions
+# ![Microchip Technology](images/mhgs.png) How to add a Screen Event
 
-It’s time to screen event behavior. You’ll start by working on the user interface created from [How to add a Screen Event](./How-to-Add-a-Widget-Event)
+It’s time to screen event behavior. You’ll start by working on the user interface created from [How to add a Screen Event](./How-to-Add-a-Widget-Event).
 
 Events and business logic add behavior to your application. In this guide, we will add a event to respond to a notification that screen1 is displayed. We will add application logic to receive the event.
 
@@ -47,10 +47,7 @@ Click **File -> Save** to finalize your new event addition.
 
 # Next Step
 
-In this tutorial, you learned to enable an onShow event for screen1. This event allows you to be notified when screen1 is displayed. At this point, you’re ready build and run your application. This tutorial series is complete.
-
-** Need add a guide or flow for Generate
-Point user to Generate MHC. Also need to separate generation from Composer and MHC.
+In this tutorial, you learned to enable an onShow event for screen1. This event allows you to be notified when screen1 is displayed. At this point, you’re ready generate, build and run your application. This tutorial series is complete.
 
 
 ***

@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to Add Interactions
+# ![Microchip Technology](images/mhgs.png) How to add a Widget Event
 
 It’s time to add Widget event behavior. You’ll start by working on the user interface created from [How to apply Scheme](./How-to-Apply-Scheme).
 
