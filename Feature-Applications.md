@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Quickstart Feature Applications
+# ![Microchip Technology](images/mhgs.png) Feature Applications
 
 Feature applications lets you get started with MPLAB Harmony Graphics Suite features in about 30 seconds. These applications should give you a ready-made starting point for writing your own UI application with MPLAB Harmony Graphics Suite.
 
@@ -6,7 +6,7 @@ These applications were created using Microchip [supported development boards](S
 
 To find a detailed description of these applications, see [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html).
 
-Follow the steps below, to run a quickstart application.
+Follow the steps below, to run a feature application.
 
 ## Step 1: Get a feature app
 

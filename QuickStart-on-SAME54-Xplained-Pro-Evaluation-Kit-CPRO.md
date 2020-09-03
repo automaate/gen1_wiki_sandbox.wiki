@@ -109,9 +109,9 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.6.0
 
 4. In the **Project Settings** window, apply the following settings:
 
-    * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: `C:\microchip\harmony\v3`.
-    * **Folder**: Indicates the name of the MPLABX .X folder. Enter `same54` to create a **same54.X** folder.
-    * **Name**: Enter the project’s logical name as `my_board`. This is the name that will be shown from within the MPLAB X IDE.
+    * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: **C:\microchip\harmony\v3**.
+    * **Folder**: Indicates the name of the MPLABX .X folder. Enter **same54** to create a **same54.X** folder.
+    * **Name**: Enter the project’s logical name as **my_board**. This is the name that will be shown from within the MPLAB X IDE.
     * Click **Next** to proceed to Configuration Settings.
 
 > **_NOTE:_**  This must be a valid directory name for your operating system. The Path box is read-only. It will update as you make changes to the other entries.
@@ -120,8 +120,8 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.6.0
 
 5. Follow the steps below to set the project’s Configuration Settings.
 
-    * **Name**: Enter the configuration name as `same54`.
-    * **Target Device**: Select `ATSAME54P20A` as the target device.
+    * **Name**: Enter the configuration name as **same54**.
+    * **Target Device**: Select **ATSAME54P20A** as the target device.
     * Click **Finish** to launch the MHC.
 
 > **_NOTE:_** You can select the Device Family or enter a partial device name to filter the list in Target Device in order to make it easier to locate the desired device.
@@ -188,11 +188,11 @@ Double click or drag and drop **Core** to add the **Harmony Core Service** to th
 
 ![Microchip Technology](images/same54_time_tc4.png)
 
-* Under the bottom left tab, **Available Components**, expand **Peripherals/TC**. Double click or drag and drop **TC4** to add the **TC4** peripheral to the project graph.
+* Under the bottom left tab, **Available Components**, expand **Peripherals/TC**. Double click or drag and drop **TC0** to add the **TC0** peripheral to the project graph.
 
 Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use **Legato**.
 
-3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop `Legato` to add the **Legato** graphics library to the project graph.
+3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop **Legato** to add the Legato graphics library to the project graph.
 
 4. On the Legato component, right click the **LE Display Driver**, select **Satisfiers**, and select **LE ILI9488**.
 
@@ -206,27 +206,31 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 ![Microchip Technology](images/same54_portgroup_select.png)
 
-7. On the **LE ILI9488** component, right click **Graphics Display**, select **Satisfiers**, and select **maXTouch Curiosity Pro**.
+7. On the **LE Parallel (Port Group)** component, right click
+
+![Microchip Technology](images/same54_parallel_port_select.png)
+
+8. On the **LE ILI9488** component, right click **Graphics Display**, select **Satisfiers**, and select **maXTouch Curiosity Pro**.
 
 ![Microchip Technology](images/same54_mxt_curiosity_pro_select.png)
 
-8. On the **maXTouch Curiosity Pro** component, right click **Touch Pane**l diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
+9. On the **maXTouch Curiosity Pro** component, right click **Touch Pane**l diamond icon, select **Consumers**, and select **MaXTouch Controller (gfx_maxtouch_controller)**.
 
 ![Microchip Technology](images/same54_mxt_controller_select.png)
 
-9. On the MaXTouch Controller component, right click **DRV_I2C** diamond icon, select **Satisfiers**, and select **I2C (drv_i2c)**.
+10. On the MaXTouch Controller component, right click **DRV_I2C** diamond icon, select **Satisfiers**, and select **I2C (drv_i2c)**.
 
 ![Microchip Technology](images/pic32_mzef_mebii_i2cselect.png)
 
-10. On the **MaXTouch Controller** component, right click **Input System Service** circle icon, select **Available Satisfiers**, and select **Input System Service (sys_input)**.
+11. On the **MaXTouch Controller** component, right click **Input System Service** circle icon, select **Available Satisfiers**, and select **Input System Service (sys_input)**.
 
 ![Microchip Technology](images/pic32_mzef_mebii_sysinselect.png)
 
-11. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **SERCOM4(sercom4)**.
+12. On the **I2C Driver** component, right click Input **I2C** diamond icon, select **Satisfiers**, and select **SERCOM4(sercom4)**.
 
 ![Microchip Technology](images/same54_sercom4_select.png)
 
-12. Under the bottom left tab, **Available Components**, expand **Peripherals>CCL**. Double click or drag and drop **CCL** to add the **CCL** component to the project graph.
+13. Under the bottom left tab, **Available Components**, expand **Peripherals>CCL**. Double click or drag and drop **CCL** to add the **CCL** component to the project graph.
 
 ![Microchip Technology](images/same54_cclselect.png)
 
@@ -260,7 +264,7 @@ Click on **LE ILI9488** component to view the Configuration Options. Set the opt
 
 ![Microchip Technology](images/same54_ili9488_options.png)
 
-Click on **TC4** component to view the Configuration Options. Ensure **TC4** options are set as follows:
+Click on **TC0** component to view the Configuration Options. Ensure **TC0** options are set as follows:
 
 ![Microchip Technology](images/same54_tc4_options.png)
 
@@ -298,15 +302,11 @@ Launch **Legato Graphics Composer** from the MHC/Tools Menu:
 
 ![Microchip Technology](images/same54_launch_le_composer.png)
 
-On the **Welcome Dialog**, select `Load`
+On the **Welcome Dialog**, select **Create a new project using the new project wizard**. Follow the step-by-step guided menus. 
 
 ![Microchip Technology](images/same54_load_existing_project.png)
 
-Use the existing design at the following location:
-
-*  <_harmony_root_>`\gfx\apps\legato_quickstart\firmware\src\config\ili9488_rgb565_e54_cult_parallel\ili9488_rgb565_e54_cult_parallel_design.zip`
-
-![Microchip Technology](images/same54_load_project_file.png)
+> **_NOTE:_** For more information on how to create a new design, see tutorial: [Create a New Design](How-to-Create-a-New-Design):
 
 ## Generate Code
 
