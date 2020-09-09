@@ -18,7 +18,7 @@ The following table below lists [ quickstart applications](https://microchip-mpl
 | [blank_quickstart](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/BlankQuickstart.html)             |   |   | x | x |   |  | |  | x |
 | [legato_flash](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoFlash.html)            |   |   | x | x  |   |   | x |  |   |
 | [legato_quickstart](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoQuickstart.html)            |   | x | x | x | x | x | x | x  | | |
-| [legato_quickstart_ext_res](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoQuickstartExtRes.html)      |   |   | x | x |   |   |   |  |   |
+| [legato_quickstart_ext_res](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoQuickstartExtRes.html)      |   |   | x | x |   |  | x |  |   |
 
 ## Feature
 Feature applications demonstrate key features, advance capabilities, or offer a signature 'look n feel'.
@@ -44,7 +44,7 @@ The following table below lists [feature applications](https://microchip-mplab-h
 | [legato_climate_control](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoClimateControl.html) |  |   |   |   |   | x |  | |
 | [legato_cooker](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoCooker.html) | x |   |   |   |   | | | |
 | [legato_dashboard](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoDashboard.html) | x |   |   |   |   | x |  | |
-| [legato_monitor](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoMonitor.html)| x |   |   |   |   | | | x |
+| [legato_monitor](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoMonitor.html)| x |   |   |   |   | | | |
 | [legato_showcase](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoShowcase.html) | x |   |   |   |   | | | |
 
 
