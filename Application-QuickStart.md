@@ -6,11 +6,13 @@ Although these guides run on Microchip boards, customers are free to reference o
 
 Note: Complete applications are part of each MPLAB Harmony distribution. Visit the [quickstart apps](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [feature apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
 
+<!--
 ### QuickStart Applications Demonstrate
 * Preferred Harmony Practices
 * Example Board Support Package (BSP)
 * Detailed Pin Configuration
 * Recommended Peripheral and external device communication
+-->
 
 # QuickStart Application Guides
 

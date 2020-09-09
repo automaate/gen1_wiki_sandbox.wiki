@@ -1,64 +1,68 @@
 # ![Microchip Technology](images/mhgs.png) QuickStart on SAME54 Xplained Pro Evaluation Kit with WQVGA and SSD1963
 
-This guide describes the basic steps to create a graphics-enabled application using the
-[SAM E54 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO) connected to a  [WQVGA](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4) display through an [SSD1963](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320214) display controller. You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
+This guide describes the basic steps to create a graphics-enabled application.
+
+#### Who should use this guide.
+
+This guide is intended for developers who are building applications on a custom SAME54 board similar to or the same as the
+[SAM E54 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO) connected to a  [WQVGA](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4) display through an [SSD1963](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320214) display controller. 
+
+#### What you will build
+
+You will build a simple application that displays an image, textm, and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to legato_quickstart.
 
 The demonstration will render the following image on the display:
 
 ![Microchip Technology](images/deep-dive_running.png)
 
-<details><summary>Who should use this guide</summary>
-<p>
+# Contents
 
-This guide is intended for developers who are building applications on a custom SAME54 board similar to or the same as the [SAM E54 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO), [SSD1963 LCD Controller Graphics Card](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320214) and the [ WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
+The following bullets detail the steps necessary to create a solution for your board.
 
-</p>
-</details>
+* Get Materials
+* Create a new project
+* Configure Software with MHC 
+* Create UI Design with Legato Composer
+* Save Project
+* Generate, Build, and Run
 
+## Get Materials
 
-<details><summary>What this guide contains</summary>
-<p>
-You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart. Here are the primary steps to create a graphics application for your SAME54 hardware:
+Before you begin this quick start, make sure you have what you will need. The Microchip development documentation and hardware provides a basic foundation that we will use as a reference for your SAM E54 design.
 
-1. Create a new project and configure clock for SAME54 .
-    *  Create MPLAB Harmony v3 Project using MPLAB X IDE
-    *  Verify Clock Settings
-2. Configure Harmony components for graphics middleware and drivers
-3. Configure pins for external graphics communication
-4. Generate Code
-5. Add application code to project
-6. Build, program and observe outputs
-
-</p>
-</details>
-
-<details><summary>Materials you will need</summary>
-<p>
-
-## Documentation
 
 |Documentation|Description|
 |----|----|
 |[SAM E54 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/devicedoc/70005321a.pdf) | User Guide with Schematics|
-|[SSD1963 LCD Controller Graphics Card Information Sheet](http://ww1.microchip.com/downloads/en/DeviceDoc/SSD1963_LCD_Controller_%20Graphics_Card_DS50002915A.pdf)|Graphics controller|
-|[WQVGA Display Information Sheet](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4)||
+|[maXTouch Curiosity Pro Users Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/maXTouch_Curiosity_Pro_Users_Guide_DS70005414B.pdf)|User Guide with Schematics|
 
-## Hardware 
 
 |Hardware|Description|
 |----|----|
-| [SAM E54 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113)|Development Board |
-| [ WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). | High-Performance 4.3" WQVGA Display Module |
-| [WQVGA Display Module from MEB II](https://www.microchip.com/Developmenttools/ProductDetails/DM320005-2) |  Alternative High-Performance 4.3" WQVGA Display Module if an MEB-II board is available |
-|[SSD1963 LCD Controller Graphics Card](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320214)| Graphics Controller|
-| Standard USB A to micro-B cable| PC debugging connector. |
+| [SAM E54 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113)| Development Board |
+| [maxTouch Curiosity Pro (AC320007](https://www.microchip.com/Developmenttools/ProductDetails/AC320007) | maXTouch® Curiosity Pro |
+| [SSD1963 LCD Controller Graphics Card](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/AC320214) | Display Controller |
+| Standard USB A to micro-B cable| PC debugging connector |
 
 > **_NOTE:_** The SAM E54 Xplained Ultra Evaluation Kit includes an on-board Embedded Debugger (EDBG), which requires no additional hardware to get started. For programming/debugging, the EDBG connects to the host PC through the USB micro-B connector on the SAM E54 Xplained Ultra Evaluation Kit.
 
-<details><summary>Hardware Setup</summary>
-<p>
+|Software|Description|Install|
+|----|----|----|
+| [MPLAB® X Integrated Development Environment ](https://www.microchip.com/mplab/mplab-x-ide)| v5.15 or later| [Install MPLAB IDE](https://microchipdeveloper.com/install:mplabx) |
+| [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers) | v2.20 or later | [Install Compiler](https://microchipdeveloper.com/install:xc32)|
+| [MPLAB® Harmony 3 ](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)| v3.5 or later | [Install Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview#install)|
 
-SAM E54 Xplained Ultra Evaluation Kit is connected to the display using the display ribbon cable. Programming is a board to PC link using a standard USB A to micro-B cable. The connection, illustrated below, provides power and debug communication.
+> **_NOTE:_** This project has been verified to work with the following versions of software tools:
+MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.6.0
+
+> **_NOTE:_** Because we regularly update our tools, occasionally you may discover an issue while using the newer versions. If you suspect that to be the case, we recommend that you use the same versions that the project was tested with.
+
+### Hardware Setup
+
+Configure the hardware as follows: 
+
+* Attach the **SSD1963 card** to the **GFX Connector** on the **SAM E54 Curiosity Ultra board**. 
+* Connect the **ribbon cable** from the **maXTouch 4.3" Display** to the **ribbon connector** on the **SSD1963 card**.  
 
 ![](images/same54_hardware.png)
  
@@ -75,31 +79,10 @@ If your WQVGA display cable is connected to a interposer board, following these 
 ![Microchip Technology](images/quickstart_e70_ribbon_cable.png)
 
 ![Important](images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “USB Debug” port on the SAM E54 Xplained Ultra Evaluation Kit.
-</p>
-</details>
 
-## Software
+## Create a new project
 
-|Software|Description|Install|
-|----|----|----|
-| [MPLAB® X Integrated Development Environment ](https://www.microchip.com/mplab/mplab-x-ide)| v5.15 or later| [Install MPLAB IDE](https://microchipdeveloper.com/install:mplabx) |
-| [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers) | v2.20 or later | [Install Compiler](https://microchipdeveloper.com/install:xc32)|
-| [MPLAB® Harmony 3 ](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)| v3.5 or later | [Install Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview#install)|
-
-
-> **_NOTE:_** This project has been verified to work with the following versions of software tools:
-MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
-
-> **_NOTE:_** Because we regularly update our tools, occasionally you may discover an issue while using the newer versions. If you suspect that to be the case, we recommend that you use the same versions that the project was tested with.
-
-</p>
-</details>
-
-# QuickStart steps
-
-## Create a new MPLAB Harmony v3 project
-
-1. Select **File > New Project** from the main IDE menu.
+1. Launch the **New Project** wizard. Select **File > New Project** from the main IDE menu.
 
 2. In the **Categories** pane of the **New Project** dialog, select **Microchip Embedded**. In the **Projects** pane, select **32-bit MPLAB Harmony 3 Project**, then click **Next**.
 
@@ -107,7 +90,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
 > **_NOTE:_** If **32-Bit MPLAB Harmony 3 Project** selection is not displayed, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download).
 
-3. In the **Framework Path** edit box, browse to the folder you downloaded the framework to. If you haven't done this, or want to download it to a different folder, click the **Launch Framework Downloader** button, then click **Next**.
+3. In the **Framework Path** field, browse to the folder you downloaded the framework. If you haven't done this, or want to download it to a different folder, click the **Launch Framework Downloader** button, then click **Next**.
 
 > **_NOTE:_**  For more information on the framework downloader, see the, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download) section of the "MPLAB® Harmony Configurator Overview" page.
 
@@ -115,19 +98,19 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
 4. In the **Project Settings** window, apply the following settings:
 
-    * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: `C:\microchip\harmony\v3`.
-    * **Folder**: Indicates the name of the MPLABX .X folder. Enter `same54` to create a **same54.X** folder.
-    * **Name**: Enter the project’s logical name as `my_board`. This is the name that will be shown from within the MPLAB X IDE.
+    * Set **Location** field. This field idicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: **C:\microchip\harmony\v3**.
+    * Set **Folder** field: This field indicates the name of the MPLABX .X folder. Enter **same54** to create a **same54.X** folder.
+    * Set **Name** field: Enter the project’s logical name as **my_board**. This is the name that will be shown from within the MPLAB X IDE.
     * Click **Next** to proceed to Configuration Settings.
 
 > **_NOTE:_**  This must be a valid directory name for your operating system. The Path box is read-only. It will update as you make changes to the other entries.
 
 ![Microchip Technology](images/sam54_newprj3.png)
 
-5. Follow the steps below to set the project’s Configuration Settings.
+5. Follow the steps below to set the project’s **Configuration Settings**.
 
-    * **Name**: Enter the configuration name as `same54`.
-    * **Target Device**: Select `ATSAME54P20A` as the target device.
+    * Set **Name** field: Enter the configuration name as **same54**.
+    * Set **Target Device** field: Select **ATSAME54P20A** as the target device.
     * Click **Finish** to launch the MHC.
 
 > **_NOTE:_** You can select the Device Family or enter a partial device name to filter the list in Target Device in order to make it easier to locate the desired device.
@@ -143,10 +126,6 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
 ![Microchip Technology](images/same54_config_db_setup.png)
 
-* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
-
-![Microchip Technology](images/cnga_launching_configurator.PNG)
-
 7. The MHC plugin’s main window for the project will be displayed. This is the initial project graph.
 
 ![Microchip Technology](images/same54_initial_project_view.png)
@@ -159,21 +138,33 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 
 ![Microchip Technology](images/same54_xc32_setup.png)
 
-## Verify Clock Settings
+### Verify Clock Settings
 
 1. Launch **Clock Diagram** by going to **MHC** tab in MPLABX IDE and then select **Tools > Clock Configuration**.
 
 ![Microchip Technology](images/clock_configuration_open.png)
 
-A new tab, **Clock Diagram**, is opened in the project’s main window.
+A new tab, **Clock Diagram**, is opened in the project’s main window. Click on the **Clock Easy View** tab.
 
-2. Click on the **Clock Easy View** tab, scroll to the right and verify that the **Main Clock** is set to 120MHz.
+2. Verify that the **Main Clock** is set to 120MHz.
 
 ![Microchip Technology](images/same54_clock_configuration_setup.png)
 
-## Configure Software
+3. Verify that **GCLK1** is set to 120MHz.
 
-1. Because this is a Harmony based application, you will need to use the **Harmony Core Service** Component. 
+![Microchip Technology](images/same54_clock_configuration_setup2.png)
+
+## Configure Software with MHC
+
+* Configure pins 
+    * Connect to external graphics communication
+* Create a UI design
+* Save Project
+* Generate, Build, and Run
+
+### Load Software Components
+
+1. Because this is a Harmony based application, you will need to use the **Harmony Core Service** Component.
 
 Under the bottom left tab, **Available Components**, expand **Harmony**.
 Double click or drag and drop **Core** to add the **Harmony Core Service** to the project graph. When prompted to activate **FreeRTOS**, click **No**.
@@ -182,9 +173,9 @@ Double click or drag and drop **Core** to add the **Harmony Core Service** to th
 
 ![Microchip Technology](images/pic32_mzef_mebii_nortos.png)
 
-2. You will also need the **Time System Service**.  
+2. You will also need the **Time System Service**. Two timers will be used for maXTouch and display interface.
 
-> **_NOTE:_** Harmony components lists Current Consumers and Available Consumers when a right click occurs on the circle icons. 
+> **_NOTE:_** Harmony components lists Current Consumers and Available Consumers when a right click occurs on the circle icons.
 
 * On the **Harmony Core Service** component, right click the Core Service icon on Harmony Core Service component, select **Available Consumers**, then select **TIME**.
 
@@ -192,25 +183,28 @@ Double click or drag and drop **Core** to add the **Harmony Core Service** to th
 
 * On the **Time System Service** component, right click the **TMR** icon, select **CORE_TIMER(core_timer)**.
 
-![Microchip Technology](images/same70_time_tc0.png)
+![Microchip Technology](images/same54_time_tc4.png)
 
-Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use **Aria**. 
+* Under the bottom left tab, **Available Components**, expand **Peripherals/TC**. Double click or drag and drop **TC0** to add the **TC0** peripheral to the project graph.
 
-3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop Aria to add the Aria graphics library to the project graph.
+Because this is a GFX enabled application, you will need to select a graphics library. For this tutorial, we will use **Legato**.
 
-4. On the Aria component, right click the **GFX HAL**, select **Satisfiers**, and select **GFX Core**.
+3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop **Legato** to add the Legato graphics library to the project graph.
 
-![Microchip Technology](images/same70_aria_gfxcore.png)
+4. On the Legato component, right click the **LE Display Driver**, select **Satisfiers**, and select **LE External Controller**.
 
-5. On the **GFX Core** component, right click the **Display Driver** icon, select **Satisfiers**, and select **SSD1963**.
+![Microchip Technology](images/same54_extcontrselect.png)
 
-![Microchip Technology](images/same54_ssd1963select.png)
+5. On the **Confirm Component Auto-Activation** dialog, click **Yes** to activate the **GFX Core LE** component.
 
-6. On the **SSD1963** component, right click **SMC_CS** diamond icon, select **Satisfiers**, and select **SMC**.
+![Microchip Technology](images/.png)
+
+6. On the **LE External Controller** component, right click **Parallel Display Interface** diamond icon, select **Satisfiers**, and select **LE Parallel**.
 
 ![Microchip Technology](images/same54_parallelportselect.png)
 
-7. On the **GFX Core** component, right click **Graphics Display** diamond icon, select **Satisfiers**, and select **PDA TM4301B (gfx_disp_pdatm4301b_480x272)**.
+
+8. On the **GFX Core** component, right click **Graphics Display** diamond icon, select **Satisfiers**, and select **PDA TM4301B (gfx_disp_pdatm4301b_480x272)**.
 
 ![Microchip Technology](images/pic32_mzef_mebii_4301select.png)
 
@@ -240,9 +234,9 @@ If the display needs to be configured, then you will need to launch **Display Ma
 
 ## Configure Hardware
 
-In this step, you will need to connect the SAME54 to the external touch controller and display modules.
+In this step, you will need to connect the SAM E54 to the external touch controller and display modules.
 
-If you are using the SAME54 Xplained Pro Evaluation Kit, please reference the Curiosity SAME54 Xplained Pro Evaluation Kit schematic obtained from the [SAM E70 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/SAME70_Xplained_Ultra_Evaluation_User's%20Guide_DS70005389B.pdf). 
+If you are using the SAM E54 Xplained Pro Evaluation Kit, please reference the Curiosity SAME54 Xplained Pro Evaluation Kit schematic obtained from the [SAM E70 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/SAME70_Xplained_Ultra_Evaluation_User's%20Guide_DS70005389B.pdf). 
 
 > **_NOTE:_** If you are using a schematic for your custom board, map the required graphics pins to your board.
 
@@ -369,13 +363,9 @@ The demonstration will display the following UI:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Final%20Display.png)
 
-## Observations
-
-You observed that the application displayed the home screen. You were able to change screens and control widgets.
-
 ## Review
 
-You have successfully created an application using MPLAB Harmony v3 on SAME54 with WQVGA. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
+You have successfully created an application using MPLAB Harmony v3 on SAME 54 with WQVGA. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the High-Performance 4.3" WQVGA Display Module. The application also took user from the display module.
 
 In this application, you used MPLAB® Harmony Configurator (MHC) to configure SAME54 with WQVGA. You used MHC to add and connect components. You used Pin Configurator to set up the pins for display and maxTouch controller.
 

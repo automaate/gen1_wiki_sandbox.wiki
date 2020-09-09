@@ -19,8 +19,9 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit t
 * [QuickStart on SAM E54 Xplained Pro Evaluation Kit-Curiosity Pro](QuickStart-on-SAME54-Xplained-Pro-Evaluation-Kit-CPRO)
 * [QuickStart on SAM E54 Xplained Pro Evaluation Kit-SSD1963](QuickStart-on-SAME54-Xplained-Pro-Evaluation-Kit--SSD1963)
 * [QuickStart on Curiosity 2.0 PIC32MZEF Development Board](Quickstart-Curiosity-2.0-PIC32MZEF-Development-Board)
+<!---
 * [QuickStart on Multimedia Expansion Board II with PIC32MZ DA](QuickStart-on-Multimedia-Expansion-Board-II-with-PIC32MZ-DA-WQVGA)
-
+-->
 ***
 
 If you are new to MPLAB Harmony, you should probably start with these tutorials:

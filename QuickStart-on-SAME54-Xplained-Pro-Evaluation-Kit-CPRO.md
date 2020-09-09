@@ -1,48 +1,42 @@
 # ![Microchip Technology](images/mhgs.png) QuickStart on SAME54 Xplained Pro Evaluation Kit with Curiosity Pro Board
 
-This guide describes the basic steps to create a graphics-enabled application using the
-[SAM E54 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO) connected to a [maxTouch Curiosity Pro](https://www.microchip.com/Developmenttools/ProductDetails/AC320007) display. You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to legato_quickstart.
+This guide describes the basic steps to create a graphics-enabled application.
+
+#### Who should use this guide.
+
+This guide is intended for developers who are building applications on a custom SAME54 board similar to or the same as the [SAM E54 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO) and the [ maxTouch Curiosity Pro (AC320007)](https://www.microchip.com/Developmenttools/ProductDetails/AC320007) display.
+
+#### What you will build
+
+You will build a simple application that displays an image, textm, and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to legato_quickstart.
+
+### What you will see
 
 The demonstration will render the following image on the display:
-
+    
 ![Microchip Technology](images/same54_qs_ui.png)
 
-<details><summary>Who should use this guide</summary>
-<p>
+# Contents
 
-This guide is intended for developers who are building applications on a custom SAME54 board similar to or the same as the [SAM E54 Xplained Ultra Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAME54-XPRO) and the [ maxTouch Curiosity Pro (AC320007)](https://www.microchip.com/Developmenttools/ProductDetails/AC320007).
+The following bullets detail the steps necessary to create a solution for your board.
 
-</p>
-</details>
+* Get Materials
+* Create a new project
+* Configure Software with MHC 
+* Create UI Design with Legato Composer
+* Save Project
+* Generate, Build, and Run
 
+## Get Materials
 
-<details><summary>What this guide contains</summary>
-<p>
-You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to legato_quickstart. Here are the primary steps to create a graphics application for your SAME54 hardware:
+Before you begin this quick start, make sure you have what you will need. The Microchip development documentation and hardware provides a basic foundation that we will use as a reference for your SAM E54 design.
 
-1. Create a new project and configure clock for SAME54 .
-    *  Create MPLAB Harmony v3 Project using MPLAB X IDE
-    *  Verify Clock Settings
-2. Configure Harmony components for graphics middleware and drivers
-3. Configure pins for external graphics communication
-4. Generate Code
-5. Add application code to project
-6. Build, program and observe outputs
-
-</p>
-</details>
-
-<details><summary>Materials you will need</summary>
-<p>
-
-## Documentation
 
 |Documentation|Description|
 |----|----|
 |[SAM E54 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/devicedoc/70005321a.pdf) | User Guide with Schematics|
 |[maXTouch Curiosity Pro Users Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/maXTouch_Curiosity_Pro_Users_Guide_DS70005414B.pdf)|User Guide with Schematics|
 
-## Hardware
 
 |Hardware|Description|
 |----|----|
@@ -52,48 +46,35 @@ You will build a simple application that displays an image and touch button. It 
 
 > **_NOTE:_** The SAM E54 Xplained Ultra Evaluation Kit includes an on-board Embedded Debugger (EDBG), which requires no additional hardware to get started. For programming/debugging, the EDBG connects to the host PC through the USB micro-B connector on the SAM E54 Xplained Ultra Evaluation Kit.
 
-<details><summary>Hardware Setup</summary>
-<p>
-
-Configure the hardware as follows: 
-
-* Attach the 24-bit pass through card to the GFX Connector on the SAM E54 Curiosity Ultra board. 
-* Connect the ribbon cable from the maXTouch Curiosity Pro Display to the ribbon connector on the 24-bit pass through card. Make sure that the S1 switch on the 24-bit pass through card is set to 2. 
-* On the backside of the maXTouch Curiosity Pro display, set the IM[2:0] switches to **011** for 8-bit MCU mode. 
-* Connect a USB cable from the host computer to the DEBUG USB port on the SAM E54 Curiosity Ultra board. This USB connection is used for power, code download and debugging. 
-* Connect 5.5V power supply to the SAM E54 Curiosity Ultra board is optional  
-
-The final hardware setup should be: 
-
-<img src="images/legato_qs_e54_cult_cpro_parallel_conf1.png"  />
-
-Power up the board by connecting the power adapter to power connector or a powered USB cable to the DEBUG USB port on the board. 
-.
-</p>
-</details>
-
-## Software
-
 |Software|Description|Install|
 |----|----|----|
 | [MPLAB® X Integrated Development Environment ](https://www.microchip.com/mplab/mplab-x-ide)| v5.15 or later| [Install MPLAB IDE](https://microchipdeveloper.com/install:mplabx) |
 | [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers) | v2.20 or later | [Install Compiler](https://microchipdeveloper.com/install:xc32)|
 | [MPLAB® Harmony 3 ](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)| v3.5 or later | [Install Harmony v3](https://microchipdeveloper.com/harmony3:mhc-overview#install)|
 
-
 > **_NOTE:_** This project has been verified to work with the following versions of software tools:
 MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.6.0
 
 > **_NOTE:_** Because we regularly update our tools, occasionally you may discover an issue while using the newer versions. If you suspect that to be the case, we recommend that you use the same versions that the project was tested with.
 
-</p>
-</details>
+### Hardware Setup
 
-# QuickStart steps
+Configure the hardware as follows: 
 
-## Create a new MPLAB Harmony v3 project
+* Attach the **24-bit pass through card** to the **GFX Connector** on the **SAM E54 Curiosity Ultra board**. 
+* Connect the **ribbon cable** from the **maXTouch Curiosity Pro Display** to the **ribbon connector** on the **24-bit pass through card**. Make sure that the **S1 switch** on the **24-bit pass through card** is set to **2**. 
+* On the backside of the maXTouch Curiosity Pro display, set the **IM[2:0]** switches to **011** for 8-bit MCU mode. 
+* Connect a **USB cable** from the host computer to the **DEBUG USB port** on the **SAM E54 Curiosity Ultra** board. This USB connection is used for power, code download and debugging. 
+* Optionally, connect **5.5V power supply** to the **SAM E54 Curiosity Ultra board**.  
 
-1. Select **File > New Project** from the main IDE menu.
+The final hardware setup should be: 
+
+<img src="images/legato_qs_e54_cult_cpro_parallel_conf1.png"  />
+
+
+## Create a new project
+
+1. Launch the **New Project** wizard. Select **File > New Project** from the main IDE menu.
 
 2. In the **Categories** pane of the **New Project** dialog, select **Microchip Embedded**. In the **Projects** pane, select **32-bit MPLAB Harmony 3 Project**, then click **Next**.
 
@@ -101,7 +82,7 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.6.0
 
 > **_NOTE:_** If **32-Bit MPLAB Harmony 3 Project** selection is not displayed, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download).
 
-3. In the **Framework Path** edit box, browse to the folder you downloaded the framework to. If you haven't done this, or want to download it to a different folder, click the **Launch Framework Downloader** button, then click **Next**.
+3. In the **Framework Path** field, browse to the folder you downloaded the framework. If you haven't done this, or want to download it to a different folder, click the **Launch Framework Downloader** button, then click **Next**.
 
 > **_NOTE:_**  For more information on the framework downloader, see the, [Download MPLAB Harmony Framework](https://microchipdeveloper.com/harmony3:mhc-overview#download) section of the "MPLAB® Harmony Configurator Overview" page.
 
@@ -109,19 +90,19 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.6.0
 
 4. In the **Project Settings** window, apply the following settings:
 
-    * **Location**: Indicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: **C:\microchip\harmony\v3**.
-    * **Folder**: Indicates the name of the MPLABX .X folder. Enter **same54** to create a **same54.X** folder.
-    * **Name**: Enter the project’s logical name as **my_board**. This is the name that will be shown from within the MPLAB X IDE.
+    * Set **Location** field. This field idicates the path to the root folder of the new project. All project files will be placed inside this folder. The project location can be any valid path, for example: **C:\microchip\harmony\v3**.
+    * Set **Folder** field: This field indicates the name of the MPLABX .X folder. Enter **same54** to create a **same54.X** folder.
+    * Set **Name** field: Enter the project’s logical name as **my_board**. This is the name that will be shown from within the MPLAB X IDE.
     * Click **Next** to proceed to Configuration Settings.
 
 > **_NOTE:_**  This must be a valid directory name for your operating system. The Path box is read-only. It will update as you make changes to the other entries.
 
 ![Microchip Technology](images/sam54_newprj3.png)
 
-5. Follow the steps below to set the project’s Configuration Settings.
+5. Follow the steps below to set the project’s **Configuration Settings**.
 
-    * **Name**: Enter the configuration name as **same54**.
-    * **Target Device**: Select **ATSAME54P20A** as the target device.
+    * Set **Name** field: Enter the configuration name as **same54**.
+    * Set **Target Device** field: Select **ATSAME54P20A** as the target device.
     * Click **Finish** to launch the MHC.
 
 > **_NOTE:_** You can select the Device Family or enter a partial device name to filter the list in Target Device in order to make it easier to locate the desired device.
@@ -149,13 +130,13 @@ Make sure that XC32 (v2.20) is selected as the Compiler Toolchain for XC32. Clic
 
 ![Microchip Technology](images/same54_xc32_setup.png)
 
-## Verify Clock Settings
+### Verify Clock Settings
 
 1. Launch **Clock Diagram** by going to **MHC** tab in MPLABX IDE and then select **Tools > Clock Configuration**.
 
 ![Microchip Technology](images/clock_configuration_open.png)
 
-A new tab, **Clock Diagram**, is opened in the project’s main window. Click on the **Clock Easy View** tab
+A new tab, **Clock Diagram**, is opened in the project’s main window. Click on the **Clock Easy View** tab.
 
 2. Verify that the **Main Clock** is set to 120MHz.
 
@@ -165,7 +146,15 @@ A new tab, **Clock Diagram**, is opened in the project’s main window. Click on
 
 ![Microchip Technology](images/same54_clock_configuration_setup2.png)
 
-## Configure Software
+## Configure Software with MHC
+
+* Configure pins 
+    * Connect to external graphics communication
+* Create a UI design
+* Save Project
+* Generate, Build, and Run
+
+### Load Software Components
 
 1. Because this is a Harmony based application, you will need to use the **Harmony Core Service** Component.
 
@@ -194,15 +183,15 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 3. Under the bottom left tab, **Available Components**, expand **Graphics>Middleware**. Double click or drag and drop **Legato** to add the Legato graphics library to the project graph.
 
-4. On the Legato component, right click the **LE Display Driver**, select **Satisfiers**, and select **LE ILI9488**.
+4. On the Legato component, right click the **LE Display Driver**, select **Satisfiers**, and select **LE External Controller**.
 
-![Microchip Technology](images/same54_ili9488select.png)
+![Microchip Technology](images/same54_extcontrselect.png)
 
-5. On the **Confirm Component Auto-Activation** dialog, click **YES** to activate the **GFX Core LE** component.
+5. On the **Confirm Component Auto-Activation** dialog, click **Yes** to activate the **GFX Core LE** component.
 
 ![Microchip Technology](images/same54_gfx_core_le_activate.png)
 
-6. On the **LE ILI9488** component, right click **Parallel Display Interface**, select **Satisfiers**, and select **LE Parallel (Port Group)**.
+6. On the **LE External Controller** component, right click **Parallel Display Interface**, select **Satisfiers**, and select **LE Parallel (Port Group)**.
 
 ![Microchip Technology](images/same54_portgroup_select.png)
 
@@ -210,7 +199,7 @@ Because this is a GFX enabled application, you will need to select a graphics li
 
 ![Microchip Technology](images/same54_parallel_port_select.png)
 
-8. On the **LE ILI9488** component, right click **Graphics Display**, select **Satisfiers**, and select **maXTouch Curiosity Pro**.
+8. On the **LE External Controller** component, right click **Graphics Display**, select **Satisfiers**, and select **maXTouch Curiosity Pro**.
 
 ![Microchip Technology](images/same54_mxt_curiosity_pro_select.png)
 
@@ -238,7 +227,7 @@ On completion, your **Project Graph** window should look similar to the followin
 
 ![Microchip Technology](images/same54_boosted_project_graph.PNG)
 
-## Configure Components
+## Configure Software Components
 
 ### NVMCTRL
 
@@ -260,31 +249,38 @@ Click on **CCL** component to view the Configuration Options. Ensure **CCL** opt
 
 ![Microchip Technology](images/same54_ccl_options.png)
 
-Click on **LE ILI9488** component to view the Configuration Options. Set the options to change driver and controller orientation from protrait to landscape. Ensure **LE ILI9488** options are set as follows:
+Click on **LE External Controller** component to view the **Configuration Options**. Set he options to change **Base Driver** to **ILI9488**. Ensure **LE External Controller** options are set as follows:
 
 ![Microchip Technology](images/same54_ili9488_options.png)
 
 Click on **TC0** component to view the Configuration Options. Ensure **TC0** options are set as follows:
 
-![Microchip Technology](images/same54_tc4_options.png)
+![Microchip Technology](images/same54_tc0_options.png)
 
 Click on **LE Parallel** component to view the Configuration Options. Ensure **LE Parallel** options are set as follows:
 
 ![Microchip Technology](images/same54_leparallel_options.png)
 
+Click on **TC1** component to view the Configuration Options. Ensure **TC1** options are set as follows:
+
+![Microchip Technology](images/same54_tc0_options.png)
+
 Click on **SERCOM4** component to view the Configuration Options. Ensure **SERCOM4** options are set as follows:
 
 ![Microchip Technology](images/same54_sercom4_options.png)
 
-## Configure Pins
+## Configure Software/Hardware Pins
 
 If you are using the SAME54 Xplained Pro Evaluation Kit, please reference the Curiosity SAME54 Xplained Pro Evaluation Kit schematic obtained from the [SAM E70 Xplained Ultra User's Guide](http://ww1.microchip.com/downloads/en/DeviceDoc/SAME70_Xplained_Ultra_Evaluation_User's%20Guide_DS70005389B.pdf).
 
 > **_NOTE:_** If you are using a schematic for your custom board, map the required graphics pins to your board.
 
-> **_NOTE:_** the drv_maxtouch and drv_ili94888 drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
+> **_NOTE:_** the drivers require specific names for its pins. If you do not have the correct pin names a compiler output will display an error along with the expected name.
 
 The pin mapping table below is made available for convenience.
+
+ A compilation error could occur if a pin name is undefined. For example:
+![Microchip Technology](images/deep-dive_undefined_pin.png). 
 
 1. Open the Pin Configuration tabs by clicking **MHC > Tools > Pin Configuration**.
 
@@ -296,19 +292,33 @@ The pin mapping table below is made available for convenience.
 ![Microchip Technology](images/same54_pin_settings2.png)
 ![Microchip Technology](images/same54_pin_settings3.png)
 
-##  Add application UI code to project
+##  Create UI Design with Legato Composer
 
-Launch **Legato Graphics Composer** from the MHC/Tools Menu:
+Launch **Legato Graphics Composer** from the **MHC->Tools->Legato Graphics Composer** Menu:
 
 ![Microchip Technology](images/same54_launch_le_composer.png)
 
 On the **Welcome Dialog**, select **Create a new project using the new project wizard**. Follow the step-by-step guided menus. 
 
+Set display resolution to **Width**: **320** and **Height**: **480**. 
+
+Click **Start with a basic quickstart project template** to automatically create a UI design. You may have to reposition the widget to match the layout.
+
 ![Microchip Technology](images/same54_load_existing_project.png)
 
 > **_NOTE:_** For more information on how to create a new design, see tutorial: [Create a New Design](How-to-Create-a-New-Design):
 
-## Generate Code
+## Save Legato Composer Project
+
+1. When done, generate Legato composer project files. Click **File -> Generate Code** as shown below.
+
+![Microchip Technology](images/same54_composer_generate_code.png)
+
+2. Save the Legago composer UI configuration. Click **File -> Save**.
+
+![Microchip Technology](images/same54_composer_save.png)
+
+## Save MHC Project
 
 1. When done, before generating code, click **Save MHC State** as shown below.
 
@@ -316,23 +326,27 @@ On the **Welcome Dialog**, select **Create a new project using the new project w
 
 2. Save the configuration in its default location when prompted.
 
-3. Generate the code as shown below.
+## Generate, Build, and Run
+
+1. Generate the code as shown below.
 
 ![Microchip Technology](images/generate_code_step1.png)
 
-4. Click on the Generate button in the Generate Project window, keeping the default settings as shown below. If prompted for saving the configuration, click Save.
+2. Click on the Generate button in the Generate Project window, keeping the default settings as shown below. If prompted for saving the configuration, click Save.
 
-5. As the code is generated, MHC displays the progress as shown below.
+3. As the code is generated, MHC displays the progress as shown below.
 
 ![Microchip Technology](images/generate_code_step3.png)
 
-6. Examine the generated code.
+4. Examine the generated code.
 
 MHC will include all the MPLAB Harmony library files and generate the code based on the MHC selections. The generated code would add files and folders to your Harmony project
 
-7. Navigate to the Projects tab to view the project tree structure.
+5. Navigate to the Projects tab to view the project tree structure.
 
 ## Build, program and observe outputs
+
+Power up the board by connecting the power adapter to power connector or a powered USB cable to the DEBUG USB port on the board. 
 
 1. Connect the Type-A male to mini-B USB cable to micro-B DEBUG USB port to power and debug the SAME54 board.
 
@@ -346,30 +360,23 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 ![Microchip Technology](images/make_and_program.png)
 
-The application should build and program successfully. A compilation error could occur if a pin name is undefined. For example:
-![Microchip Technology](images/deep-dive_undefined_pin.png). 
-
-Use the Pin Manager to define any missing definitions. 
-
+The application should build and program successfully.
 
 The demonstration will display the following UI:
 
 ![Microchip Technology](images/same54_qs_ui.png)
 
-## Observations
+## Troubleshooting
 
-You observed that the application displayed the home screen. You were able to change screens and control widgets.
+If you do not see an image on the  display, review the tutorials steps. Take time to inspect the component Configuration Options and Pin Settings.
 
 ## Review
 
-You have successfully created an application using MPLAB Harmony v3 on SAME54 with Curiosity Pro Board. Your application used all the fundamental elements that go in building a graphics application. Your application successfully rendered a UI to the Curiosity Pro Board. The application also took user from the display module.
-
-In this application, you used MPLAB® Harmony Configurator (MHC) to configure SAME54 with Curiosity Pro Board. You used MHC to add and connect components. You used Pin Configurator to set up the pins for display and maxTouch controller.
+In this tutorial, you used MPLAB® Harmony Configurator (MHC) to create a new MPLABX project and configure it for the SAME54 with Curiosity Pro Board. You used MHC to add and connect components. You used Pin Configurator to set up the pins for display and maxTouch controller. You also used Legato composer to create a simple UI design.
 
 ## Summary
 
-In this guide you learn the fundamental components needed to build a graphics application on a SAME54 with Curiosity Pro Board using MPLAB Harmony v3 Framework. As a next step, you may customize this application and reconfigure some of the components used in this tutorial. You could also add new components (PLIBs, etc.) to enhance this project to realize your end application.
-
+In this guide you learn the fundamental steps to create a graphics solution for your SAM E54 board using MPLAB Harmony V3 Framework. You learned how to access documentation and reference development boards, how to create a new project, how to use MHC to load and configure software, and how use Legato composer to create a UI design.
 
 ***
 

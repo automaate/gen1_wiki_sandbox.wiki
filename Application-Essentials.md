@@ -191,23 +191,23 @@ Touch Driver – Supports capacitive or resistive touch interface on the display
 
 Example projects showing MPLAB Harmony Graphics Suite in action.
 ### Description
-The aria_dashboard application presents an automotive dashboard example demonstrating the use of high-resolution graphics. It is the first MPU running MPLAB Harmony Graphics Suite.
+The legato_dashboard application presents an automotive dashboard example demonstrating the use of high-resolution graphics. It is the first MPU running MPLAB Harmony Graphics Suite.
 
 ![Microchip Technology](images/wiki_aria_dashboard.png)
 
-The aria_showcase Demonstration application provides a subset of capabilities offered by the Aria User Interface Library using Low-Cost Controllerless (LCC).
+The legato_showcase Demonstration application provides a subset of capabilities offered by the Legato User Interface Library using Low-Cost Controllerless (LCC).
 
 ![Microchip Technology](images/wiki_aria_showcase.png)
 
-The aria_showcase_reloaded Demonstration application showcases the ready-to-use circular and graphing widgets that are available within MHGS: arc, circular slider, circular gauge, pie chart, bar graph and line graph. 
+The legato_showcase_reloaded Demonstration application showcases the ready-to-use circular and graphing widgets that are available within MHGS: arc, circular slider, circular gauge, pie chart, bar graph and line graph. 
 
 ![Microchip Technology](images/GFX_OVR%20aria_showcase_reloaded%20screen.png)
 
-The aria_quickstart Demonstration provides a touch-enabled starting point for Aria graphics development.
+The legato_quickstart Demonstration provides a touch-enabled starting point for Legato graphics development.
 
 ![Microchip Technology](images/GFX_OVR%20aria_quickstart%20screen.png)
 
-The aria_weather_forecast Demonstration provides a practical single-layered, single-buffered application using the Aria User Interface Library.
+The legato_weather_forecast Demonstration provides a practical single-layered, single-buffered application using the Legato User Interface Library.
 
 ![Microchip Technology](images/GFX_OVR%20aria_weather_forecast%20screen.png)
 

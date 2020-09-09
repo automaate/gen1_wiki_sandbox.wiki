@@ -16,7 +16,7 @@ The following table below lists [ quickstart applications](https://microchip-mpl
 | [aria_quickstart](https://microchip-mplab-harmony.github.io/gfx/docs/aria/html/00029.html)              | x | x | x | x | x | x | x |  | x | x |
 | [aria_quickstart_ext_res](https://microchip-mplab-harmony.github.io/gfx/docs/aria/html/00102.html)     |   |   |   | x |   |   | x |  | x | x |
 | [blank_quickstart](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/BlankQuickstart.html)             |   |   | x | x |   |  | |  | x |
-| [legato_flash](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoFlash.html)            |   |   | x |   |   |   | x |  |   |
+| [legato_flash](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoFlash.html)            |   |   | x | x  |   |   | x |  |   |
 | [legato_quickstart](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoQuickstart.html)            |   | x | x | x | x | x | x | x  | | |
 | [legato_quickstart_ext_res](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/LegatoQuickstartExtRes.html)      |   |   | x | x |   |   |   |  |   |
 
